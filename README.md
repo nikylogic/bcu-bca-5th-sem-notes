@@ -1,7 +1,7 @@
 # Bengaluru City University (BCU) — BCA 5th Semester
 ## 📚 Complete Solved Model Question Banks & Exam Revision Kit (NEP / SEP)
 **Prepared, Solved & Verified by [Nikhil P](https://github.com/nikylogic)**  
-*Dr. Manmohan Singh Bengaluru City University | BCA V Semester Examinations (Dec 2026 / Jan 2027)*
+*Dr. Manmohan Singh Bengaluru City University | BCA V Semester Examinations (Dec 2026)*
 
 [![GitHub license](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![University](https://img.shields.io/badge/University-Bengaluru%20City%20University%20(BCU)-orange.svg)](https://bcu.ac.in)
@@ -13,17 +13,17 @@
 
 ---
 
-## 📅 Official BCU BCA V Semester Examination Time Table & Solved Materials
+## 📅 Confirmed BCU BCA V Semester Examination Time Table & Solved Materials
 
-Based on the official University notification (Dated: 24-11-2026):
+Based on the confirmed University Hall Ticket / Time Table (Dec 2026):
 
 | Date | Day | Time | Course Code | Subject Name | Status / PDF | Online Web Viewer |
 |:---:|:---:|:---:|:---:|:---|:---:|:---:|
-| **02-12-2026** | Wednesday | 02:00 PM – 05:00 PM | **DCCA513** | **Software Engineering** | [📥 Download PDF](pdfs/DCCA513_Software_Engineering_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf) | [🌐 Read Online](web-viewers/DCCA513_Software_Engineering.html) |
-| **21-12-2026** | Monday | 02:00 PM – 03:30 PM | **DSCA517** | **Quantitative Technique (SEC)** | *⏳ In Preparation* | *⏳ Coming Soon* |
-| **26-12-2026** | Saturday | 02:00 PM – 05:00 PM | **DCCA511** | **Web Programming** | [📥 Download PDF](pdfs/DCCA511_Web_Programming_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf) | [🌐 Read Online](web-viewers/DCCA511_Web_Programming.html) |
-| **29-12-2026** | Tuesday | 02:00 PM – 05:00 PM | **DCCA512** | **Data Analytics** | [📥 Download PDF](pdfs/DCCA512_Data_Analytics_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf) | [🌐 Read Online](web-viewers/DCCA512_Data_Analytics.html) |
-| **31-12-2026** | Thursday | 02:00 PM – 05:00 PM | **DCCA514** | **Cryptography and Network Security** | [📥 Download PDF](pdfs/DCCA514_Cryptography_Network_Security_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf) | [🌐 Read Online](web-viewers/DCCA514_Cryptography_Network_Security.html) |
+| **07-12-2026** | Monday | 02:00 PM – 05:00 PM | **DCCA512** | **Data Analytics** | [📥 Download PDF](pdfs/DCCA512_Data_Analytics_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf) | [🌐 Read Online](web-viewers/DCCA512_Data_Analytics.html) |
+| **09-12-2026** | Wednesday | 02:00 PM – 05:00 PM | **DCCA514** | **Cryptography and Network Security** | [📥 Download PDF](pdfs/DCCA514_Cryptography_Network_Security_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf) | [🌐 Read Online](web-viewers/DCCA514_Cryptography_Network_Security.html) |
+| **11-12-2026** | Friday | 02:00 PM – 03:30 PM | **DSCA517** | **Quantitative Technique (SEC)** | *⏳ In Preparation* | *⏳ Coming Soon* |
+| **14-12-2026** | Monday | 02:00 PM – 05:00 PM | **DCCA513** | **Software Engineering** | [📥 Download PDF](pdfs/DCCA513_Software_Engineering_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf) | [🌐 Read Online](web-viewers/DCCA513_Software_Engineering.html) |
+| **16-12-2026** | Wednesday | 02:00 PM – 05:00 PM | **DCCA511** | **Web Programming** | [📥 Download PDF](pdfs/DCCA511_Web_Programming_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf) | [🌐 Read Online](web-viewers/DCCA511_Web_Programming.html) |
 
 ---
 
@@ -36,8 +36,29 @@ Every subject in this repository has been thoroughly compiled and solved followi
 
 ---
 
-### 1. DCCA513: Software Engineering
-* **Exam Date:** 02-12-2026 (Wednesday)
+### 1. DCCA512: Data Analytics
+* **Exam Date:** 07-12-2026 (Monday, 02:00 PM)
+* **Coverage:**
+  * Descriptive vs Inferential Statistics, Mean/Median/Mode, Variance, and Standard Deviation.
+  * Data pre-processing, handling missing values, outlier detection, and data visualization (Matplotlib/Seaborn).
+  * Supervised vs Unsupervised Machine Learning, Linear/Logistic Regression, Decision Trees, K-Means Clustering, and Model Evaluation metrics (Confusion Matrix, Precision, Recall, F1-Score).
+* [📥 Download Data Analytics PDF](pdfs/DCCA512_Data_Analytics_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf)
+
+### 2. DCCA514: Cryptography and Network Security
+* **Exam Date:** 09-12-2026 (Wednesday, 02:00 PM)
+* **Coverage:**
+  * **Unit I:** OSI Security Architecture, Security Attacks (Active vs Passive), Classical Encryption (Caesar, Playfair, Hill, Vigenère, Rail Fence).
+  * **Unit II:** Modern Symmetric Ciphers (DES round structure, 3DES, AES 128-bit state matrix, Block Cipher Modes of Operation: ECB, CBC, CFB, OFB, CTR).
+  * **Unit III:** Asymmetric Key Cryptography, Number Theory (Modular Arithmetic, Euler's Totient, Fermat's Little Theorem), RSA Algorithm with full numericals, Diffie-Hellman Key Exchange, and Man-in-the-Middle Attack.
+  * **Unit IV:** Cryptographic Hash Functions (SHA-512, MD5), HMAC, Digital Signatures (DSS), Kerberos Authentication, X.509 Certificates, IPsec (AH & ESP), SSL/TLS Protocol Stack, and Firewalls.
+* [📥 Download Cryptography & Network Security PDF](pdfs/DCCA514_Cryptography_Network_Security_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf)
+
+### 3. DSCA517: Quantitative Technique (SEC)
+* **Exam Date:** 11-12-2026 (Friday, 02:00 PM)
+* **Status:** *⏳ Material currently in preparation.*
+
+### 4. DCCA513: Software Engineering
+* **Exam Date:** 14-12-2026 (Monday, 02:00 PM)
 * **Coverage:**
   * **Unit I:** Software Crisis, SDLC Framework, Waterfall, Prototyping, Spiral, Incremental, and Agile (Scrum).
   * **Unit II:** Requirement Engineering, Feasibility Analysis, SRS (IEEE 830), Cohesion & Coupling, DFD Levels, and UML Diagrams.
@@ -45,34 +66,13 @@ Every subject in this repository has been thoroughly compiled and solved followi
   * **Unit IV:** 4 Maintenance Types, Reverse/Re-engineering, SQA, Basic COCOMO Model, and RMMM Risk Planning.
 * [📥 Download Software Engineering PDF](pdfs/DCCA513_Software_Engineering_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf)
 
-### 2. DSCA517: Quantitative Technique (SEC)
-* **Exam Date:** 21-12-2026 (Monday)
-* **Status:** *⏳ Material currently in preparation.*
-
-### 3. DCCA511: Web Programming
-* **Exam Date:** 26-12-2026 (Saturday)
+### 5. DCCA511: Web Programming
+* **Exam Date:** 16-12-2026 (Wednesday, 02:00 PM)
 * **Coverage:**
   * HTML5 semantic tags, CSS3 Box Model, Flexbox, and Grid layouts.
   * JavaScript DOM manipulation, ES6 features, event handling, and form validation.
   * PHP server-side scripting, superglobals (`$_GET`, `$_POST`, `$_SESSION`), MySQL database connectivity, and XML/JSON parsers.
 * [📥 Download Web Programming PDF](pdfs/DCCA511_Web_Programming_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf)
-
-### 4. DCCA512: Data Analytics
-* **Exam Date:** 29-12-2026 (Tuesday)
-* **Coverage:**
-  * Descriptive vs Inferential Statistics, Mean/Median/Mode, Variance, and Standard Deviation.
-  * Data pre-processing, handling missing values, outlier detection, and data visualization (Matplotlib/Seaborn).
-  * Supervised vs Unsupervised Machine Learning, Linear/Logistic Regression, Decision Trees, K-Means Clustering, and Model Evaluation metrics (Confusion Matrix, Precision, Recall, F1-Score).
-* [📥 Download Data Analytics PDF](pdfs/DCCA512_Data_Analytics_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf)
-
-### 5. DCCA514: Cryptography and Network Security
-* **Exam Date:** 31-12-2026 (Thursday)
-* **Coverage:**
-  * **Unit I:** OSI Security Architecture, Security Attacks (Active vs Passive), Classical Encryption (Caesar, Playfair, Hill, Vigenère, Rail Fence).
-  * **Unit II:** Modern Symmetric Ciphers (DES round structure, 3DES, AES 128-bit state matrix, Block Cipher Modes of Operation: ECB, CBC, CFB, OFB, CTR).
-  * **Unit III:** Asymmetric Key Cryptography, Number Theory (Modular Arithmetic, Euler's Totient, Fermat's Little Theorem), RSA Algorithm with full numericals, Diffie-Hellman Key Exchange, and Man-in-the-Middle Attack.
-  * **Unit IV:** Cryptographic Hash Functions (SHA-512, MD5), HMAC, Digital Signatures (DSS), Kerberos Authentication, X.509 Certificates, IPsec (AH & ESP), SSL/TLS Protocol Stack, and Firewalls.
-* [📥 Download Cryptography & Network Security PDF](pdfs/DCCA514_Cryptography_Network_Security_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf)
 
 ---
 
