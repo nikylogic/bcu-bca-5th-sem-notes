@@ -21,7 +21,7 @@ Based on the confirmed University Hall Ticket / Time Table (Dec 2026):
 |:---:|:---:|:---:|:---:|:---|:---:|:---:|
 | **07-12-2026** | Monday | 02:00 PM – 05:00 PM | **DCCA512** | **Data Analytics** | [📥 Download PDF](pdfs/DCCA512_Data_Analytics_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf) | [🌐 Read Online](web-viewers/DCCA512_Data_Analytics.html) |
 | **09-12-2026** | Wednesday | 02:00 PM – 05:00 PM | **DCCA514** | **Cryptography and Network Security** | [📥 Download PDF](pdfs/DCCA514_Cryptography_Network_Security_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf) | [🌐 Read Online](web-viewers/DCCA514_Cryptography_Network_Security.html) |
-| **11-12-2026** | Friday | 02:00 PM – 03:30 PM | **DSCA517** | **Quantitative Technique (SEC)** | *⏳ In Preparation* | *⏳ Coming Soon* |
+| **11-12-2026** | Friday | 02:00 PM – 03:30 PM | **DSCA517** | **Quantitative Technique (SEC)** | [📥 Download PDF](pdfs/DSCA517_Quantitative_Technique_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf) | [🌐 Read Online](web-viewers/DSCA517_Quantitative_Technique.html) |
 | **14-12-2026** | Monday | 02:00 PM – 05:00 PM | **DCCA513** | **Software Engineering** | [📥 Download PDF](pdfs/DCCA513_Software_Engineering_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf) | [🌐 Read Online](web-viewers/DCCA513_Software_Engineering.html) |
 | **16-12-2026** | Wednesday | 02:00 PM – 05:00 PM | **DCCA511** | **Web Programming** | [📥 Download PDF](pdfs/DCCA511_Web_Programming_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf) | [🌐 Read Online](web-viewers/DCCA511_Web_Programming.html) |
 
@@ -55,7 +55,11 @@ Every subject in this repository has been thoroughly compiled and solved followi
 
 ### 3. DSCA517: Quantitative Technique (SEC)
 * **Exam Date:** 11-12-2026 (Friday, 02:00 PM)
-* **Status:** *⏳ Material currently in preparation.*
+* **Coverage (All 5 Model Papers · Sections A, B & C):**
+  * **Section A (2 Marks · 30 Questions):** HCF/LCM, divisibility, profit & discount, permutations/combinations (`^7P_2`, `^9C_2`, `^{10}C_8`), probability, logarithms, progressions, approximation & Vedic shortcuts.
+  * **Section B (5 Marks · 30 Questions):** Remainder HCF/LCM, income & expenditure ratios, time & work, pipes & cisterns, AP/GP problems, averages, surface areas, data interpretation tables, and plotted Line Graph.
+  * **Section C (10 Marks · 5+5 Sub-Problems):** Partnerships, election votes, mixtures, alternate-day work, trains & relative speed, perpendicular roads, quadratic equations, Elimination Method, plus Pie Chart & Vertical Bar Graph visualizations.
+* [📥 Download Quantitative Technique PDF](pdfs/DSCA517_Quantitative_Technique_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf)
 
 ### 4. DCCA513: Software Engineering
 * **Exam Date:** 14-12-2026 (Monday, 02:00 PM)

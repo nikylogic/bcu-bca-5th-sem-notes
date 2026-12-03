@@ -43,6 +43,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://nikylogic.github.io/bcu-bca-5th-sem-notes/web-viewers/DSCA517_Quantitative_Technique.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <!-- Markdown Sources for AI Agents -->
   <url>
     <loc>https://nikylogic.github.io/bcu-bca-5th-sem-notes/markdown/DCCA513_Software_Engineering.md</loc>
@@ -59,6 +65,12 @@
   <url>
     <loc>https://nikylogic.github.io/bcu-bca-5th-sem-notes/markdown/DCCA514_Cryptography_Network_Security.md</loc>
     <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nikylogic.github.io/bcu-bca-5th-sem-notes/markdown/DSCA517_Quantitative_Technique.md</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

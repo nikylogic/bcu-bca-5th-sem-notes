@@ -1,0 +1,3640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BCU BCA 5th Sem — Quantitative Technique (DSCA517) Solved Question Bank by Nikhil P</title>
+  
+  <!-- MathJax 3 with SVG vector rendering for razor-sharp math printouts -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']]
+      },
+      svg: {
+        fontCache: 'global'
+      }
+    };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+
+  <style>
+    /* Minimalist Publication Styling */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    
+    html {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      color: #1a1a1a;
+      background-color: #ffffff;
+      max-width: 860px;
+      margin: 30px auto;
+      padding: 0 24px;
+    }
+
+    /* Main Cover / Document Header */
+    .doc-header {
+      text-align: center;
+      border-bottom: 2px solid #1a1a1a;
+      padding-bottom: 16px;
+      margin-bottom: 32px;
+    }
+
+    .doc-title {
+      font-size: 23px;
+      font-weight: 700;
+      color: #111111;
+      text-transform: uppercase;
+      letter-spacing: -0.2px;
+      margin: 0 0 6px 0;
+    }
+
+    .doc-author {
+      font-size: 14px;
+      font-weight: 500;
+      color: #4b5563;
+      letter-spacing: 0.2px;
+    }
+
+    /* Major Section / Part Header */
+    .part-header {
+      font-size: 18px;
+      font-weight: 700;
+      text-transform: uppercase;
+      background: #f8fafc;
+      color: #0f172a;
+      padding: 10px 16px;
+      border-left: 5px solid #0f172a;
+      margin-top: 45px;
+      margin-bottom: 22px;
+      letter-spacing: 0.5px;
+      border-radius: 0 4px 4px 0;
+    }
+
+    /* Model Paper Divider Banner */
+    .paper-header {
+      font-size: 15px;
+      font-weight: 700;
+      color: #1e293b;
+      border-bottom: 2px solid #334155;
+      padding-bottom: 6px;
+      margin-top: 32px;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* Question Header: Distinct Left Accent Bar */
+    h3, h3.q-header {
+      font-size: 16.5px;
+      font-weight: 600;
+      color: #111111;
+      margin-top: 24px;
+      margin-bottom: 12px;
+      border-left: 4px solid #1a1a1a;
+      padding-left: 11px;
+      line-height: 1.45;
+    }
+
+    /* Subheadings: Clean semibold, comfortable margins */
+    h4 {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: #222222;
+      margin-top: 18px;
+      margin-bottom: 8px;
+    }
+
+    h5 {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #333333;
+      margin-top: 14px;
+      margin-bottom: 6px;
+    }
+
+    p {
+      font-size: 14px;
+      color: #222222;
+      margin: 8px 0;
+      line-height: 1.6;
+    }
+
+    ol, ul {
+      margin: 8px 0;
+      padding-left: 24px;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    li {
+      margin-bottom: 5px;
+    }
+
+    /* Question-to-Question Divider Only */
+    hr, hr.q-divider {
+      border: none;
+      border-top: 1px solid #e2e8f0;
+      margin: 26px 0;
+    }
+
+    /* Refined, Minimal Bold (Semibold instead of heavy black) */
+    strong, b {
+      color: #111;
+      font-weight: 600;
+    }
+
+    /* Tables (Clean, Publication Grade) */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 13px;
+    }
+
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 7px 11px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background-color: #f1f5f9 !important;
+      font-weight: 600;
+      color: #0f172a;
+    }
+
+    /* Code Blocks & ASCII Diagrams */
+    pre {
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 4px;
+      padding: 10px 14px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 12px;
+      line-height: 1.45;
+      color: #1e293b;
+      margin: 12px 0;
+      overflow-x: auto;
+    }
+
+    code {
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 12.5px;
+      background-color: #f1f5f9;
+      padding: 2px 5px;
+      border-radius: 3px;
+      color: #0f172a;
+    }
+
+    pre code {
+      background-color: transparent;
+      padding: 0;
+      border-radius: 0;
+      color: inherit;
+    }
+
+    /* Math Formulas */
+    .math-formula {
+      text-align: center;
+      margin: 12px 0;
+      overflow-x: auto;
+    }
+
+    /* ============================================================ */
+    /* PRINT MEDIA RULES: ZERO SMUDGES, ZERO STRANDED LINES         */
+    /* ============================================================ */
+    @page {
+      size: A4 portrait;
+      margin: 13mm 13mm 13mm 13mm;
+    }
+
+    @media print {
+      body {
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        font-size: 9.8pt !important;
+        line-height: 1.48 !important;
+        color: #111 !important;
+      }
+
+      .doc-header {
+        margin-bottom: 18px !important;
+        padding-bottom: 10px !important;
+      }
+
+      .doc-title {
+        font-size: 16pt !important;
+      }
+
+      .doc-author {
+        font-size: 10pt !important;
+      }
+
+      .part-header {
+        page-break-before: always !important;
+        break-before: page !important;
+        font-size: 12.5pt !important;
+        padding: 7px 12px !important;
+        margin-top: 24px !important;
+        margin-bottom: 14px !important;
+        break-after: avoid !important;
+        page-break-after: avoid !important;
+      }
+
+      .part-header:first-of-type {
+        page-break-before: avoid !important;
+        break-before: avoid !important;
+        margin-top: 10px !important;
+      }
+
+      .paper-header {
+        font-size: 11pt !important;
+        margin-top: 18px !important;
+        margin-bottom: 10px !important;
+        padding-bottom: 3px !important;
+        break-after: avoid !important;
+        page-break-after: avoid !important;
+      }
+
+      h3, h3.q-header {
+        font-size: 11.5pt !important;
+        margin-top: 16px !important;
+        margin-bottom: 8px !important;
+        padding-left: 8px !important;
+        border-left: 3.5px solid #1a1a1a !important;
+        break-after: avoid !important;
+        page-break-after: avoid !important;
+      }
+
+      h4 {
+        font-size: 10.5pt !important;
+        margin-top: 12px !important;
+        margin-bottom: 5px !important;
+        break-after: avoid !important;
+        page-break-after: avoid !important;
+      }
+
+      p, ol, ul {
+        font-size: 9.8pt !important;
+        line-height: 1.46 !important;
+        margin: 5px 0 !important;
+      }
+
+      /* Prevent list items with formulas from being chopped in half */
+      li {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+
+      .q-item {
+        break-inside: auto !important;
+      }
+
+      table {
+        font-size: 8.8pt !important;
+        margin: 10px 0 !important;
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+
+      th, td {
+        padding: 4.5px 7.5px !important;
+      }
+
+      pre {
+        font-size: 8.2pt !important;
+        padding: 7px 11px !important;
+        margin: 7px 0 !important;
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+
+      .math-formula {
+        margin: 7px 0 !important;
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+
+      svg {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+        max-width: 100% !important;
+        height: auto !important;
+      }
+
+      hr, hr.q-divider {
+        margin: 16px 0 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- MASTER DOCUMENT HEADER -->
+  <div class="doc-header">
+    <div class="doc-title">BCU BCA 5th Sem &mdash; Quantitative Technique (DSCA517) Solved Question Bank</div>
+    <div class="doc-author">Solved Question Bank by Nikhil P</div>
+  </div>
+
+  <!-- PART I: SECTION A -->
+  <div class="part-header" style="page-break-before: avoid !important; break-before: avoid !important;">
+    PART I: SECTION A &mdash; 2 MARKS QUESTIONS (Papers 1 to 5)
+  </div>
+
+<div class="paper-header">Model Question Paper &ndash; 1</div>
+<div class="q-item">
+  <h3 class="q-header">Q1. Define Highest Common Factor (HCF) with an example.</h3>
+  <div class="q-content"><strong>Highest Common Factor (HCF)</strong> (also known as the <strong>Greatest Common Divisor, GCD</strong>) of two or more positive integers is the largest positive integer that divides each of the given numbers completely without leaving any remainder.
+      <br><br>
+      <strong>Rule (Prime Factorization Method):</strong> Express each number as a product of its prime factors; the HCF is the product of the <strong>smallest powers of all common prime factors</strong>.
+      <br><br>
+      <strong>Example:</strong> Find the HCF of \(24\) and \(36\).
+      <ul>
+        <li>\(24 = 2^3 \times 3^1\)</li>
+        <li>\(36 = 2^2 \times 3^2\)</li>
+        <li>Common prime factors with lowest powers: \(2^2\) and \(3^1\)</li>
+      </ul>
+      <div class="math-formula">
+        \[\text{HCF}(24, 36) = 2^2 \times 3^1 = 4 \times 3 = 12\]
+      </div>
+      Therefore, the HCF of \(24\) and \(36\) is \(12\).</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q2. Find the smallest digit that can replace * in 45*62 so that the number is exactly divisible by 9.</h3>
+  <div class="q-content"><strong>Divisibility Rule for 9:</strong> A number is exactly divisible by \(9\) if and only if the <strong>sum of its digits</strong> is divisible by \(9\).
+      <br><br>
+      <strong>Step-by-Step Solution:</strong>
+      <br>
+      Let the missing digit replacing \(*\) in \(45*62\) be \(x\), where \(x \in \{0, 1, 2, \dots, 9\}\).
+      <div class="math-formula">
+        \[\text{Sum of digits} = 4 + 5 + x + 6 + 2 = 17 + x\]
+      </div>
+      For \(45x62\) to be divisible by \(9\), \(17 + x\) must be a multiple of \(9\). The smallest multiple of \(9\) greater than or equal to \(17\) is \(18\):
+      <div class="math-formula">
+        \[17 + x = 18 \implies x = 18 - 17 = 1\]
+      </div>
+      <em>(The next multiple is \(27\), which gives \(x = 10\), not a single digit. Check: \(45162 \div 9 = 5018\).)</em>
+      <br><br>
+      <strong>Final Answer:</strong> \(1\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q3. An article is purchased for &#8377;1,200, marked at &#8377;1,500 and sold at a discount of 10%. Find the profit percentage.</h3>
+  <div class="q-content"><strong>Given:</strong>
+      <ul>
+        <li>Cost Price (\(\text{CP}\)) \(= \text{₹}1,200\)</li>
+        <li>Marked Price (\(\text{MP}\)) \(= \text{₹}1,500\)</li>
+        <li>Discount \(= 10\%\) on \(\text{MP}\)</li>
+      </ul>
+      <strong>Formulas:</strong>
+      <div class="math-formula">
+        \[\text{SP} = \text{MP} - \text{Discount}, \qquad \text{Profit} = \text{SP} - \text{CP}, \qquad \text{Profit}\% = \left(\frac{\text{Profit}}{\text{CP}}\right) \times 100\%\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Discount Amount:</strong>
+          \[\text{Discount} = 10\% \text{ of } 1500 = \frac{10}{100} \times 1500 = \text{₹}150\]
+        </li>
+        <li><strong>Selling Price (\(\text{SP}\)):</strong>
+          \[\text{SP} = 1500 - 150 = \text{₹}1,350\]
+        </li>
+        <li><strong>Profit:</strong>
+          \[\text{Profit} = 1350 - 1200 = \text{₹}150\]
+        </li>
+        <li><strong>Profit Percentage:</strong>
+          \[\text{Profit}\% = \left(\frac{150}{1200}\right) \times 100\% = \frac{1}{8} \times 100\% = 12.5\%\]
+        </li>
+      </ol>
+      <strong>Final Answer:</strong> \(12.5\%\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q4. Define Permutation with an example.</h3>
+  <div class="q-content"><strong>Permutation</strong> is an <strong>ordered arrangement</strong> of all or part of a set of distinct objects, where the <strong>order of selection matters</strong>.
+      <br><br>
+      <strong>Formula:</strong> The number of permutations of \(n\) distinct objects taken \(r\) at a time (\(0 \le r \le n\)) is denoted by \({}^nP_r\) or \(P(n, r)\) and is given by:
+      <div class="math-formula">
+        \[{}^nP_r = \frac{n!}{(n - r)!}\]
+      </div>
+      <strong>Example:</strong> Find the number of \(2\)-letter arrangements that can be formed from the \(3\) distinct letters \(\{A, B, C\}\) without repetition (\(n = 3, r = 2\)):
+      <div class="math-formula">
+        \[{}^3P_2 = \frac{3!}{(3 - 2)!} = \frac{3!}{1!} = \frac{6}{1} = 6\]
+      </div>
+      The \(6\) possible ordered arrangements are \(AB, BA, AC, CA, BC,\) and \(CB\).</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q5. Evaluate: 6! &divide; 4!</h3>
+  <div class="q-content"><strong>Rule (Factorial Definition):</strong> For any positive integer \(n\), \(n! = n \times (n - 1) \times \dots \times 2 \times 1 = n \times (n - 1)!\).
+      <br><br>
+      <strong>Step-by-Step Solution:</strong>
+      <div class="math-formula">
+        \[\frac{6!}{4!} = \frac{6 \times 5 \times 4!}{4!} = 6 \times 5 = 30\]
+      </div>
+      <em>(Verification: \(6! = 720\) and \(4! = 24\), so \(720 \div 24 = 30\).)</em>
+      <br><br>
+      <strong>Final Answer:</strong> \(30\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q6. A fair die is rolled once. Find the probability of getting a multiple of 3.</h3>
+  <div class="q-content"><strong>Formula:</strong> For equally likely outcomes, the probability of an event \(E\) is:
+      <div class="math-formula">
+        \[P(E) = \frac{n(E)}{n(S)}\]
+      </div>
+      where \(n(E)\) is the number of favorable outcomes and \(n(S)\) is the total number of outcomes in the sample space \(S\).
+      <br><br>
+      <strong>Step-by-Step Solution:</strong>
+      <ul>
+        <li><strong>Sample Space (\(S\)):</strong> Rolling a fair \(6\)-sided die once gives:
+          \[S = \{1, 2, 3, 4, 5, 6\} \implies n(S) = 6\]
+        </li>
+        <li><strong>Favorable Event (\(E\)):</strong> Outcomes that are multiples of \(3\):
+          \[E = \{3, 6\} \implies n(E) = 2\]
+        </li>
+        <li><strong>Probability:</strong>
+          \[P(E) = \frac{n(E)}{n(S)} = \frac{2}{6} = \frac{1}{3}\]
+        </li>
+      </ul>
+      <strong>Final Answer:</strong> \(\frac{1}{3}\)</div>
+</div>
+<hr class="q-divider" />
+
+<div class="paper-header">Model Question Paper &ndash; 2</div>
+<div class="q-item">
+  <h3 class="q-header">Q1. When a number is divided by 17, the quotient is 22 and the remainder is 6. Find the number.</h3>
+  <div class="q-content"><strong>Given:</strong> Divisor (\(d\)) \(= 17\), Quotient (\(q\)) \(= 22\), Remainder (\(r\)) \(= 6\).
+      <br><br>
+      <strong>Formula (Division Algorithm):</strong>
+      <div class="math-formula">
+        \[\text{Dividend (Number)} = (\text{Divisor} \times \text{Quotient}) + \text{Remainder}\]
+      </div>
+      <strong>Step-by-step Calculation:</strong>
+      <div class="math-formula">
+        \[\begin{aligned}
+        \text{Number} &= (17 \times 22) + 6 \\
+        &= 374 + 6 \\
+        &= 380
+        \end{aligned}\]
+      </div>
+      <strong>Final Answer:</strong> \(380\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q2. Express the ratio 2.5 kg : 750 g in its simplest form.</h3>
+  <div class="q-content"><strong>Rule:</strong> Both quantities in a ratio must be converted to the same unit before simplifying by dividing by their Highest Common Factor (HCF).
+      <ul>
+        <li><strong>Step 1 (Unit Conversion):</strong> Since \(1\text{ kg} = 1000\text{ g}\),
+          <div class="math-formula">
+            \[2.5\text{ kg} = 2.5 \times 1000\text{ g} = 2500\text{ g}\]
+          </div>
+        </li>
+        <li><strong>Step 2 (Form Ratio &amp; Simplify):</strong> Divide both terms of \(2500 : 750\) by their HCF (\(250\)):
+          <div class="math-formula">
+            \[2500 : 750 = \frac{2500}{250} : \frac{750}{250} = 10 : 3\]
+          </div>
+        </li>
+      </ul>
+      <strong>Final Answer:</strong> \(10 : 3\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q3. The average marks of 8 students are 65. If another student who scored 74 marks joins the group, find the new average.</h3>
+  <div class="q-content"><strong>Formula:</strong>
+      <div class="math-formula">
+        \[\text{Average} = \frac{\text{Sum of observations}}{\text{Number of observations}} \implies \text{Sum} = \text{Average} \times \text{Number of observations}\]
+      </div>
+      <strong>Step-by-step Calculation:</strong>
+      <ul>
+        <li><strong>Original Total Marks (8 students):</strong> \(8 \times 65 = 520\)</li>
+        <li><strong>New Total Marks (9 students):</strong> \(520 + 74 = 594\)</li>
+        <li><strong>New Average:</strong>
+          <div class="math-formula">
+            \[\text{New Average} = \frac{594}{9} = 66\]
+          </div>
+        </li>
+      </ul>
+      <strong>Final Answer:</strong> \(66\text{ marks}\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q4. Find the value of \({}^7P_2\).</h3>
+  <div class="q-content"><strong>Formula (Permutation):</strong>
+      <div class="math-formula">
+        \[{}^nP_r = \frac{n!}{(n - r)!}\]
+      </div>
+      <strong>Step-by-step Substitution (\(n = 7, r = 2\)):</strong>
+      <div class="math-formula">
+        \[{}^7P_2 = \frac{7!}{(7 - 2)!} = \frac{7!}{5!} = \frac{7 \times 6 \times 5!}{5!} = 7 \times 6 = 42\]
+      </div>
+      <strong>Final Answer:</strong> \(42\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q5. Find 12.5% of 720 using a time-saving shortcut.</h3>
+  <div class="q-content"><strong>Shortcut Rule (Fraction Equivalent):</strong> Memorize the standard percentage-to-fraction conversion \(12.5\% = \frac{12.5}{100} = \frac{1}{8}\). Simply divide the given number by \(8\) instead of multiplying by \(12.5\) and dividing by \(100\).
+      <br><br>
+      <strong>Step-by-step Calculation:</strong>
+      <div class="math-formula">
+        \[12.5\% \text{ of } 720 = \frac{1}{8} \times 720 = \frac{720}{8} = 90\]
+      </div>
+      <strong>Final Answer:</strong> \(90\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q6. Find the volume of a sphere whose radius is 3 cm. Express the answer in terms of \(\pi\).</h3>
+  <div class="q-content"><strong>Formula:</strong> The volume \(V\) of a sphere with radius \(r\) is given by:
+      <div class="math-formula">
+        \[V = \frac{4}{3}\pi r^3\]
+      </div>
+      <strong>Step-by-step Substitution (\(r = 3\text{ cm}\)):</strong>
+      <div class="math-formula">
+        \[\begin{aligned}
+        V &= \frac{4}{3} \times \pi \times (3)^3 \\
+        &= \frac{4}{3} \times \pi \times 27 \\
+        &= 4 \times 9 \times \pi \\
+        &= 36\pi\text{ cm}^3
+        \end{aligned}\]
+      </div>
+      <strong>Final Answer:</strong> \(36\pi\text{ cm}^3\)</div>
+</div>
+<hr class="q-divider" />
+
+<div class="paper-header">Model Question Paper &ndash; 3</div>
+<div class="q-item">
+  <h3 class="q-header">Q1. Define Least Common Multiple (LCM) with an example.</h3>
+  <div class="q-content"><strong>Least Common Multiple (LCM)</strong> of two or more positive integers is the <strong>smallest positive integer</strong> that is completely divisible by each of the given numbers without leaving any remainder.
+      <br><br>
+      <strong>Rule (Prime Factorization Method):</strong> Express each number as a product of its prime factors; the LCM is the product of the <strong>highest powers of all prime factors</strong> occurring in any of the numbers.
+      <br><br>
+      <strong>Example:</strong> Find the LCM of \(12\) and \(18\).
+      <ul>
+        <li>\(12 = 2^2 \times 3^1\)</li>
+        <li>\(18 = 2^1 \times 3^2\)</li>
+        <li>Highest powers of all prime factors present: \(2^2\) and \(3^2\)</li>
+      </ul>
+      <div class="math-formula">
+        \[\text{LCM}(12, 18) = 2^2 \times 3^2 = 4 \times 9 = 36\]
+      </div>
+      <em>(Verification: \(36 \div 12 = 3\) and \(36 \div 18 = 2\), and no smaller positive integer is divisible by both \(12\) and \(18\).)</em>
+      <br><br>
+      <strong>Final Answer:</strong> Therefore, the LCM of \(12\) and \(18\) is \(36\).</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q2. A student obtains 320 marks out of 400 marks in an examination. Find the percentage of marks obtained.</h3>
+  <div class="q-content"><strong>Given:</strong>
+      <ul>
+        <li>Marks Obtained \(= 320\)</li>
+        <li>Total Marks \(= 400\)</li>
+      </ul>
+      <strong>Formula:</strong>
+      <div class="math-formula">
+        \[\text{Percentage} = \left(\frac{\text{Marks Obtained}}{\text{Total Marks}}\right) \times 100\%\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <div class="math-formula">
+        \[\begin{aligned}
+        \text{Percentage} &= \left(\frac{320}{400}\right) \times 100\% \\
+        &= \frac{320}{4}\% \\
+        &= 80\%
+        \end{aligned}\]
+      </div>
+      <strong>Final Answer:</strong> \(80\%\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q3. A worker completes a job in 20 days. If the worker's efficiency increases by 25%, find the new time required.</h3>
+  <div class="q-content"><strong>Rule (Inverse Proportion):</strong> For a fixed amount of work (\(\text{Work} = \text{Efficiency} \times \text{Time}\)), time required is <strong>inversely proportional</strong> to efficiency:
+      <div class="math-formula">
+        \[E_1 \times T_1 = E_2 \times T_2 \implies T_2 = \left(\frac{E_1}{E_2}\right) \times T_1\]
+      </div>
+      <strong>Given:</strong>
+      <ul>
+        <li>Original time (\(T_1\)) \(= 20\text{ days}\)</li>
+        <li>Let original efficiency (\(E_1\)) \(= 100\%\)</li>
+        <li>New efficiency (\(E_2\)) after a \(25\%\) increase \(= 100\% + 25\% = 125\%\)</li>
+      </ul>
+      <strong>Step-by-Step Solution:</strong>
+      <div class="math-formula">
+        \[\begin{aligned}
+        T_2 &= \left(\frac{100}{125}\right) \times 20 \\
+        &= \frac{4}{5} \times 20 \\
+        &= 4 \times 4 = 16\text{ days}
+        \end{aligned}\]
+      </div>
+      <em>(Verification: Total work \(= 100 \times 20 = 2000\text{ units}\); at \(125\text{ units/day}\), time \(= 2000 \div 125 = 16\text{ days}\).)</em>
+      <br><br>
+      <strong>Final Answer:</strong> \(16\text{ days}\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q4. Find the value of \({}^9C_2\).</h3>
+  <div class="q-content"><strong>Formula (Combination):</strong> The number of combinations of \(n\) distinct objects taken \(r\) at a time (\(0 \le r \le n\)) is given by:
+      <div class="math-formula">
+        \[{}^nC_r = \frac{n!}{r!\,(n - r)!}\]
+      </div>
+      <strong>Step-by-Step Substitution (\(n = 9,\, r = 2\)):</strong>
+      <div class="math-formula">
+        \[\begin{aligned}
+        {}^9C_2 &= \frac{9!}{2!\,(9 - 2)!} \\
+        &= \frac{9!}{2!\,7!} \\
+        &= \frac{9 \times 8 \times 7!}{(2 \times 1) \times 7!} \\
+        &= \frac{9 \times 8}{2} = \frac{72}{2} = 36
+        \end{aligned}\]
+      </div>
+      <strong>Final Answer:</strong> \(36\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q5. Evaluate: \(\log_3 81 + \log_2 32\).</h3>
+  <div class="q-content"><strong>Rule (Logarithm Identities):</strong> For any base \(b > 0,\, b \neq 1\):
+      <div class="math-formula">
+        \[\log_b(a^k) = k \log_b a \qquad \text{and} \qquad \log_b b = 1 \quad \left(\text{hence } \log_b(b^k) = k\right)\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li>Express \(81\) as a power of \(3\) and \(32\) as a power of \(2\):
+          \[81 = 3^4, \qquad 32 = 2^5\]
+        </li>
+        <li>Evaluate each logarithm separately:
+          \[\log_3 81 = \log_3(3^4) = 4 \log_3 3 = 4 \times 1 = 4\]
+          \[\log_2 32 = \log_2(2^5) = 5 \log_2 2 = 5 \times 1 = 5\]
+        </li>
+        <li>Add the two values:
+          \[\log_3 81 + \log_2 32 = 4 + 5 = 9\]
+        </li>
+      </ol>
+      <strong>Final Answer:</strong> \(9\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q6. Find the value of \(95 \times 105\) using the Difference of Squares Method.</h3>
+  <div class="q-content"><strong>Formula (Difference of Squares Identity):</strong>
+      <div class="math-formula">
+        \[(a - b)(a + b) = a^2 - b^2\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <br>
+      Rewrite \(95\) and \(105\) symmetrically around their midpoint \(a = 100\) with \(b = 5\):
+      <ul>
+        <li>\(95 = 100 - 5\)</li>
+        <li>\(105 = 100 + 5\)</li>
+      </ul>
+      Apply the identity \((a - b)(a + b) = a^2 - b^2\):
+      <div class="math-formula">
+        \[\begin{aligned}
+        95 \times 105 &= (100 - 5)(100 + 5) \\
+        &= 100^2 - 5^2 \\
+        &= 10000 - 25 \\
+        &= 9975
+        \end{aligned}\]
+      </div>
+      <strong>Final Answer:</strong> \(9975\)</div>
+</div>
+<hr class="q-divider" />
+
+<div class="paper-header">Model Question Paper &ndash; 4</div>
+<div class="q-item">
+  <h3 class="q-header">Q1. Find the largest four-digit number that is exactly divisible by 72.</h3>
+  <div class="q-content"><strong>Method (Division Algorithm / Remainder Subtraction):</strong> To find the largest \(4\)-digit multiple of \(72\), divide the largest \(4\)-digit number (\(9999\)) by \(72\) and subtract the remainder.
+      <div class="math-formula">
+        \[\text{Dividend} = \text{Divisor} \times \text{Quotient} + \text{Remainder}\]
+      </div>
+      <strong>Step-by-Step Calculation:</strong>
+      <ul>
+        <li>Largest four-digit number \(= 9999\).</li>
+        <li>Divide \(9999\) by \(72\):
+          <div class="math-formula">
+            \[9999 = 72 \times 138 + 63 \quad (\text{Quotient } = 138,\; \text{Remainder } = 63)\]
+          </div>
+        </li>
+        <li>Subtract the remainder \(63\) from \(9999\):
+          <div class="math-formula">
+            \[\text{Required Number} = 9999 - 63 = 9936\]
+          </div>
+        </li>
+        <li><em>Verification:</em> \(9936 \div 72 = 138\) (exact, remainder \(0\)), and \(9936 + 72 = 10008\) (a \(5\)-digit number).</li>
+      </ul>
+      <strong>Final Answer:</strong> \(9936\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q2. An article is purchased for ₹4,800 and sold for ₹5,400. Find the profit percentage.</h3>
+  <div class="q-content"><strong>Given:</strong> Cost Price (\(\text{CP}\)) \(= \text{₹}4,800\), Selling Price (\(\text{SP}\)) \(= \text{₹}5,400\).
+      <br><br>
+      <strong>Formulas:</strong>
+      <div class="math-formula">
+        \[\text{Profit} = \text{SP} - \text{CP}, \qquad \text{Profit Percentage} = \left(\frac{\text{Profit}}{\text{CP}}\right) \times 100\]
+      </div>
+      <strong>Step-by-Step Calculation:</strong>
+      <ul>
+        <li>Calculate Profit:
+          <div class="math-formula">
+            \[\text{Profit} = 5400 - 4800 = \text{₹}600\]
+          </div>
+        </li>
+        <li>Calculate Profit Percentage:
+          <div class="math-formula">
+            \[\text{Profit}\% = \left(\frac{600}{4800}\right) \times 100 = \frac{1}{8} \times 100 = 12.5\%\]
+          </div>
+        </li>
+      </ul>
+      <strong>Final Answer:</strong> \(12.5\%\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q3. If 8 workers complete a job in 15 days, how many days will 10 equally efficient workers take to complete the same job?</h3>
+  <div class="q-content"><strong>Method (Inverse Proportion / Constant Work Principle):</strong> Since all workers are equally efficient, the number of workers (\(W\)) and the number of days (\(D\)) are inversely proportional, meaning total man-days remain constant:
+      <div class="math-formula">
+        \[W_1 \times D_1 = W_2 \times D_2\]
+      </div>
+      <strong>Given:</strong> \(W_1 = 8\text{ workers}\), \(D_1 = 15\text{ days}\), \(W_2 = 10\text{ workers}\). Let \(D_2\) be the required number of days.
+      <br><br>
+      <strong>Step-by-Step Substitution:</strong>
+      <div class="math-formula">
+        \[8 \times 15 = 10 \times D_2\]
+      </div>
+      <div class="math-formula">
+        \[120 = 10 D_2 \implies D_2 = \frac{120}{10} = 12\text{ days}\]
+      </div>
+      <strong>Final Answer:</strong> \(12\text{ days}\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q4. Define Probability with an example.</h3>
+  <div class="q-content"><strong>Definition:</strong> <strong>Probability</strong> is a numerical measure of the likelihood or chance of occurrence of a specific event \(E\) in a random experiment. Its value always lies between \(0\) (impossible event) and \(1\) (certain event), i.e., \(0 \le P(E) \le 1\).
+      <br><br>
+      <strong>Classical Formula:</strong> When all outcomes in the sample space \(S\) are equally likely:
+      <div class="math-formula">
+        \[P(E) = \frac{n(E)}{n(S)} = \frac{\text{Number of favourable outcomes}}{\text{Total number of possible outcomes}}\]
+      </div>
+      <strong>Worked Example:</strong> Consider tossing a fair six-sided die once.
+      <ul>
+        <li>Sample space \(S = \{1, 2, 3, 4, 5, 6\}\), so \(n(S) = 6\).</li>
+        <li>Let \(E\) be the event of getting an even number: \(E = \{2, 4, 6\}\), so \(n(E) = 3\).</li>
+        <li>Probability: \(P(E) = \frac{3}{6} = \frac{1}{2} = 0.5\) (or \(50\%\)).</li>
+      </ul></div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q5. Find the 6th term of the geometric progression 3, 9, 27, 81, ...</h3>
+  <div class="q-content"><strong>Given Geometric Progression (GP):</strong> \(3, 9, 27, 81, \dots\)
+      <ul>
+        <li>First term (\(a\)) \(= 3\)</li>
+        <li>Common ratio (\(r\)) \(= \frac{9}{3} = \frac{27}{9} = 3\)</li>
+        <li>Term position (\(n\)) \(= 6\)</li>
+      </ul>
+      <strong>Formula:</strong> The \(n^{\text{th}}\) term of a GP is given by:
+      <div class="math-formula">
+        \[T_n = a \cdot r^{n - 1}\]
+      </div>
+      <strong>Step-by-Step Substitution:</strong>
+      <div class="math-formula">
+        \[T_6 = 3 \times 3^{6 - 1} = 3 \times 3^5 = 3 \times 243 = 729\]
+      </div>
+      <strong>Final Answer:</strong> \(729\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q6. Estimate 19.8% of 603 using a suitable approximation technique.</h3>
+  <div class="q-content"><strong>Technique (Percentage Decomposition &amp; Compatible Number Rounding):</strong> Express \(19.8\%\) as \((20\% - 0.2\%)\) and round \(603\) to the nearest compatible hundred, \(600\).
+      <br><br>
+      <strong>Step-by-Step Estimation:</strong>
+      <ul>
+        <li>Decompose the percentage and approximate the base:
+          <div class="math-formula">
+            \[19.8\% \text{ of } 603 \approx (20\% - 0.2\%) \text{ of } 600\]
+          </div>
+        </li>
+        <li>Compute \(20\%\) of \(600\):
+          <div class="math-formula">
+            \[20\% \text{ of } 600 = \frac{20}{100} \times 600 = 120\]
+          </div>
+        </li>
+        <li>Compute \(0.2\%\) of \(600\) (which is \(\frac{1}{100}\) of \(20\%\)):
+          <div class="math-formula">
+            \[0.2\% \text{ of } 600 = \frac{0.2}{100} \times 600 = 1.2\]
+          </div>
+        </li>
+        <li>Subtract to find the estimated value:
+          <div class="math-formula">
+            \[19.8\% \text{ of } 603 \approx 120 - 1.2 = 118.8 \approx 119\]
+          </div>
+        </li>
+        <li><em>Refined Check:</em> Adding \(20\%\) of the remaining \(3\) (\(0.20 \times 3 = 0.6\)) gives \(118.8 + 0.6 = 119.4\), matching the exact value \(119.394\) to one decimal place.</li>
+      </ul>
+      <strong>Final Answer:</strong> \(118.8\) (or \(\approx 119\))</div>
+</div>
+
+<div class="paper-header">Model Question Paper &ndash; 5</div>
+  <div class="q-item">
+  <h3 class="q-header">Q1. Find the HCF of 96, 144 and 168 using the Prime Factorisation Method.</h3>
+  <div class="q-content"><strong>Method:</strong> Prime Factorisation Method (HCF is the product of the lowest powers of all common prime factors).
+      <br><br>
+      <strong>Step 1 &ndash; Prime Factorisation of Each Number:</strong>
+      <ul>
+        <li>\(96 = 2 \times 2 \times 2 \times 2 \times 2 \times 3 = 2^5 \times 3^1\)</li>
+        <li>\(144 = 2 \times 2 \times 2 \times 2 \times 3 \times 3 = 2^4 \times 3^2\)</li>
+        <li>\(168 = 2 \times 2 \times 2 \times 3 \times 7 = 2^3 \times 3^1 \times 7^1\)</li>
+      </ul>
+      <strong>Step 2 &ndash; Identify Common Prime Factors with Lowest Powers:</strong>
+      <ul>
+        <li>Common prime factors across \(96\), \(144\), and \(168\) are \(2\) and \(3\) (since \(7\) is not a factor of \(96\) or \(144\)).</li>
+        <li>Lowest power of \(2\): \(2^{\min(5,\,4,\,3)} = 2^3 = 8\)</li>
+        <li>Lowest power of \(3\): \(3^{\min(1,\,2,\,1)} = 3^1 = 3\)</li>
+      </ul>
+      <strong>Step 3 &ndash; Compute HCF:</strong>
+      <div class="math-formula">
+        \[\text{HCF}(96, 144, 168) = 2^3 \times 3^1 = 8 \times 3 = 24\]
+      </div>
+      <strong>Final Answer:</strong> The HCF of \(96\), \(144\), and \(168\) is <strong>\(24\)</strong>.</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q2. When 3,399 is divided by a certain number, the quotient is 72 and the remainder is 15. Find the divisor.</h3>
+  <div class="q-content"><strong>Method:</strong> Division Algorithm.
+      <br><br>
+      <strong>Given:</strong>
+      <ul>
+        <li>\(\text{Dividend} = 3,399\)</li>
+        <li>\(\text{Quotient} = 72\)</li>
+        <li>\(\text{Remainder} = 15\)</li>
+      </ul>
+      <strong>Formula:</strong>
+      <div class="math-formula">
+        \[\text{Dividend} = (\text{Divisor} \times \text{Quotient}) + \text{Remainder}\]
+      </div>
+      <strong>Step-by-Step Substitution:</strong> Let the required divisor be \(d\).
+      <div class="math-formula">
+        \[3,399 = (d \times 72) + 15\]
+        \[72d = 3,399 - 15\]
+        \[72d = 3,384\]
+        \[d = \frac{3,384}{72} = 47\]
+      </div>
+      <em>(Verification: \(47 \times 72 + 15 = 3,384 + 15 = 3,399\).)</em>
+      <br><br>
+      <strong>Final Answer:</strong> The divisor is <strong>\(47\)</strong>.</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q3. A person spends 35% of the monthly salary on food and 12% on house rent. If the monthly salary is ₹28,000, find the amount saved.</h3>
+  <div class="q-content"><strong>Method:</strong> Percentage Expenditure and Savings Method.
+      <br><br>
+      <strong>Given:</strong>
+      <ul>
+        <li>Monthly Salary \(= \text{₹}28,000\)</li>
+        <li>Spending on food \(= 35\%\)</li>
+        <li>Spending on house rent \(= 12\%\)</li>
+      </ul>
+      <strong>Step 1 &ndash; Total Percentage Spent:</strong>
+      <div class="math-formula">
+        \[\text{Total Spent Percentage} = 35\% + 12\% = 47\%\]
+      </div>
+      <strong>Step 2 &ndash; Percentage of Salary Saved:</strong>
+      <div class="math-formula">
+        \[\text{Saved Percentage} = 100\% - 47\% = 53\%\]
+      </div>
+      <strong>Step 3 &ndash; Calculate Amount Saved:</strong>
+      <div class="math-formula">
+        \[\text{Amount Saved} = 53\% \text{ of } \text{₹}28,000 = \frac{53}{100} \times 28,000 = 53 \times 280 = \text{₹}14,840\]
+      </div>
+      <em>(Verification: Food \(= \text{₹}9,800\), House rent \(= \text{₹}3,360\), Total spent \(= \text{₹}13,160\), Saved \(= 28,000 - 13,160 = \text{₹}14,840\).)</em>
+      <br><br>
+      <strong>Final Answer:</strong> The amount saved is <strong>\(\text{₹}14,840\)</strong>.</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q4. A card is drawn at random from a well-shuffled pack of 52 playing cards. Find the probability of getting a black king.</h3>
+  <div class="q-content"><strong>Method:</strong> Classical Probability Formula.
+      <br><br>
+      <strong>Given:</strong>
+      <ul>
+        <li>Total number of possible outcomes in a standard pack of cards: \(n(S) = 52\).</li>
+        <li>In a standard deck, there are \(4\) kings in total (\(2\) red kings: Hearts and Diamonds; \(2\) black kings: Spades and Clubs).</li>
+        <li>Number of favourable outcomes (getting a black king): \(n(E) = 2\).</li>
+      </ul>
+      <strong>Formula &amp; Substitution:</strong>
+      <div class="math-formula">
+        \[P(\text{Black King}) = \frac{n(E)}{n(S)} = \frac{2}{52} = \frac{1}{26}\]
+      </div>
+      <strong>Final Answer:</strong> The probability of getting a black king is <strong>\(\frac{1}{26}\)</strong>.</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q5. Find the value of \(^{10}C_8\).</h3>
+  <div class="q-content"><strong>Method:</strong> Combination Formula and Complementary Combination Property (\(^{n}C_r = \,^{n}C_{n-r}\)).
+      <br><br>
+      <strong>Formula:</strong>
+      <div class="math-formula">
+        \[^{n}C_r = \frac{n!}{r!(n - r)!}\]
+      </div>
+      <strong>Step 1 &ndash; Apply Complementary Property:</strong> Since \(^{10}C_8 = \,^{10}C_{10 - 8}\), we simplify using \(^{10}C_2\):
+      <div class="math-formula">
+        \[^{10}C_8 = \,^{10}C_2\]
+      </div>
+      <strong>Step 2 &ndash; Step-by-Step Substitution:</strong>
+      <div class="math-formula">
+        \[^{10}C_2 = \frac{10!}{2!(10 - 2)!} = \frac{10!}{2! \times 8!} = \frac{10 \times 9 \times 8!}{2 \times 1 \times 8!} = \frac{10 \times 9}{2} = \frac{90}{2} = 45\]
+      </div>
+      <strong>Final Answer:</strong> The value of \(^{10}C_8\) is <strong>\(45\)</strong>.</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q6. Estimate the square root of 3,580 using the nearest perfect square method.</h3>
+  <div class="q-content"><strong>Method:</strong> Nearest Perfect Square Approximation Method.
+      <br><br>
+      <strong>Step 1 &ndash; Locate the Nearest Perfect Square:</strong>
+      <ul>
+        <li>Bounding perfect squares around \(3,580\): \(59^2 = 3,481\) and \(60^2 = 3,600\).</li>
+        <li>Distances from \(3,580\): \(3,580 - 3,481 = 99\) and \(3,600 - 3,580 = 20\).</li>
+        <li>Hence, the nearest perfect square is \(3,600 = 60^2\) (with \(x = 60\) and difference \(d = 20\)).</li>
+      </ul>
+      <strong>Step 2 &ndash; Apply the Nearest Perfect Square Approximation Formula:</strong>
+      <div class="math-formula">
+        \[\sqrt{x^2 - d} \approx x - \frac{d}{2x}\]
+      </div>
+      <strong>Step 3 &ndash; Step-by-Step Substitution:</strong>
+      <div class="math-formula">
+        \[\sqrt{3,580} = \sqrt{60^2 - 20} \approx 60 - \frac{20}{2 \times 60} = 60 - \frac{20}{120} = 60 - \frac{1}{6} \approx 60 - 0.1667 = 59.8333\]
+      </div>
+      Rounding to two decimal places gives \(59.83\) (and to the nearest integer, \(\sqrt{3,580} \approx 60\)).
+      <br><br>
+      <strong>Final Answer:</strong> The estimated square root of \(3,580\) is <strong>\(59.83\)</strong> (approx. \(59.8333\), or \(60\) to the nearest whole number).</div>
+</div>
+
+  <!-- PART II: SECTION B -->
+  <div class="part-header">
+    PART II: SECTION B &mdash; 5 MARKS QUESTIONS (Papers 1 to 5)
+  </div>
+
+<div class="paper-header">Model Question Paper &ndash; 1</div>
+<div class="q-item">
+  <h3 class="q-header">Q7. Find the greatest number that divides 134, 183 and 244, leaving remainders of 2, 3 and 4 respectively.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Dividends: \(134\), \(183\), and \(244\)</li>
+        <li>Respective remainders: \(2\), \(3\), and \(4\)</li>
+      </ul>
+      <strong>Rule / Formula:</strong>
+      <br>
+      If a number \(d\) divides \(a, b, c\) leaving remainders \(r_1, r_2, r_3\) respectively, then \(d\) divides \((a - r_1)\), \((b - r_2)\), and \((c - r_3)\) exactly. Hence, the greatest such number is:
+      <div class="math-formula">
+        \[\text{Required Greatest Number} = \text{HCF}(a - r_1,\; b - r_2,\; c - r_3)\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Subtract the respective remainders from the given numbers:</strong>
+          <ul>
+            <li>\(134 - 2 = 132\)</li>
+            <li>\(183 - 3 = 180\)</li>
+            <li>\(244 - 4 = 240\)</li>
+          </ul>
+        </li>
+        <li><strong>Prime factorization of \(132\), \(180\), and \(240\):</strong>
+          <ul>
+            <li>\(132 = 2 \times 66 = 2 \times 2 \times 33 = 2^2 \times 3^1 \times 11^1\)</li>
+            <li>\(180 = 2 \times 90 = 2 \times 2 \times 45 = 2^2 \times 3^2 \times 5^1\)</li>
+            <li>\(240 = 2 \times 120 = 2^4 \times 15 = 2^4 \times 3^1 \times 5^1\)</li>
+          </ul>
+        </li>
+        <li><strong>Find the HCF (product of smallest powers of common prime factors):</strong>
+          <br>
+          The common prime factors are \(2\) and \(3\), with lowest powers \(2^2\) and \(3^1\).
+          <div class="math-formula">
+            \[\text{HCF}(132, 180, 240) = 2^2 \times 3^1 = 4 \times 3 = 12\]
+          </div>
+        </li>
+        <li><strong>Verification:</strong> \(134 = 12 \times 11 + 2\), \(183 = 12 \times 15 + 3\), and \(244 = 12 \times 20 + 4\).</li>
+      </ol>
+      <strong>Final Answer:</strong> \(12\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q8. A person spends 30% of the monthly income on house rent and 20% of the remaining income on food and other expenses. If the monthly savings are &#8377;11,200, find the monthly income.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>House rent expenditure \(= 30\%\) of monthly income</li>
+        <li>Food and other expenses \(= 20\%\) of the <strong>remaining</strong> income</li>
+        <li>Monthly savings \(= \text{₹}11,200\)</li>
+      </ul>
+      <strong>Formula / Rule:</strong>
+      <div class="math-formula">
+        \[\text{Remaining Income} = \text{Income} - \text{Rent}, \qquad \text{Savings} = \text{Remaining Income} - \text{Food &amp; Other Expenses}\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <br>
+      Let the person's monthly income be \(x\) (in \(\text{₹}\)).
+      <ol>
+        <li><strong>House Rent (\(30\%\) of \(x\)):</strong>
+          \[\text{House Rent} = \frac{30}{100}x = 0.30x\]
+        </li>
+        <li><strong>Remaining Income after House Rent:</strong>
+          \[\text{Remaining Income} = x - 0.30x = 0.70x\]
+        </li>
+        <li><strong>Food and Other Expenses (\(20\%\) of remaining income):</strong>
+          \[\text{Food &amp; Other Expenses} = \frac{20}{100} \times 0.70x = 0.20 \times 0.70x = 0.14x\]
+        </li>
+        <li><strong>Monthly Savings in terms of \(x\):</strong>
+          \[\text{Savings} = 0.70x - 0.14x = 0.56x\]
+        </li>
+        <li><strong>Equate to given savings (\(\text{₹}11,200\)) and solve for \(x\):</strong>
+          \[0.56x = 11,200 \implies \frac{56}{100}x = 11,200\]
+          \[x = \frac{11,200 \times 100}{56} = 200 \times 100 = 20,000\]
+        </li>
+        <li><strong>Verification:</strong> Rent \(= 30\%\) of \(\text{₹}20,000 = \text{₹}6,000\); Remaining \(= \text{₹}14,000\); Food &amp; others \(= 20\%\) of \(\text{₹}14,000 = \text{₹}2,800\); Savings \(= 14,000 - 2,800 = \text{₹}11,200\).</li>
+      </ol>
+      <strong>Final Answer:</strong> \(\text{₹}20,000\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q9. A can complete a job in 12 days, while B can complete the same job in 18 days. A works alone for the first 4 days, after which B joins. Find the total time required to complete the job.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Time taken by \(A\) alone \(= 12\text{ days}\)</li>
+        <li>Time taken by \(B\) alone \(= 18\text{ days}\)</li>
+        <li>Time for which \(A\) works alone \(= 4\text{ days}\)</li>
+      </ul>
+      <strong>Formulas:</strong>
+      <div class="math-formula">
+        \[\text{1 day's work} = \frac{1}{\text{Total days alone}}, \qquad \text{Work Done} = \text{Rate} \times \text{Time}, \qquad \text{Time} = \frac{\text{Remaining Work}}{\text{Combined 1 day's work}}\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Individual \(1\) day's work:</strong>
+          <ul>
+            <li>\(A\)'s \(1\) day's work \(= \frac{1}{12}\)</li>
+            <li>\(B\)'s \(1\) day's work \(= \frac{1}{18}\)</li>
+          </ul>
+        </li>
+        <li><strong>Work completed by \(A\) alone in the first \(4\) days:</strong>
+          \[\text{Work done in } 4 \text{ days} = 4 \times \frac{1}{12} = \frac{4}{12} = \frac{1}{3}\]
+        </li>
+        <li><strong>Remaining work to be done:</strong>
+          \[\text{Remaining work} = 1 - \frac{1}{3} = \frac{2}{3}\]
+        </li>
+        <li><strong>Combined \(1\) day's work of \(A\) and \(B\) together:</strong>
+          \[(A + B)\text{'s } 1 \text{ day's work} = \frac{1}{12} + \frac{1}{18} = \frac{3 + 2}{36} = \frac{5}{36}\]
+        </li>
+        <li><strong>Time taken by \(A\) and \(B\) together to finish the remaining \(\frac{2}{3}\) work:</strong>
+          \[\text{Time together} = \frac{2/3}{5/36} = \frac{2}{3} \times \frac{36}{5} = \frac{24}{5} = 4.8\text{ days} \left(= 4\frac{4}{5}\text{ days}\right)\]
+        </li>
+        <li><strong>Total time required to complete the job:</strong>
+          \[\text{Total Time} = 4 + 4.8 = 8.8\text{ days} = \frac{44}{5}\text{ days} = 8\frac{4}{5}\text{ days}\]
+        </li>
+      </ol>
+      <strong>Final Answer:</strong> \(8.8\text{ days}\) (or \(8\frac{4}{5}\text{ days}\))</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q10. Study the following table showing the number of notebooks sold by a stationery shop during four months.</h3>
+  <div class="q-content"><strong>Given Data Table:</strong>
+      <table>
+        <thead>
+          <tr>
+            <th>Month</th>
+            <th>Ruled</th>
+            <th>Unruled</th>
+            <th>Practical</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>January</td>
+            <td>120</td>
+            <td>100</td>
+            <td>80</td>
+          </tr>
+          <tr>
+            <td>February</td>
+            <td>150</td>
+            <td>120</td>
+            <td>90</td>
+          </tr>
+          <tr>
+            <td>March</td>
+            <td>180</td>
+            <td>150</td>
+            <td>120</td>
+          </tr>
+          <tr>
+            <td>April</td>
+            <td>200</td>
+            <td>170</td>
+            <td>130</td>
+          </tr>
+        </tbody>
+      </table>
+      <strong>Sub-Questions &amp; Step-by-Step Solutions:</strong>
+      <ol type="i">
+        <li><strong>Find the total number of notebooks sold during April.</strong>
+          <ul>
+            <li><strong>Given (April):</strong> Ruled \(= 200\), Unruled \(= 170\), Practical \(= 130\)</li>
+            <li><strong>Formula:</strong> \(\text{Total Sales in April} = \text{Ruled} + \text{Unruled} + \text{Practical}\)</li>
+            <li><strong>Calculation:</strong>
+              \[\text{Total} = 200 + 170 + 130 = 500\text{ notebooks}\]
+            </li>
+          </ul>
+        </li>
+        <li><strong>Calculate the average monthly sales of ruled notebooks.</strong>
+          <ul>
+            <li><strong>Given (Ruled):</strong> January \(= 120\), February \(= 150\), March \(= 180\), April \(= 200\); Number of months \(n = 4\)</li>
+            <li><strong>Formula:</strong> \(\text{Average} = \frac{\text{Sum of monthly sales of ruled notebooks}}{\text{Number of months}}\)</li>
+            <li><strong>Calculation:</strong>
+              \[\text{Sum} = 120 + 150 + 180 + 200 = 650\]
+              \[\text{Average} = \frac{650}{4} = 162.5\text{ notebooks}\]
+            </li>
+          </ul>
+        </li>
+        <li><strong>Find the percentage increase in unruled notebook sales from January to April.</strong>
+          <ul>
+            <li><strong>Given (Unruled):</strong> January sales \(= 100\), April sales \(= 170\)</li>
+            <li><strong>Formula:</strong>
+              \[\text{Percentage Increase} = \left(\frac{\text{April Sales} - \text{January Sales}}{\text{January Sales}}\right) \times 100\%\]
+            </li>
+            <li><strong>Calculation:</strong>
+              \[\text{Increase} = 170 - 100 = 70\]
+              \[\text{Percentage Increase} = \left(\frac{70}{100}\right) \times 100\% = 70\%\]
+            </li>
+          </ul>
+        </li>
+      </ol>
+      <strong>Final Answer:</strong>
+      <br>
+      (i) \(500\) notebooks &nbsp;|&nbsp; (ii) \(162.5\) notebooks &nbsp;|&nbsp; (iii) \(70\%\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q11. A committee consisting of 3 men and 2 women is to be selected from 5 men and 4 women. Find the number of ways in which the committee can be formed.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Total available men \(= 5\); number of men to be selected \(= 3\)</li>
+        <li>Total available women \(= 4\); number of women to be selected \(= 2\)</li>
+      </ul>
+      <strong>Formula / Rule:</strong>
+      <br>
+      Since the order of selection in a committee does not matter, we use <strong>Combinations</strong> and the <strong>Fundamental Principle of Counting (Multiplication Rule)</strong>:
+      <div class="math-formula">
+        \[{}^nC_r = \frac{n!}{r!(n - r)!}, \qquad \text{Total Ways} = {}^5C_3 \times {}^4C_2\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Number of ways to select \(3\) men from \(5\) men:</strong>
+          \[{}^5C_3 = \frac{5!}{3!(5 - 3)!} = \frac{5!}{3!\,2!} = \frac{5 \times 4 \times 3!}{3! \times 2 \times 1} = \frac{20}{2} = 10\]
+        </li>
+        <li><strong>Number of ways to select \(2\) women from \(4\) women:</strong>
+          \[{}^4C_2 = \frac{4!}{2!(4 - 2)!} = \frac{4!}{2!\,2!} = \frac{4 \times 3 \times 2!}{2 \times 1 \times 2!} = \frac{12}{2} = 6\]
+        </li>
+        <li><strong>Total number of ways to form the committee:</strong>
+          \[\text{Total Ways} = {}^5C_3 \times {}^4C_2 = 10 \times 6 = 60\]
+        </li>
+      </ol>
+      <strong>Final Answer:</strong> \(60\) ways</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q12. Solve the following logarithmic equation: \(\log_2 x + \log_2(x - 2) = 3\)</h3>
+  <div class="q-content"><strong>Given Equation:</strong>
+      <div class="math-formula">
+        \[\log_2 x + \log_2(x - 2) = 3\]
+      </div>
+      <strong>Domain Condition:</strong> Logarithms are defined only for positive real arguments, so \(x &gt; 0\) and \(x - 2 &gt; 0\), which requires \(x &gt; 2\).
+      <br><br>
+      <strong>Rules / Formulas:</strong>
+      <ul>
+        <li><strong>Product Rule:</strong> \(\log_b(M) + \log_b(N) = \log_b(M \cdot N)\)</li>
+        <li><strong>Exponential Definition:</strong> \(\log_b(A) = C \iff A = b^C\)</li>
+      </ul>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Combine the logarithmic terms using the product rule:</strong>
+          \[\log_2\big[x(x - 2)\big] = 3\]
+        </li>
+        <li><strong>Convert from logarithmic form to exponential form:</strong>
+          \[x(x - 2) = 2^3 \implies x^2 - 2x = 8\]
+        </li>
+        <li><strong>Rewrite as a standard quadratic equation:</strong>
+          \[x^2 - 2x - 8 = 0\]
+        </li>
+        <li><strong>Factorize the quadratic equation:</strong>
+          \[x^2 - 4x + 2x - 8 = 0\]
+          \[x(x - 4) + 2(x - 4) = 0\]
+          \[(x - 4)(x + 2) = 0\]
+          \[\implies x = 4 \quad \text{or} \quad x = -2\]
+        </li>
+        <li><strong>Verify roots against the domain (\(x &gt; 2\)):</strong>
+          <ul>
+            <li>\(x = -2\) does not satisfy \(x &gt; 2\) (makes \(\log_2(-2)\) and \(\log_2(-4)\) undefined), so \(x = -2\) is <strong>discarded</strong>.</li>
+            <li>\(x = 4\) satisfies \(x &gt; 2\). Check: \(\log_2(4) + \log_2(4 - 2) = \log_2(4) + \log_2(2) = 2 + 1 = 3\) (LHS \(=\) RHS).</li>
+          </ul>
+        </li>
+      </ol>
+      <strong>Final Answer:</strong> \(x = 4\)</div>
+</div>
+<hr class="q-divider" />
+
+<div class="paper-header">Model Question Paper &ndash; 2</div>
+<div class="q-item">
+  <h3 class="q-header">Q7. The HCF and LCM of two numbers are 15 and 420 respectively. If one number is 60, find the other number. Verify the relationship between HCF, LCM and the two numbers.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>\(\text{HCF} = 15\)</li>
+        <li>\(\text{LCM} = 420\)</li>
+        <li>First number (\(a\)) \(= 60\)</li>
+        <li>Let the other (second) number be \(b\).</li>
+      </ul>
+      <strong>Formula / Rule:</strong>
+      <br>
+      For any two positive integers \(a\) and \(b\), the product of the two numbers equals the product of their HCF and LCM:
+      <div class="math-formula">
+        \[a \times b = \text{HCF}(a, b) \times \text{LCM}(a, b)\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Find the Other Number (\(b\)):</strong>
+          <div class="math-formula">
+            \[\begin{aligned}
+            60 \times b &= 15 \times 420 \\
+            b &= \frac{15 \times 420}{60} \\
+            b &= 15 \times 7 \quad (\text{since } 420 \div 60 = 7) \\
+            b &= 105
+            \end{aligned}\]
+          </div>
+          Thus, the other number is \(105\).
+        </li>
+        <li><strong>Verify the Relationship (\(a \times b = \text{HCF} \times \text{LCM}\)):</strong>
+          <ul>
+            <li>\(\text{LHS (Product of the two numbers)} = a \times b = 60 \times 105 = 6300\)</li>
+            <li>\(\text{RHS (Product of HCF and LCM)} = 15 \times 420 = 6300\)</li>
+            <li>Since \(\text{LHS} = \text{RHS} = 6300\), the relationship \(a \times b = \text{HCF} \times \text{LCM}\) is verified.</li>
+          </ul>
+        </li>
+        <li><strong>Cross-Check via Prime Factorization:</strong>
+          <ul>
+            <li>\(60 = 2^2 \times 3^1 \times 5^1\)</li>
+            <li>\(105 = 3^1 \times 5^1 \times 7^1\)</li>
+            <li>\(\text{HCF}(60, 105) = 3^1 \times 5^1 = 15\) (matches given HCF)</li>
+            <li>\(\text{LCM}(60, 105) = 2^2 \times 3^1 \times 5^1 \times 7^1 = 4 \times 3 \times 5 \times 7 = 420\) (matches given LCM)</li>
+          </ul>
+        </li>
+      </ol>
+      <strong>Final Answer:</strong> The other number is \(105\), and the relationship \(a \times b = \text{HCF} \times \text{LCM}\) is verified (\(60 \times 105 = 15 \times 420 = 6300\)).</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q8. By selling an article for &#8377;3,720, a shopkeeper incurs a loss of 7%. Find its cost price. At what price should the shopkeeper sell the same article to earn a profit of 15%?</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>First Selling Price (\(\text{SP}_1\)) \(= \text{₹}3,720\)</li>
+        <li>Loss percentage (\(L\%\)) \(= 7\%\)</li>
+        <li>Desired Profit percentage (\(P\%\)) \(= 15\%\)</li>
+      </ul>
+      <strong>Formulas:</strong>
+      <div class="math-formula">
+        \[\text{CP} = \frac{\text{SP}_1 \times 100}{100 - L}, \qquad \text{SP}_2 = \text{CP} \times \left(\frac{100 + P}{100}\right)\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Find the Cost Price (\(\text{CP}\)):</strong>
+          <div class="math-formula">
+            \[\begin{aligned}
+            \text{CP} &= \frac{3720 \times 100}{100 - 7} \\
+            &= \frac{3720 \times 100}{93} \\
+            &= 40 \times 100 \quad (\text{since } 3720 \div 93 = 40) \\
+            &= \text{₹}4,000
+            \end{aligned}\]
+          </div>
+        </li>
+        <li><strong>Find the New Selling Price (\(\text{SP}_2\)) for a \(15\%\) Profit:</strong>
+          <div class="math-formula">
+            \[\begin{aligned}
+            \text{SP}_2 &= 4000 \times \left(\frac{100 + 15}{100}\right) \\
+            &= 4000 \times \frac{115}{100} \\
+            &= 40 \times 115 \\
+            &= \text{₹}4,600
+            \end{aligned}\]
+          </div>
+        </li>
+      </ol>
+      <em>(Verification: At \(\text{CP} = \text{₹}4,000\), a \(7\%\) loss is \(0.07 \times 4000 = \text{₹}280 \implies \text{SP}_1 = 4000 - 280 = \text{₹}3,720\); a \(15\%\) profit is \(0.15 \times 4000 = \text{₹}600 \implies \text{SP}_2 = 4000 + 600 = \text{₹}4,600\).)</em>
+      <br><br>
+      <strong>Final Answer:</strong> Cost Price \(= \text{₹}4,000\); New Selling Price for \(15\%\) profit \(= \text{₹}4,600\).</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q9. The monthly incomes of A and B are in the ratio 5 : 6, while their monthly expenditures are in the ratio 3 : 4. If both save &#8377;8,000 every month, find their respective monthly incomes and expenditures.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Ratio of monthly incomes of A and B \(= 5 : 6\)</li>
+        <li>Ratio of monthly expenditures of A and B \(= 3 : 4\)</li>
+        <li>Monthly savings of A \(= \text{₹}8,000\) and Monthly savings of B \(= \text{₹}8,000\)</li>
+      </ul>
+      <strong>Formula / Rule:</strong>
+      <div class="math-formula">
+        \[\text{Monthly Income} - \text{Monthly Expenditure} = \text{Monthly Savings}\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Define Variables &amp; Form Equations:</strong>
+          Let the monthly incomes of A and B be \(5x\) and \(6x\) respectively, and their monthly expenditures be \(3y\) and \(4y\) respectively (in \(\text{₹}\)).
+          <div class="math-formula">
+            \[\begin{aligned}
+            5x - 3y &= 8000 \qquad &\text{--- (1)} \\
+            6x - 4y &= 8000 \qquad &\text{--- (2)}
+            \end{aligned}\]
+          </div>
+        </li>
+        <li><strong>Solve the Linear System (Elimination Method):</strong>
+          Multiply Equation (1) by \(4\) and Equation (2) by \(3\) to equalize the coefficients of \(y\):
+          <div class="math-formula">
+            \[\begin{aligned}
+            20x - 12y &= 32000 \qquad &\text{--- (3)} \\
+            18x - 12y &= 24000 \qquad &\text{--- (4)}
+            \end{aligned}\]
+          </div>
+          Subtract Equation (4) from Equation (3):
+          <div class="math-formula">
+            \[\begin{aligned}
+            (20x - 12y) - (18x - 12y) &= 32000 - 24000 \\
+            2x &= 8000 \\
+            x &= 4000
+            \end{aligned}\]
+          </div>
+          Substitute \(x = 4000\) into Equation (1):
+          <div class="math-formula">
+            \[\begin{aligned}
+            5(4000) - 3y &= 8000 \\
+            20000 - 3y &= 8000 \\
+            3y &= 20000 - 8000 = 12000 \\
+            y &= \frac{12000}{3} = 4000
+            \end{aligned}\]
+          </div>
+        </li>
+        <li><strong>Calculate Respective Incomes and Expenditures:</strong>
+          <ul>
+            <li>Monthly Income of A \(= 5x = 5 \times 4000 = \text{₹}20,000\)</li>
+            <li>Monthly Income of B \(= 6x = 6 \times 4000 = \text{₹}24,000\)</li>
+            <li>Monthly Expenditure of A \(= 3y = 3 \times 4000 = \text{₹}12,000\)</li>
+            <li>Monthly Expenditure of B \(= 4y = 4 \times 4000 = \text{₹}16,000\)</li>
+          </ul>
+        </li>
+      </ol>
+      <em>(Verification: Income ratio \(= 20000 : 24000 = 5 : 6\); Expenditure ratio \(= 12000 : 16000 = 3 : 4\); Savings of A \(= 20000 - 12000 = \text{₹}8,000\); Savings of B \(= 24000 - 16000 = \text{₹}8,000\).)</em>
+      <br><br>
+      <strong>Final Answer:</strong> Monthly incomes are \(\text{₹}20,000\) (A) and \(\text{₹}24,000\) (B); monthly expenditures are \(\text{₹}12,000\) (A) and \(\text{₹}16,000\) (B).</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q10. How many four-digit numbers can be formed using the digits 0, 1, 2, 3, 4 and 6 without repetition? How many of these numbers will end with 0?</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Available digits: \(\{0, 1, 2, 3, 4, 6\}\) (total \(6\) distinct digits)</li>
+        <li>Number of places to fill: \(4\) (Thousands, Hundreds, Tens, Units)</li>
+        <li>Condition: Repetition of digits is <strong>not allowed</strong> (and a 4-digit number cannot start with \(0\)).</li>
+      </ul>
+      <strong>Rule (Fundamental Principle of Counting / Permutations):</strong>
+      <br>
+      If a sequence of \(k\) choices can be made in \(n_1, n_2, \dots, n_k\) ways respectively, the total number of arrangements is \(n_1 \times n_2 \times \dots \times n_k\).
+      <br><br>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Total 4-Digit Numbers Without Repetition:</strong>
+          <ul>
+            <li><strong>Thousands place:</strong> Cannot be \(0\), so it can be filled by any of the \(5\) non-zero digits \(\{1, 2, 3, 4, 6\}\) \(\implies 5\text{ ways}\).</li>
+            <li><strong>Hundreds place:</strong> After using \(1\) non-zero digit, \(5\) digits remain (including \(0\)) \(\implies 5\text{ ways}\).</li>
+            <li><strong>Tens place:</strong> After using \(2\) digits, \(4\) digits remain \(\implies 4\text{ ways}\).</li>
+            <li><strong>Units place:</strong> After using \(3\) digits, \(3\) digits remain \(\implies 3\text{ ways}\).</li>
+          </ul>
+          <div class="math-formula">
+            \[\text{Total 4-digit numbers} = 5 \times 5 \times 4 \times 3 = 300\]
+          </div>
+          <em>(Check using permutations: \(5 \times {}^5P_3 = 5 \times \frac{5!}{(5 - 3)!} = 5 \times 60 = 300\), or \({}^6P_4 - {}^5P_3 = 360 - 60 = 300\).)</em>
+        </li>
+        <li><strong>4-Digit Numbers Ending with \(0\) (Without Repetition):</strong>
+          Fix the <strong>Units place</strong> as \(0\):
+          <ul>
+            <li><strong>Units place:</strong> Fixed as \(0\) \(\implies 1\text{ way}\).</li>
+            <li><strong>Thousands place:</strong> Any of the \(5\) remaining non-zero digits \(\{1, 2, 3, 4, 6\}\) \(\implies 5\text{ ways}\).</li>
+            <li><strong>Hundreds place:</strong> Any of the \(4\) remaining digits \(\implies 4\text{ ways}\).</li>
+            <li><strong>Tens place:</strong> Any of the \(3\) remaining digits \(\implies 3\text{ ways}\).</li>
+          </ul>
+          <div class="math-formula">
+            \[\text{4-digit numbers ending with } 0 = 5 \times 4 \times 3 \times 1 = 60\]
+          </div>
+          <em>(Check using permutations: \({}^5P_3 = \frac{5!}{(5 - 3)!} = 5 \times 4 \times 3 = 60\).)</em>
+        </li>
+      </ol>
+      <strong>Final Answer:</strong> Total four-digit numbers \(= 300\); Four-digit numbers ending with \(0\) \(= 60\).</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q11. Three unbiased coins are tossed simultaneously. Find the probability of getting: (i) Exactly two heads. (ii) At least one tail.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <br>
+      Three unbiased (fair) coins are tossed simultaneously. Each coin has \(2\) equally likely outcomes: Head (\(\text{H}\)) or Tail (\(\text{T}\)).
+      <br><br>
+      <strong>Formula:</strong>
+      <div class="math-formula">
+        \[P(E) = \frac{n(E)}{n(S)}\]
+      </div>
+      where \(n(E)\) is the number of favorable outcomes and \(n(S)\) is the total number of outcomes in the sample space \(S\).
+      <br><br>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Sample Space (\(S\)):</strong>
+          Total number of outcomes \(= 2^3 = 8\). The explicit sample space is:
+          <div class="math-formula">
+            \[S = \{\text{HHH},\, \text{HHT},\, \text{HTH},\, \text{THH},\, \text{HTT},\, \text{THT},\, \text{TTH},\, \text{TTT}\}\]
+          </div>
+          Hence, \(n(S) = 8\).
+        </li>
+        <li><strong>(i) Probability of Getting Exactly Two Heads:</strong>
+          Let \(A\) be the event of getting exactly two heads:
+          <div class="math-formula">
+            \[A = \{\text{HHT},\, \text{HTH},\, \text{THH}\} \implies n(A) = 3\]
+          </div>
+          <div class="math-formula">
+            \[P(A) = \frac{n(A)}{n(S)} = \frac{3}{8}\]
+          </div>
+        </li>
+        <li><strong>(ii) Probability of Getting At Least One Tail:</strong>
+          Let \(B\) be the event of getting at least one tail (\(1\), \(2\), or \(3\) tails):
+          <div class="math-formula">
+            \[B = \{\text{HHT},\, \text{HTH},\, \text{THH},\, \text{HTT},\, \text{THT},\, \text{TTH},\, \text{TTT}\} \implies n(B) = 7\]
+          </div>
+          <div class="math-formula">
+            \[P(B) = \frac{n(B)}{n(S)} = \frac{7}{8}\]
+          </div>
+          <em>(Verification via Complement Rule: The only outcome without a tail is \(B' = \{\text{HHH}\}\) with \(P(B') = \frac{1}{8}\), so \(P(B) = 1 - P(B') = 1 - \frac{1}{8} = \frac{7}{8}\).)</em>
+        </li>
+      </ol>
+      <strong>Final Answer:</strong> (i) \(\frac{3}{8}\) (or \(0.375\)); (ii) \(\frac{7}{8}\) (or \(0.875\)).</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q12. The 6th term of an Arithmetic Progression is 23, and its 13th term is 51. Find the first term and common difference of the progression.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>\(6\text{th}\) term (\(T_6\)) \(= 23\)</li>
+        <li>\(13\text{th}\) term (\(T_{13}\)) \(= 51\)</li>
+      </ul>
+      <strong>Formula (\(n\text{th}\) Term of an Arithmetic Progression):</strong>
+      <br>
+      Let \(a\) be the first term and \(d\) be the common difference. Then:
+      <div class="math-formula">
+        \[T_n = a + (n - 1)d\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Form the System of Linear Equations:</strong>
+          <ul>
+            <li>For \(n = 6\): \(T_6 = a + (6 - 1)d \implies a + 5d = 23 \quad \text{--- (1)}\)</li>
+            <li>For \(n = 13\): \(T_{13} = a + (13 - 1)d \implies a + 12d = 51 \quad \text{--- (2)}\)</li>
+          </ul>
+        </li>
+        <li><strong>Find the Common Difference (\(d\)):</strong>
+          Subtract Equation (1) from Equation (2):
+          <div class="math-formula">
+            \[\begin{aligned}
+            (a + 12d) - (a + 5d) &= 51 - 23 \\
+            7d &= 28 \\
+            d &= \frac{28}{7} = 4
+            \end{aligned}\]
+          </div>
+        </li>
+        <li><strong>Find the First Term (\(a\)):</strong>
+          Substitute \(d = 4\) into Equation (1):
+          <div class="math-formula">
+            \[\begin{aligned}
+            a + 5(4) &= 23 \\
+            a + 20 &= 23 \\
+            a &= 23 - 20 = 3
+            \end{aligned}\]
+          </div>
+        </li>
+      </ol>
+      <em>(Verification: With \(a = 3\) and \(d = 4\), \(T_6 = 3 + 5(4) = 23\) and \(T_{13} = 3 + 12(4) = 3 + 48 = 51\). Both match the given data.)</em>
+      <br><br>
+      <strong>Final Answer:</strong> First term (\(a\)) \(= 3\); Common difference (\(d\)) \(= 4\).</div>
+</div>
+<hr class="q-divider" />
+
+<div class="paper-header">Model Question Paper &ndash; 3</div>
+<div class="q-item">
+  <h3 class="q-header">Q7. An article marked at &#8377;5,000 is sold after allowing two successive discounts of 20% and 10%. Find the final selling price and the equivalent single discount percentage.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Marked Price (\(\text{MP}\)) \(= \text{₹}5,000\)</li>
+        <li>First Discount (\(d_1\)) \(= 20\%\)</li>
+        <li>Second Discount (\(d_2\)) \(= 10\%\)</li>
+      </ul>
+      <strong>Formulas:</strong>
+      <div class="math-formula">
+        \[\text{SP} = \text{MP} \times \left(1 - \frac{d_1}{100}\right) \times \left(1 - \frac{d_2}{100}\right)\]
+      </div>
+      <div class="math-formula">
+        \[\text{Equivalent Single Discount Percentage } (D) = \left(\frac{\text{MP} - \text{SP}}{\text{MP}}\right) \times 100\% = \left(d_1 + d_2 - \frac{d_1 \times d_2}{100}\right)\%\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Price after the first discount (\(20\%\) on \(\text{₹}5,000\)):</strong>
+          <div class="math-formula">
+            \[\text{First Discount} = 20\% \text{ of } 5000 = \frac{20}{100} \times 5000 = \text{₹}1,000\]
+          </div>
+          <div class="math-formula">
+            \[\text{Price after first discount} = 5000 - 1000 = \text{₹}4,000\]
+          </div>
+        </li>
+        <li><strong>Final Selling Price after the second discount (\(10\%\) on \(\text{₹}4,000\)):</strong>
+          <div class="math-formula">
+            \[\text{Second Discount} = 10\% \text{ of } 4000 = \frac{10}{100} \times 4000 = \text{₹}400\]
+          </div>
+          <div class="math-formula">
+            \[\text{Final Selling Price } (\text{SP}) = 4000 - 400 = \text{₹}3,600\]
+          </div>
+          <em>(Check via direct formula: \(\text{SP} = 5000 \times \frac{80}{100} \times \frac{90}{100} = 5000 \times 0.8 \times 0.9 = \text{₹}3,600\).)</em>
+        </li>
+        <li><strong>Equivalent Single Discount Percentage:</strong>
+          <div class="math-formula">
+            \[\text{Total Discount Amount} = \text{MP} - \text{SP} = 5000 - 3600 = \text{₹}1,400\]
+          </div>
+          <div class="math-formula">
+            \[\text{Equivalent Single Discount Percentage} = \left(\frac{1400}{5000}\right) \times 100\% = 28\%\]
+          </div>
+          <em>(Check via formula: \(D = 20 + 10 - \frac{20 \times 10}{100} = 30 - 2 = 28\%\).)</em>
+        </li>
+      </ol>
+      <strong>Final Answer:</strong> Final Selling Price \(= \text{₹}3,600\) and Equivalent Single Discount Percentage \(= 28\%\).</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q8. A car travels from one city to another at 40 km/hr and returns along the same route at 60 km/hr. Find the average speed of the car for the entire journey.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Speed during onward journey (\(v_1\)) \(= 40\text{ km/hr}\)</li>
+        <li>Speed during return journey (\(v_2\)) \(= 60\text{ km/hr}\)</li>
+        <li>The return journey is along the same route, so both one-way distances are equal (let each be \(d\text{ km}\)).</li>
+      </ul>
+      <strong>Formula / Rule:</strong>
+      <div class="math-formula">
+        \[\text{Average Speed} = \frac{\text{Total Distance}}{\text{Total Time}}\]
+      </div>
+      For two equal distances covered at speeds \(v_1\) and \(v_2\), the average speed is the harmonic mean of \(v_1\) and \(v_2\):
+      <div class="math-formula">
+        \[\text{Average Speed} = \frac{2 v_1 v_2}{v_1 + v_2}\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Total Distance and Total Time (First-Principles Method):</strong>
+          <ul>
+            <li>Time taken for onward journey: \(t_1 = \frac{d}{40}\text{ hours}\)</li>
+            <li>Time taken for return journey: \(t_2 = \frac{d}{60}\text{ hours}\)</li>
+          </ul>
+          <div class="math-formula">
+            \[\text{Total Distance} = d + d = 2d\text{ km}\]
+          </div>
+          <div class="math-formula">
+            \[\text{Total Time} = t_1 + t_2 = \frac{d}{40} + \frac{d}{60} = d\left(\frac{3 + 2}{120}\right) = \frac{5d}{120} = \frac{d}{24}\text{ hours}\]
+          </div>
+        </li>
+        <li><strong>Compute Average Speed:</strong>
+          <div class="math-formula">
+            \[\begin{aligned}
+            \text{Average Speed} &= \frac{2d}{d / 24} \\
+            &= 2d \times \frac{24}{d} \\
+            &= 48\text{ km/hr}
+            \end{aligned}\]
+          </div>
+          <em>(Verification using harmonic mean formula: \(\text{Average Speed} = \frac{2 \times 40 \times 60}{40 + 60} = \frac{4800}{100} = 48\text{ km/hr}\).)</em>
+        </li>
+      </ol>
+      <strong>Final Answer:</strong> \(48\text{ km/hr}\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q9. Two inlet pipes A and B can fill a tank in 10 hours and 15 hours respectively. An outlet pipe C can empty the full tank in 30 hours. Find the time required to fill the empty tank when all three pipes are opened together.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Time taken by inlet pipe \(A\) to fill the tank \(= 10\text{ hours}\)</li>
+        <li>Time taken by inlet pipe \(B\) to fill the tank \(= 15\text{ hours}\)</li>
+        <li>Time taken by outlet pipe \(C\) to empty the full tank \(= 30\text{ hours}\)</li>
+      </ul>
+      <strong>Formula / Rule (Pipes and Cisterns &mdash; Unitary Method):</strong>
+      <ul>
+        <li>If an inlet pipe fills a tank in \(n\text{ hours}\), part filled in \(1\text{ hour} = +\frac{1}{n}\).</li>
+        <li>If an outlet pipe empties a tank in \(m\text{ hours}\), part emptied in \(1\text{ hour} = -\frac{1}{m}\).</li>
+      </ul>
+      <div class="math-formula">
+        \[\text{Net part filled in } 1\text{ hour} = \frac{1}{A} + \frac{1}{B} - \frac{1}{C}, \qquad \text{Time to fill} = \frac{1}{\text{Net part filled in } 1\text{ hour}}\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Work done by each pipe in \(1\text{ hour}\):</strong>
+          <ul>
+            <li>Part of the tank filled by pipe \(A\) in \(1\text{ hour} = \frac{1}{10}\)</li>
+            <li>Part of the tank filled by pipe \(B\) in \(1\text{ hour} = \frac{1}{15}\)</li>
+            <li>Part of the tank emptied by pipe \(C\) in \(1\text{ hour} = \frac{1}{30}\)</li>
+          </ul>
+        </li>
+        <li><strong>Net part of the tank filled in \(1\text{ hour}\) when all three pipes are open together:</strong>
+          <div class="math-formula">
+            \[\begin{aligned}
+            \text{Net work in } 1\text{ hour} &= \frac{1}{10} + \frac{1}{15} - \frac{1}{30} \\
+            &= \frac{3 + 2 - 1}{30} \qquad \left(\text{since }\text{LCM}(10, 15, 30) = 30\right) \\
+            &= \frac{4}{30} = \frac{2}{15}
+            \end{aligned}\]
+          </div>
+        </li>
+        <li><strong>Time required to fill the empty tank completely:</strong>
+          <div class="math-formula">
+            \[\text{Time Required} = \frac{1}{2 / 15} = \frac{15}{2} = 7.5\text{ hours} = 7\text{ hours } 30\text{ minutes}\]
+          </div>
+          <em>(LCM Method Check: Let tank capacity \(= \text{LCM}(10, 15, 30) = 30\text{ units}\). Pipe \(A = +3\text{ units/hr}\), Pipe \(B = +2\text{ units/hr}\), Pipe \(C = -1\text{ unit/hr}\). Net rate \(= 3 + 2 - 1 = 4\text{ units/hr}\). Time \(= \frac{30}{4} = 7.5\text{ hours}\).)</em>
+        </li>
+      </ol>
+      <strong>Final Answer:</strong> \(7.5\text{ hours}\) (or \(7\text{ hours } 30\text{ minutes}\))</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q10. Study the following table showing the number of candidates who appeared and qualified in a competitive examination.</h3>
+  <div class="q-content">
+      <table>
+        <thead>
+          <tr>
+            <th>State</th>
+            <th>Appeared</th>
+            <th>Qualified</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>A</td>
+            <td>4,000</td>
+            <td>800</td>
+          </tr>
+          <tr>
+            <td>B</td>
+            <td>5,000</td>
+            <td>750</td>
+          </tr>
+          <tr>
+            <td>C</td>
+            <td>6,000</td>
+            <td>1,200</td>
+          </tr>
+          <tr>
+            <td>D</td>
+            <td>5,000</td>
+            <td>1,000</td>
+          </tr>
+        </tbody>
+      </table>
+      <strong>Formulas:</strong>
+      <div class="math-formula">
+        \[\text{Qualification Percentage of a State} = \left(\frac{\text{Qualified}}{\text{Appeared}}\right) \times 100\%, \qquad \text{Overall Qualification Percentage} = \left(\frac{\text{Total Qualified}}{\text{Total Appeared}}\right) \times 100\%\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>(i) Total number of candidates who appeared from all four states:</strong>
+          <div class="math-formula">
+            \[\text{Total Appeared} = 4000 + 5000 + 6000 + 5000 = 20,000\]
+          </div>
+        </li>
+        <li><strong>(ii) Qualification percentage of State B:</strong>
+          <div class="math-formula">
+            \[\text{Qualification Percentage (State B)} = \left(\frac{750}{5000}\right) \times 100\% = \frac{750}{50}\% = 15\%\]
+          </div>
+        </li>
+        <li><strong>(iii) State that recorded the highest qualification percentage:</strong>
+          <br>
+          Calculate the qualification percentage for each state:
+          <ul>
+            <li><strong>State A:</strong> \(\left(\frac{800}{4000}\right) \times 100\% = \frac{800}{40}\% = 20\%\)</li>
+            <li><strong>State B:</strong> \(\left(\frac{750}{5000}\right) \times 100\% = \frac{750}{50}\% = 15\%\)</li>
+            <li><strong>State C:</strong> \(\left(\frac{1200}{6000}\right) \times 100\% = \frac{1200}{60}\% = 20\%\)</li>
+            <li><strong>State D:</strong> \(\left(\frac{1000}{5000}\right) \times 100\% = \frac{1000}{50}\% = 20\%\)</li>
+          </ul>
+          Comparing all four states, <strong>States A, C, and D</strong> all tied for the highest qualification percentage at \(20\%\) (while State B recorded \(15\%\)).
+        </li>
+        <li><strong>(iv) Overall qualification percentage for all four states combined:</strong>
+          <div class="math-formula">
+            \[\text{Total Qualified} = 800 + 750 + 1200 + 1000 = 3,750\]
+          </div>
+          <div class="math-formula">
+            \[\text{Overall Qualification Percentage} = \left(\frac{3750}{20000}\right) \times 100\% = \frac{3750}{200}\% = \frac{75}{4}\% = 18.75\%\]
+          </div>
+        </li>
+      </ol>
+      <strong>Final Answer:</strong>
+      <ul>
+        <li><strong>(i)</strong> \(20,000\) candidates</li>
+        <li><strong>(ii)</strong> \(15\%\)</li>
+        <li><strong>(iii)</strong> States A, C, and D (all tied at the highest rate of \(20\%\))</li>
+        <li><strong>(iv)</strong> \(18.75\%\)</li>
+      </ul>
+  </div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q11. A committee of 5 members is to be selected from 8 boys and 4 girls. Find the number of ways in which the committee can be formed so that it contains at least 3 girls.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Number of boys \(= 8\)</li>
+        <li>Number of girls \(= 4\)</li>
+        <li>Committee size to be selected \(= 5\) members</li>
+        <li>Condition: The committee must contain <strong>at least \(3\) girls</strong> (i.e., \(3\) or \(4\) girls, since only \(4\) girls are available).</li>
+      </ul>
+      <strong>Formula / Rule (Combinations &amp; Counting Principles):</strong>
+      <div class="math-formula">
+        \[{}^nC_r = \frac{n!}{r!\,(n - r)!}\]
+      </div>
+      Since selection order does not matter, use combinations. The mutually exclusive cases are combined using the Addition Principle, and selections within each case use the Multiplication Principle.
+      <br><br>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Case 1: Committee has \(3\) girls and \(2\) boys</strong>
+          <div class="math-formula">
+            \[\text{Ways for Case 1} = {}^4C_3 \times {}^8C_2\]
+          </div>
+          <ul>
+            <li>\({}^4C_3 = \frac{4!}{3!\,1!} = 4\)</li>
+            <li>\({}^8C_2 = \frac{8 \times 7}{2 \times 1} = 28\)</li>
+          </ul>
+          <div class="math-formula">
+            \[\text{Ways for Case 1} = 4 \times 28 = 112\]
+          </div>
+        </li>
+        <li><strong>Case 2: Committee has \(4\) girls and \(1\) boy</strong>
+          <div class="math-formula">
+            \[\text{Ways for Case 2} = {}^4C_4 \times {}^8C_1\]
+          </div>
+          <ul>
+            <li>\({}^4C_4 = \frac{4!}{4!\,0!} = 1\)</li>
+            <li>\({}^8C_1 = 8\)</li>
+          </ul>
+          <div class="math-formula">
+            \[\text{Ways for Case 2} = 1 \times 8 = 8\]
+          </div>
+        </li>
+        <li><strong>Total Number of Ways:</strong>
+          <div class="math-formula">
+            \[\text{Total Ways} = \text{Case 1} + \text{Case 2} = 112 + 8 = 120\]
+          </div>
+        </li>
+      </ol>
+      <strong>Final Answer:</strong> \(120\text{ ways}\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q12. Using the laws of logarithms, simplify the following expression and find its value: \(\log_2 32 + \log_3 81 - \log_5 25\)</h3>
+  <div class="q-content"><strong>Given Expression:</strong>
+      <div class="math-formula">
+        \[\log_2 32 + \log_3 81 - \log_5 25\]
+      </div>
+      <strong>Laws of Logarithms Used:</strong>
+      <ul>
+        <li><strong>Power Law:</strong> \(\log_a(x^k) = k \log_a x\)</li>
+        <li><strong>Identity Law:</strong> \(\log_a a = 1\) (for \(a &gt; 0,\, a \neq 1\))</li>
+      </ul>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Express each number as a power of its corresponding base:</strong>
+          <ul>
+            <li>\(32 = 2 \times 2 \times 2 \times 2 \times 2 = 2^5\)</li>
+            <li>\(81 = 3 \times 3 \times 3 \times 3 = 3^4\)</li>
+            <li>\(25 = 5 \times 5 = 5^2\)</li>
+          </ul>
+        </li>
+        <li><strong>Substitute the exponential forms into the expression:</strong>
+          <div class="math-formula">
+            \[\log_2 32 + \log_3 81 - \log_5 25 = \log_2(2^5) + \log_3(3^4) - \log_5(5^2)\]
+          </div>
+        </li>
+        <li><strong>Apply the Power Law (\(\log_a(x^k) = k\log_a x\)):</strong>
+          <div class="math-formula">
+            \[= 5\log_2 2 + 4\log_3 3 - 2\log_5 5\]
+          </div>
+        </li>
+        <li><strong>Apply the Identity Law (\(\log_a a = 1\)) and simplify:</strong>
+          <div class="math-formula">
+            \[\begin{aligned}
+            &= 5(1) + 4(1) - 2(1) \\
+            &= 5 + 4 - 2 \\
+            &= 7
+            \end{aligned}\]
+          </div>
+        </li>
+      </ol>
+      <strong>Final Answer:</strong> \(7\)</div>
+</div>
+<hr class="q-divider" />
+
+<div class="paper-header">Model Question Paper &ndash; 4</div>
+<div class="q-item">
+  <h3 class="q-header">Q7. Find the least positive number greater than 10 that leaves a remainder of 4 when divided by each of 6, 8 and 10.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Divisors: \(6\), \(8\), and \(10\)</li>
+        <li>Common Remainder (\(r\)) \(= 4\)</li>
+        <li>Condition: Required positive integer \(N &gt; 10\)</li>
+      </ul>
+      <strong>Formula / Rule:</strong>
+      <br>
+      Any positive integer leaving the same remainder \(r\) when divided by \(a, b, c\) is of the form:
+      <div class="math-formula">
+        \[N = k \times \text{LCM}(a, b, c) + r \qquad (k = 0, 1, 2, \dots)\]
+      </div>
+      <strong>Step-by-Step Working:</strong>
+      <ol>
+        <li><strong>Prime Factorization of the Divisors:</strong>
+          <ul>
+            <li>\(6 = 2^1 \times 3^1\)</li>
+            <li>\(8 = 2^3\)</li>
+            <li>\(10 = 2^1 \times 5^1\)</li>
+          </ul>
+        </li>
+        <li><strong>Find \(\text{LCM}(6, 8, 10)\):</strong> Take the product of the highest powers of all prime factors:
+          <div class="math-formula">
+            \[\text{LCM}(6, 8, 10) = 2^3 \times 3^1 \times 5^1 = 8 \times 3 \times 5 = 120\]
+          </div>
+        </li>
+        <li><strong>Determine the Least Valid Number (\(N &gt; 10\)):</strong>
+          <ul>
+            <li>For \(k = 0\): \(N = 0 \times 120 + 4 = 4\) (rejected because \(4 \ngtr 10\)).</li>
+            <li>For \(k = 1\): \(N = 1 \times 120 + 4 = 124\) (valid because \(124 &gt; 10\)).</li>
+          </ul>
+        </li>
+        <li><strong>Verification:</strong>
+          <ul>
+            <li>\(124 = 6 \times 20 + 4\) (Remainder \(= 4\))</li>
+            <li>\(124 = 8 \times 15 + 4\) (Remainder \(= 4\))</li>
+            <li>\(124 = 10 \times 12 + 4\) (Remainder \(= 4\))</li>
+          </ul>
+        </li>
+      </ol>
+      <strong>Final Answer:</strong> \(124\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q8. The average of 17 numbers is 28. The average of the first 9 numbers is 25, and the average of the last 9 numbers is 32. Find the ninth number.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Total count of numbers \(= 17\), Average of all \(17\) numbers \(= 28\)</li>
+        <li>Count of first \(9\) numbers \(= 9\), Average of first \(9\) numbers \(= 25\)</li>
+        <li>Count of last \(9\) numbers \(= 9\), Average of last \(9\) numbers \(= 32\)</li>
+      </ul>
+      <strong>Formula / Rule:</strong>
+      <div class="math-formula">
+        \[\text{Sum of observations} = \text{Average} \times \text{Number of observations}\]
+      </div>
+      Since the \(9^{\text{th}}\) number belongs to both the first \(9\) numbers and the last \(9\) numbers, it is counted twice when their sums are added:
+      <div class="math-formula">
+        \[\text{9th Number} = (\text{Sum of first } 9 \text{ numbers} + \text{Sum of last } 9 \text{ numbers}) - \text{Sum of all } 17 \text{ numbers}\]
+      </div>
+      <strong>Step-by-Step Working:</strong>
+      <ol>
+        <li><strong>Sum of all \(17\) numbers (\(S_{17}\)):</strong>
+          <div class="math-formula">
+            \[S_{17} = 17 \times 28 = 476\]
+          </div>
+        </li>
+        <li><strong>Sum of the first \(9\) numbers (\(S_{\text{first } 9}\)):</strong>
+          <div class="math-formula">
+            \[S_{\text{first } 9} = 9 \times 25 = 225\]
+          </div>
+        </li>
+        <li><strong>Sum of the last \(9\) numbers (\(S_{\text{last } 9}\)):</strong>
+          <div class="math-formula">
+            \[S_{\text{last } 9} = 9 \times 32 = 288\]
+          </div>
+        </li>
+        <li><strong>Combined sum of first \(9\) and last \(9\) numbers:</strong>
+          <div class="math-formula">
+            \[S_{\text{first } 9} + S_{\text{last } 9} = 225 + 288 = 513\]
+          </div>
+        </li>
+        <li><strong>Find the \(9^{\text{th}}\) number:</strong>
+          <div class="math-formula">
+            \[\text{9th Number} = 513 - 476 = 37\]
+          </div>
+        </li>
+      </ol>
+      <em>Verification:</em> Sum of first \(8\) numbers \(= 225 - 37 = 188\); sum of last \(8\) numbers \(= 288 - 37 = 251\); total sum \(= 188 + 37 + 251 = 476\).
+      <br><br>
+      <strong>Final Answer:</strong> \(37\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q9. A and B start a business by investing ₹40,000 and ₹50,000 respectively. After 4 months, A withdraws half of the capital, while B continues with the original investment. If the total profit at the end of one year is ₹46,000, find the profit share of each partner.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Total business duration \(= 1\text{ year} = 12\text{ months}\)</li>
+        <li>Partner A: Invests \(\text{₹}40,000\) for the first \(4\text{ months}\); then withdraws half (\(\frac{1}{2} \times \text{₹}40,000 = \text{₹}20,000\)), leaving \(\text{₹}20,000\) invested for the remaining \(12 - 4 = 8\text{ months}\).</li>
+        <li>Partner B: Invests \(\text{₹}50,000\) for the full \(12\text{ months}\).</li>
+        <li>Total Profit \(= \text{₹}46,000\)</li>
+      </ul>
+      <strong>Formula / Rule (Compound Partnership):</strong>
+      <br>
+      Profit is distributed in the ratio of each partner's equivalent capital-months (\(\text{Investment} \times \text{Time}\)):
+      <div class="math-formula">
+        \[\text{Profit Ratio } (A : B) = \sum (\text{Capital}_A \times \text{Months}_A) : \sum (\text{Capital}_B \times \text{Months}_B)\]
+      </div>
+      <div class="math-formula">
+        \[\text{Partner's Share} = \left(\frac{\text{Partner's Ratio Part}}{\text{Total Ratio Parts}}\right) \times \text{Total Profit}\]
+      </div>
+      <strong>Step-by-Step Working:</strong>
+      <ol>
+        <li><strong>Equivalent \(1\)-month capital of A:</strong>
+          <div class="math-formula">
+            \[\text{A's Capital-Months} = (40,000 \times 4) + (20,000 \times 8) = 1,60,000 + 1,60,000 = \text{₹}3,20,000\]
+          </div>
+        </li>
+        <li><strong>Equivalent \(1\)-month capital of B:</strong>
+          <div class="math-formula">
+            \[\text{B's Capital-Months} = 50,000 \times 12 = \text{₹}6,00,000\]
+          </div>
+        </li>
+        <li><strong>Profit-sharing ratio \(A : B\):</strong>
+          <div class="math-formula">
+            \[A : B = 3,20,000 : 6,00,000 = 32 : 60 = 8 : 15\]
+          </div>
+          <em>(Dividing both terms by \(\text{HCF}(32, 60) = 4\); sum of ratio parts \(= 8 + 15 = 23\).)</em>
+        </li>
+        <li><strong>A's Profit Share:</strong>
+          <div class="math-formula">
+            \[\text{A's Share} = \left(\frac{8}{23}\right) \times 46,000 = 8 \times 2,000 = \text{₹}16,000\]
+          </div>
+        </li>
+        <li><strong>B's Profit Share:</strong>
+          <div class="math-formula">
+            \[\text{B's Share} = \left(\frac{15}{23}\right) \times 46,000 = 15 \times 2,000 = \text{₹}30,000\]
+          </div>
+        </li>
+      </ol>
+      <em>Verification:</em> \(\text{₹}16,000 + \text{₹}30,000 = \text{₹}46,000\).
+      <br><br>
+      <strong>Final Answer:</strong> A's profit share \(= \text{₹}16,000\); B's profit share \(= \text{₹}30,000\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q10. Four married couples are to be seated in a row of eight seats. Find the number of ways in which they can be seated so that each husband and wife sit together.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Number of married couples \(= 4\) (total \(8\) persons)</li>
+        <li>Number of seats in a row \(= 8\)</li>
+        <li>Condition: Each husband and wife \((H_i, W_i)\) must sit adjacent to each other.</li>
+      </ul>
+      <strong>Method / Rule (Block / String Method &amp; Multiplication Principle):</strong>
+      <br>
+      Treat each married couple as one tied block/unit. There are \(n = 4\) distinct couple-blocks to arrange in a row, and within each block the \(2\) spouses can interchange their positions.
+      <div class="math-formula">
+        \[\text{Total Ways} = n! \times (2!)^n = 4! \times 2^4\]
+      </div>
+      <strong>Step-by-Step Working:</strong>
+      <ol>
+        <li><strong>Arrange the \(4\) couple-blocks in a row:</strong>
+          <br>
+          The \(4\) units \(\{(H_1 W_1), (H_2 W_2), (H_3 W_3), (H_4 W_4)\}\) can be arranged among themselves in \(4!\) ways:
+          <div class="math-formula">
+            \[4! = 4 \times 3 \times 2 \times 1 = 24\text{ ways}\]
+          </div>
+        </li>
+        <li><strong>Internal arrangements within each couple:</strong>
+          <br>
+          Each couple can sit in \(2! = 2\) orders (\(H_i W_i\) or \(W_i H_i\)). Across all \(4\) couples independently:
+          <div class="math-formula">
+            \[2! \times 2! \times 2! \times 2! = 2^4 = 16\text{ ways}\]
+          </div>
+        </li>
+        <li><strong>Total number of valid seating arrangements:</strong>
+          <div class="math-formula">
+            \[\text{Total Ways} = 4! \times 2^4 = 24 \times 16 = 384\]
+          </div>
+        </li>
+      </ol>
+      <strong>Final Answer:</strong> \(384\text{ ways}\)</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q11. The following table shows the profit earned by a company during four years. (i) Construct a simple line graph representing the annual profit. (ii) Calculate the average annual profit. (iii) Find the percentage increase in profit from 2024 to 2025.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <table>
+        <thead>
+          <tr>
+            <th>Year</th>
+            <th>Profit (₹ in Lakhs)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2022</td>
+            <td>28</td>
+          </tr>
+          <tr>
+            <td>2023</td>
+            <td>32</td>
+          </tr>
+          <tr>
+            <td>2024</td>
+            <td>24</td>
+          </tr>
+          <tr>
+            <td>2025</td>
+            <td>40</td>
+          </tr>
+        </tbody>
+      </table>
+      <strong>(i) Simple Line Graph Representing the Annual Profit:</strong>
+      <div style="text-align:center; margin: 12px 0;">
+        <svg viewBox="0 0 560 280" width="560" height="280" style="max-width:100%; height:auto; display:block; margin:0 auto; background:#ffffff; border:1px solid #cbd5e1; border-radius:4px;" role="img" aria-label="Line graph of company annual profit from 2022 to 2025">
+          <!-- Title and Scale Legend -->
+          <text x="280" y="21" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Annual Profit of the Company (2022–2025)</text>
+          <line x1="88" y1="38" x2="112" y2="38" stroke="#0f172a" stroke-width="2.5" />
+          <circle cx="100" cy="38" r="3.5" fill="#0f172a" />
+          <text x="118" y="42" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="10.5" fill="#334155">Annual Profit (₹ Lakhs)</text>
+          <text x="495" y="42" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Scale: X-axis = 1 Year/div | Y-axis = ₹10 Lakhs/div</text>
+
+          <!-- Horizontal Gridlines and Y-Axis Labels (Y=0 at 233, Y=50 at 58; 3.5px per Lakh) -->
+          <line x1="75" y1="58" x2="520" y2="58" stroke="#e2e8f0" stroke-width="1" />
+          <text x="66" y="62" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#334155">50</text>
+
+          <line x1="75" y1="93" x2="520" y2="93" stroke="#e2e8f0" stroke-width="1" />
+          <text x="66" y="97" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#334155">40</text>
+
+          <line x1="75" y1="128" x2="520" y2="128" stroke="#e2e8f0" stroke-width="1" />
+          <text x="66" y="132" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#334155">30</text>
+
+          <line x1="75" y1="163" x2="520" y2="163" stroke="#e2e8f0" stroke-width="1" />
+          <text x="66" y="167" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#334155">20</text>
+
+          <line x1="75" y1="198" x2="520" y2="198" stroke="#e2e8f0" stroke-width="1" />
+          <text x="66" y="202" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#334155">10</text>
+
+          <!-- Vertical Reference Gridlines -->
+          <line x1="130" y1="58" x2="130" y2="233" stroke="#f1f5f9" stroke-width="1" />
+          <line x1="240" y1="58" x2="240" y2="233" stroke="#f1f5f9" stroke-width="1" />
+          <line x1="350" y1="58" x2="350" y2="233" stroke="#f1f5f9" stroke-width="1" />
+          <line x1="460" y1="58" x2="460" y2="233" stroke="#f1f5f9" stroke-width="1" />
+
+          <!-- X and Y Axes -->
+          <line x1="75" y1="58" x2="75" y2="233" stroke="#334155" stroke-width="1.5" />
+          <line x1="75" y1="233" x2="520" y2="233" stroke="#334155" stroke-width="1.5" />
+          <text x="66" y="237" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#334155">0</text>
+
+          <!-- Y-Axis Ticks -->
+          <line x1="70" y1="58" x2="75" y2="58" stroke="#334155" stroke-width="1.2" />
+          <line x1="70" y1="93" x2="75" y2="93" stroke="#334155" stroke-width="1.2" />
+          <line x1="70" y1="128" x2="75" y2="128" stroke="#334155" stroke-width="1.2" />
+          <line x1="70" y1="163" x2="75" y2="163" stroke="#334155" stroke-width="1.2" />
+          <line x1="70" y1="198" x2="75" y2="198" stroke="#334155" stroke-width="1.2" />
+          <line x1="70" y1="233" x2="75" y2="233" stroke="#334155" stroke-width="1.2" />
+
+          <!-- X-Axis Ticks & Labels -->
+          <line x1="130" y1="233" x2="130" y2="238" stroke="#334155" stroke-width="1.2" />
+          <text x="130" y="252" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="600" fill="#1e293b">2022</text>
+
+          <line x1="240" y1="233" x2="240" y2="238" stroke="#334155" stroke-width="1.2" />
+          <text x="240" y="252" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="600" fill="#1e293b">2023</text>
+
+          <line x1="350" y1="233" x2="350" y2="238" stroke="#334155" stroke-width="1.2" />
+          <text x="350" y="252" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="600" fill="#1e293b">2024</text>
+
+          <line x1="460" y1="233" x2="460" y2="238" stroke="#334155" stroke-width="1.2" />
+          <text x="460" y="252" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="600" fill="#1e293b">2025</text>
+
+          <!-- Axis Titles -->
+          <text x="297" y="271" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Year</text>
+          <text x="20" y="145" text-anchor="middle" transform="rotate(-90 20 145)" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Profit (₹ in Lakhs)</text>
+
+          <!-- Data Line: (2022,28)->(130,135), (2023,32)->(240,121), (2024,24)->(350,149), (2025,40)->(460,93) -->
+          <polyline fill="none" stroke="#0f172a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="130,135 240,121 350,149 460,93" />
+
+          <!-- Data Point Markers & Value Labels -->
+          <circle cx="130" cy="135" r="4.5" fill="#0f172a" stroke="#ffffff" stroke-width="1.5" />
+          <text x="130" y="123" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#0f172a">28</text>
+
+          <circle cx="240" cy="121" r="4.5" fill="#0f172a" stroke="#ffffff" stroke-width="1.5" />
+          <text x="240" y="109" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#0f172a">32</text>
+
+          <circle cx="350" cy="149" r="4.5" fill="#0f172a" stroke="#ffffff" stroke-width="1.5" />
+          <text x="350" y="137" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#0f172a">24</text>
+
+          <circle cx="460" cy="93" r="4.5" fill="#0f172a" stroke="#ffffff" stroke-width="1.5" />
+          <text x="460" y="81" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#0f172a">40</text>
+        </svg>
+      </div>
+      <strong>(ii) Average Annual Profit:</strong>
+      <div class="math-formula">
+        \[\text{Average Annual Profit} = \frac{\text{Sum of Annual Profits}}{\text{Number of Years}} = \frac{28 + 32 + 24 + 40}{4} = \frac{124}{4} = \text{₹}31\text{ Lakhs}\]
+      </div>
+      <strong>(iii) Percentage Increase in Profit from 2024 to 2025:</strong>
+      <ul>
+        <li>Profit in \(2024 = \text{₹}24\text{ Lakhs}\); Profit in \(2025 = \text{₹}40\text{ Lakhs}\).</li>
+        <li>Increase in Profit \(= 40 - 24 = \text{₹}16\text{ Lakhs}\).</li>
+        <li>Percentage Increase:
+          <div class="math-formula">
+            \[\text{Percentage Increase} = \left(\frac{\text{Increase}}{\text{Profit in 2024}}\right) \times 100\% = \left(\frac{16}{24}\right) \times 100\% = \frac{2}{3} \times 100\% = 66\frac{2}{3}\% \approx 66.67\%\]
+          </div>
+        </li>
+      </ul>
+      <strong>Final Answer:</strong> (i) Line graph constructed above; (ii) Average annual profit \(= \text{₹}31\text{ Lakhs}\); (iii) Percentage increase from 2024 to 2025 \(= 66\frac{2}{3}\%\) (or \(66.67\%\))</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q12. A cylindrical water tank has a radius of 7 m and a height of 10 m. Find its curved surface area and total surface area. Take π = 22/7.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Radius of the cylindrical tank (\(r\)) \(= 7\text{ m}\)</li>
+        <li>Height of the cylindrical tank (\(h\)) \(= 10\text{ m}\)</li>
+        <li>\(\pi = \frac{22}{7}\)</li>
+      </ul>
+      <strong>Formulas (Right Circular Cylinder):</strong>
+      <div class="math-formula">
+        \[\text{Curved Surface Area (CSA)} = 2\pi r h\]
+      </div>
+      <div class="math-formula">
+        \[\text{Total Surface Area (TSA)} = \text{CSA} + 2\pi r^2 = 2\pi r (r + h)\]
+      </div>
+      <strong>Step-by-Step Working:</strong>
+      <ol>
+        <li><strong>Curved Surface Area (\(\text{CSA}\)):</strong>
+          <div class="math-formula">
+            \[\text{CSA} = 2 \times \frac{22}{7} \times 7 \times 10 = 2 \times 22 \times 10 = 440\text{ m}^2\]
+          </div>
+        </li>
+        <li><strong>Total Surface Area (\(\text{TSA}\)):</strong>
+          <div class="math-formula">
+            \[\text{TSA} = 2\pi r (r + h) = 2 \times \frac{22}{7} \times 7 \times (7 + 10) = 44 \times 17 = 748\text{ m}^2\]
+          </div>
+          <em>(Check via area of two circular ends: \(2\pi r^2 = 2 \times \frac{22}{7} \times 49 = 308\text{ m}^2\), and \(\text{CSA} + 2\pi r^2 = 440 + 308 = 748\text{ m}^2\).)</em>
+        </li>
+      </ol>
+      <strong>Final Answer:</strong> Curved Surface Area \(= 440\text{ m}^2\); Total Surface Area \(= 748\text{ m}^2\)</div>
+</div>
+<hr class="q-divider" />
+
+<div class="paper-header">Model Question Paper &ndash; 5</div>
+<div class="q-item">
+  <h3 class="q-header">Q7. A trader purchases two articles for &#8377;2,000 and &#8377;3,000 respectively. The first article is sold at a profit of 20%, while the second article is sold at a loss of 10%. Find the overall profit or loss and its percentage.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Cost Price of Article 1 (\(\text{CP}_1\)) \(= \text{₹}2,000\), sold at a profit of \(20\%\)</li>
+        <li>Cost Price of Article 2 (\(\text{CP}_2\)) \(= \text{₹}3,000\), sold at a loss of \(10\%\)</li>
+      </ul>
+      <strong>Formulas:</strong>
+      <div class="math-formula">
+        \[\text{SP} = \text{CP} \times \left(1 + \frac{\text{Profit}\%}{100}\right), \qquad \text{SP} = \text{CP} \times \left(1 - \frac{\text{Loss}\%}{100}\right)\]
+      </div>
+      <div class="math-formula">
+        \[\text{Overall Profit} = \text{Total SP} - \text{Total CP} \quad (\text{if Total SP} &gt; \text{Total CP}), \qquad \text{Overall Profit}\% = \left(\frac{\text{Overall Profit}}{\text{Total CP}}\right) \times 100\%\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Total Cost Price (\(\text{Total CP}\)):</strong>
+          \[\text{Total CP} = \text{CP}_1 + \text{CP}_2 = 2,000 + 3,000 = \text{₹}5,000\]
+        </li>
+        <li><strong>Selling Price of Article 1 (\(\text{SP}_1\)) at \(20\%\) Profit:</strong>
+          \[\text{Profit}_1 = 20\% \text{ of } \text{₹}2,000 = \frac{20}{100} \times 2,000 = \text{₹}400\]
+          \[\text{SP}_1 = \text{CP}_1 + \text{Profit}_1 = 2,000 + 400 = \text{₹}2,400\]
+        </li>
+        <li><strong>Selling Price of Article 2 (\(\text{SP}_2\)) at \(10\%\) Loss:</strong>
+          \[\text{Loss}_2 = 10\% \text{ of } \text{₹}3,000 = \frac{10}{100} \times 3,000 = \text{₹}300\]
+          \[\text{SP}_2 = \text{CP}_2 - \text{Loss}_2 = 3,000 - 300 = \text{₹}2,700\]
+        </li>
+        <li><strong>Total Selling Price (\(\text{Total SP}\)):</strong>
+          \[\text{Total SP} = \text{SP}_1 + \text{SP}_2 = 2,400 + 2,700 = \text{₹}5,100\]
+        </li>
+        <li><strong>Overall Profit or Loss:</strong> Since \(\text{Total SP} \, (\text{₹}5,100) &gt; \text{Total CP} \, (\text{₹}5,000)\), there is an <strong>overall profit</strong>:
+          \[\text{Overall Profit} = 5,100 - 5,000 = \text{₹}100\]
+          <em>(Check via net gain/loss: \(\text{Profit}_1 - \text{Loss}_2 = 400 - 300 = \text{₹}100\).)</em>
+        </li>
+        <li><strong>Overall Profit Percentage:</strong>
+          \[\text{Overall Profit}\% = \left(\frac{100}{5,000}\right) \times 100\% = \frac{1}{50} \times 100\% = 2\%\]
+        </li>
+      </ol>
+      <strong>Final Answer:</strong> There is an <strong>overall profit of \(\text{₹}100\)</strong>, and the <strong>overall profit percentage is \(2\%\)</strong>.</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q8. A, B and C can complete a job individually in 12, 18 and 36 days respectively. A and B work together for the first 3 days, after which C also joins. Find the total time required to complete the job.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Time taken by A alone \(= 12\text{ days} \implies\) A's \(1\)-day work \(= \frac{1}{12}\)</li>
+        <li>Time taken by B alone \(= 18\text{ days} \implies\) B's \(1\)-day work \(= \frac{1}{18}\)</li>
+        <li>Time taken by C alone \(= 36\text{ days} \implies\) C's \(1\)-day work \(= \frac{1}{36}\)</li>
+        <li>A and B work together for the first \(3\text{ days}\); thereafter A, B, and C work together until completion.</li>
+      </ul>
+      <strong>Formula / Rule (Unitary Time &amp; Work Method):</strong>
+      <div class="math-formula">
+        \[\text{Work Done} = \text{Combined 1-Day Rate} \times \text{Days Worked}, \qquad \text{Time Remaining} = \frac{1 - \text{Work Done}}{\text{New Combined 1-Day Rate}}\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Combined \(1\)-Day Work of A and B:</strong>
+          \[\text{(A + B)'s 1-day work} = \frac{1}{12} + \frac{1}{18} = \frac{3 + 2}{36} = \frac{5}{36}\]
+        </li>
+        <li><strong>Work Completed in the First \(3\) Days (by A and B):</strong>
+          \[\text{Work done in 3 days} = 3 \times \frac{5}{36} = \frac{15}{36} = \frac{5}{12}\]
+        </li>
+        <li><strong>Remaining Work after \(3\) Days:</strong>
+          \[\text{Remaining work} = 1 - \frac{5}{12} = \frac{12 - 5}{12} = \frac{7}{12}\]
+        </li>
+        <li><strong>Combined \(1\)-Day Work of A, B, and C Together:</strong>
+          \[\text{(A + B + C)'s 1-day work} = \frac{1}{12} + \frac{1}{18} + \frac{1}{36} = \frac{3 + 2 + 1}{36} = \frac{6}{36} = \frac{1}{6}\]
+        </li>
+        <li><strong>Time Required to Complete the Remaining Work:</strong>
+          \[\text{Remaining time} = \frac{7/12}{1/6} = \frac{7}{12} \times 6 = \frac{7}{2} = 3.5\text{ days} \text{ (or } 3\tfrac{1}{2}\text{ days)}\]
+        </li>
+        <li><strong>Total Time Required to Complete the Job:</strong>
+          \[\text{Total Time} = 3 + 3.5 = 6.5\text{ days} = \frac{13}{2}\text{ days}\]
+        </li>
+      </ol>
+      <em>(Verification via LCM Unit Method: Let total work \(= \text{LCM}(12, 18, 36) = 36\text{ units}\). Daily rates: \(A = 3\), \(B = 2\), \(C = 1\). In \(3\text{ days}\), \(A + B\) complete \(3 \times (3 + 2) = 15\text{ units}\). Remaining \(= 36 - 15 = 21\text{ units}\). Together \(A + B + C\) do \(3 + 2 + 1 = 6\text{ units/day}\), taking \(\frac{21}{6} = 3.5\text{ days}\). Total \(= 3 + 3.5 = 6.5\text{ days}\).)</em>
+      <br><br>
+      <strong>Final Answer:</strong> The total time required to complete the job is <strong>\(6.5\text{ days}\)</strong> (or <strong>\(6\frac{1}{2}\text{ days}\)</strong> / <strong>\(6\text{ days } 12\text{ hours}\)</strong>).</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q9. A father's present age is three times his son's present age. After 12 years, the father's age will be twice his son's age. Find their present ages by forming and solving a linear equation.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Father's present age \(= 3 \times (\text{Son's present age})\)</li>
+        <li>After \(12\text{ years}\), Father's age \(= 2 \times (\text{Son's age after } 12\text{ years})\)</li>
+      </ul>
+      <strong>Rule (Linear Equation in One Variable):</strong> Assign a single variable \(x\) to the son's present age, express all ages in terms of \(x\) at both time instants, equate the future condition, and solve for \(x\).
+      <br><br>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Define Variables:</strong>
+          <ul>
+            <li>Let the son's present age be \(x\text{ years}\).</li>
+            <li>Then the father's present age \(= 3x\text{ years}\).</li>
+          </ul>
+        </li>
+        <li><strong>Ages After \(12\text{ Years}\):</strong>
+          <ul>
+            <li>Son's age after \(12\text{ years} = (x + 12)\text{ years}\).</li>
+            <li>Father's age after \(12\text{ years} = (3x + 12)\text{ years}\).</li>
+          </ul>
+        </li>
+        <li><strong>Form the Linear Equation:</strong> Since the father's age after \(12\text{ years}\) will be twice the son's age then:
+          \[3x + 12 = 2(x + 12)\]
+        </li>
+        <li><strong>Solve the Linear Equation:</strong>
+          \[3x + 12 = 2x + 24\]
+          \[3x - 2x = 24 - 12\]
+          \[x = 12\]
+        </li>
+        <li><strong>Calculate Present Ages:</strong>
+          <ul>
+            <li>Son's present age \(= x = 12\text{ years}\)</li>
+            <li>Father's present age \(= 3x = 3 \times 12 = 36\text{ years}\)</li>
+          </ul>
+        </li>
+      </ol>
+      <em>(Verification: At present, \(36 = 3 \times 12\). After \(12\text{ years}\), father is \(36 + 12 = 48\text{ years}\) and son is \(12 + 12 = 24\text{ years}\), where \(48 = 2 \times 24\).)</em>
+      <br><br>
+      <strong>Final Answer:</strong> The <strong>son's present age is \(12\text{ years}\)</strong> and the <strong>father's present age is \(36\text{ years}\)</strong>.</div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q10. A bag contains 5 red balls and 3 blue balls. Two balls are drawn at random without replacement. Find the probability that: (i) Both balls are red. (ii) The two balls are of different colours.</h3>
+  <div class="q-content"><strong>Given Data:</strong>
+      <ul>
+        <li>Number of red balls \(= 5\)</li>
+        <li>Number of blue balls \(= 3\)</li>
+        <li>Total number of balls \(= 5 + 3 = 8\)</li>
+        <li>Number of balls drawn \(= 2\) (without replacement)</li>
+      </ul>
+      <strong>Formulas:</strong>
+      <div class="math-formula">
+        \[P(E) = \frac{n(E)}{n(S)}, \qquad {}^nC_r = \frac{n!}{r!(n - r)!}\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <br>
+      <strong>Total Number of Possible Outcomes \(n(S)\):</strong> Choosing any \(2\) balls out of \(8\):
+      <div class="math-formula">
+        \[n(S) = {}^8C_2 = \frac{8 \times 7}{2 \times 1} = 28\]
+      </div>
+      <ol>
+        <li><strong>(i) Probability that both balls are red:</strong>
+          <ul>
+            <li>Number of ways to draw \(2\) red balls out of \(5\) red balls:
+              \[n(E_1) = {}^5C_2 = \frac{5 \times 4}{2 \times 1} = 10\]
+            </li>
+            <li>Required probability:
+              \[P(\text{Both red}) = \frac{n(E_1)}{n(S)} = \frac{10}{28} = \frac{5}{14}\]
+            </li>
+            <li><em>(Alternative sequential check: \(P(\text{1st Red and 2nd Red}) = \frac{5}{8} \times \frac{4}{7} = \frac{20}{56} = \frac{5}{14}\).)</em></li>
+          </ul>
+        </li>
+        <li><strong>(ii) Probability that the two balls are of different colours:</strong>
+          <ul>
+            <li>Two balls of different colours means selecting \(1\) red ball from \(5\) and \(1\) blue ball from \(3\):
+              \[n(E_2) = {}^5C_1 \times {}^3C_1 = 5 \times 3 = 15\]
+            </li>
+            <li>Required probability:
+              \[P(\text{Different colours}) = \frac{n(E_2)}{n(S)} = \frac{15}{28}\]
+            </li>
+            <li><em>(Alternative sequential check: \(P(\text{RB}) + P(\text{BR}) = \left(\frac{5}{8} \times \frac{3}{7}\right) + \left(\frac{3}{8} \times \frac{5}{7}\right) = \frac{15}{56} + \frac{15}{56} = \frac{30}{56} = \frac{15}{28}\).)</em></li>
+          </ul>
+        </li>
+      </ol>
+      <em>(Total probability check: \(P(\text{Both blue}) = \frac{{}^3C_2}{28} = \frac{3}{28}\); sum \(= \frac{10}{28} + \frac{15}{28} + \frac{3}{28} = \frac{28}{28} = 1\).)</em>
+      <br><br>
+      <strong>Final Answer:</strong>
+      <ul>
+        <li><strong>(i)</strong> Probability that both balls are red \(= \mathbf{\frac{5}{14}}\) (approx. \(0.3571\)).</li>
+        <li><strong>(ii)</strong> Probability that the two balls are of different colours \(= \mathbf{\frac{15}{28}}\) (approx. \(0.5357\)).</li>
+      </ul></div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q11. Solve the following problems on Geometric Progression: (i) Find the sum to infinity of the geometric progression 24, 8, 8/3, ... (ii) Insert one positive Geometric Mean between 9 and 81.</h3>
+  <div class="q-content"><strong>Part (i): Sum to Infinity of the G.P. \(24, \, 8, \, \frac{8}{3}, \, \dots\)</strong>
+      <br><br>
+      <strong>Given Data:</strong> First term \(a = 24\), second term \(T_2 = 8\), third term \(T_3 = \frac{8}{3}\).
+      <br><br>
+      <strong>Formula:</strong> For an infinite Geometric Progression with \(|r| &lt; 1\):
+      <div class="math-formula">
+        \[r = \frac{T_2}{T_1}, \qquad S_\infty = \frac{a}{1 - r} \quad (|r| &lt; 1)\]
+      </div>
+      <strong>Step-by-Step Solution (i):</strong>
+      <ol>
+        <li><strong>Find the Common Ratio (\(r\)):</strong>
+          \[r = \frac{8}{24} = \frac{1}{3} \qquad \left(\text{Check: } \frac{T_3}{T_2} = \frac{8/3}{8} = \frac{1}{3}\right)\]
+        </li>
+        <li><strong>Verify Convergence Condition:</strong> Since \(|r| = \left|\frac{1}{3}\right| = \frac{1}{3} &lt; 1\), the sum to infinity exists.</li>
+        <li><strong>Substitute into \(S_\infty\) Formula:</strong>
+          \[S_\infty = \frac{24}{1 - \frac{1}{3}} = \frac{24}{\frac{2}{3}} = 24 \times \frac{3}{2} = 12 \times 3 = 36\]
+        </li>
+      </ol>
+      <br>
+      <strong>Part (ii): Insert One Positive Geometric Mean between \(9\) and \(81\)</strong>
+      <br><br>
+      <strong>Given Data:</strong> \(a = 9\), \(b = 81\). Let \(G &gt; 0\) be the positive Geometric Mean such that \(9, \, G, \, 81\) are in G.P.
+      <br><br>
+      <strong>Formula:</strong> If \(a, G, b\) are in G.P., then \(\frac{G}{a} = \frac{b}{G} \implies G^2 = ab\), so the positive Geometric Mean is:
+      <div class="math-formula">
+        \[G = \sqrt{a \times b}\]
+      </div>
+      <strong>Step-by-Step Solution (ii):</strong>
+      <div class="math-formula">
+        \[G = \sqrt{9 \times 81} = \sqrt{729} = \sqrt{9} \times \sqrt{81} = 3 \times 9 = 27\]
+      </div>
+      <em>(Verification: The sequence \(9, \, 27, \, 81\) has a constant common ratio \(r = \frac{27}{9} = 3\) and \(\frac{81}{27} = 3\).)</em>
+      <br><br>
+      <strong>Final Answer:</strong>
+      <ul>
+        <li><strong>(i)</strong> Sum to infinity \(S_\infty = \mathbf{36}\).</li>
+        <li><strong>(ii)</strong> Positive Geometric Mean \(G = \mathbf{27}\) (forming the G.P. \(9, \, 27, \, 81\)).</li>
+      </ul></div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q12. Solve the following using suitable Approximation and Time-Saving Techniques: (i) Estimate the value of 49.9 &times; 31.2 using appropriate rounding. (ii) Find the exact value of 98 &times; 102 using the Difference of Squares Method.</h3>
+  <div class="q-content"><strong>Part (i): Estimate the value of \(49.9 \times 31.2\) using appropriate rounding</strong>
+      <br><br>
+      <strong>Given Data:</strong> Expression to estimate \(= 49.9 \times 31.2\).
+      <br><br>
+      <strong>Rule (Rounding to Friendly / Nearest Tens for Rapid Mental Estimation):</strong> Round each factor to its nearest multiple of \(10\) (one significant digit) to simplify mental multiplication while balancing opposite rounding directions.
+      <br><br>
+      <strong>Step-by-Step Solution (i):</strong>
+      <ol>
+        <li><strong>Round Each Factor to the Nearest Ten:</strong>
+          <ul>
+            <li>\(49.9 \approx 50\) (rounded up by \(0.1\))</li>
+            <li>\(31.2 \approx 30\) (rounded down by \(1.2\))</li>
+          </ul>
+        </li>
+        <li><strong>Multiply the Rounded Numbers:</strong>
+          \[49.9 \times 31.2 \approx 50 \times 30 = 1,500\]
+        </li>
+        <li><strong>Refined Nearest-Integer Rounding (Alternative Check):</strong> Rounding to the nearest whole numbers gives \(49.9 \approx 50\) and \(31.2 \approx 31\):
+          \[50 \times 31 = 1,550 \qquad (\text{Exact value: } 49.9 \times 31.2 = 1,556.88)\]
+        </li>
+      </ol>
+      <br>
+      <strong>Part (ii): Find the exact value of \(98 \times 102\) using the Difference of Squares Method</strong>
+      <br><br>
+      <strong>Given Data:</strong> Two factors \(98\) and \(102\), symmetric about \(100\).
+      <br><br>
+      <strong>Formula (Difference of Squares Identity):</strong>
+      <div class="math-formula">
+        \[(a - b)(a + b) = a^2 - b^2\]
+      </div>
+      <strong>Step-by-Step Solution (ii):</strong>
+      <ol>
+        <li><strong>Identify \(a\) (Midpoint) and \(b\) (Offset):</strong>
+          \[a = \frac{98 + 102}{2} = \frac{200}{2} = 100, \qquad b = 102 - 100 = 2\]
+        </li>
+        <li><strong>Rewrite the Product in \((a - b)(a + b)\) Form:</strong>
+          \[98 \times 102 = (100 - 2)(100 + 2)\]
+        </li>
+        <li><strong>Apply the Difference of Squares Formula:</strong>
+          \[98 \times 102 = 100^2 - 2^2 = 10,000 - 4 = 9,996\]
+        </li>
+      </ol>
+      <em>(Verification: \(98 \times 102 = 98 \times (100 + 2) = 9,800 + 196 = 9,996\).)</em>
+      <br><br>
+      <strong>Final Answer:</strong>
+      <ul>
+        <li><strong>(i)</strong> Estimated value of \(49.9 \times 31.2\) is <strong>\(1,500\)</strong> (nearest-ten rounding: \(50 \times 30\)), or <strong>\(1,550\)</strong> (nearest-integer rounding: \(50 \times 31\)).</li>
+        <li><strong>(ii)</strong> Exact value of \(98 \times 102\) is <strong>\(9,996\)</strong>.</li>
+      </ul></div>
+</div>
+
+  <!-- PART III: SECTION C -->
+  <div class="part-header">
+    PART III: SECTION C &mdash; 10 MARKS QUESTIONS (Papers 1 to 5)
+  </div>
+
+
+<div class="paper-header">Model Question Paper &ndash; 1</div>
+<div class="q-item">
+  <h3 class="q-header">Q13. Answer both parts (a) and (b). (5 + 5 = 10 Marks)</h3>
+  <div class="q-content">
+    <h4>(a) Three bells ring at intervals of 16, 24 and 36 minutes respectively. If they ring together at 9:00 AM, find the time at which they will ring together again. (5 Marks)</h4>
+    <strong>Given Data:</strong>
+    <ul>
+      <li>Ringing interval of Bell 1 \(= 16\text{ minutes}\)</li>
+      <li>Ringing interval of Bell 2 \(= 24\text{ minutes}\)</li>
+      <li>Ringing interval of Bell 3 \(= 36\text{ minutes}\)</li>
+      <li>Time when all three bells ring together \(= 9{:}00\text{ AM}\)</li>
+    </ul>
+    <strong>Rule / Formula:</strong>
+    <br>
+    The three bells will ring together again after a duration equal to the <strong>Least Common Multiple (LCM)</strong> of their individual ringing intervals:
+    <div class="math-formula">
+      \[\text{Required Time Interval} = \text{LCM}(16, 24, 36)\]
+    </div>
+    <strong>Step-by-Step Solution:</strong>
+    <ol>
+      <li><strong>Prime factorization of the given intervals (\(16\), \(24\), and \(36\)):</strong>
+        <ul>
+          <li>\(16 = 2 \times 2 \times 2 \times 2 = 2^4\)</li>
+          <li>\(24 = 2 \times 2 \times 2 \times 3 = 2^3 \times 3^1\)</li>
+          <li>\(36 = 2 \times 2 \times 3 \times 3 = 2^2 \times 3^2\)</li>
+        </ul>
+      </li>
+      <li><strong>Calculate the LCM (product of highest powers of all prime factors):</strong>
+        <br>
+        Highest power of \(2\) is \(2^4\), and highest power of \(3\) is \(3^2\).
+        <div class="math-formula">
+          \[\text{LCM}(16, 24, 36) = 2^4 \times 3^2 = 16 \times 9 = 144\text{ minutes}\]
+        </div>
+      </li>
+      <li><strong>Convert \(144\text{ minutes}\) into hours and minutes:</strong>
+        <div class="math-formula">
+          \[144\text{ minutes} = (2 \times 60 + 24)\text{ minutes} = 2\text{ hours } 24\text{ minutes}\]
+        </div>
+      </li>
+      <li><strong>Find the next time when all three bells ring together:</strong>
+        <div class="math-formula">
+          \[\text{Next Ringing Time} = 9{:}00\text{ AM} + 2\text{ hours } 24\text{ minutes} = 11{:}24\text{ AM}\]
+        </div>
+      </li>
+      <li><strong>Verification:</strong> \(144 \div 16 = 9\) rings, \(144 \div 24 = 6\) rings, and \(144 \div 36 = 4\) rings (all exact whole-number cycles).</li>
+    </ol>
+    <strong>Final Answer:</strong> \(11{:}24\text{ AM}\) (after \(144\text{ minutes}\), i.e., \(2\text{ hours } 24\text{ minutes}\))
+
+    <h4>(b) Find the number of distinct arrangements of all the letters of the word LEVEL. In how many of these arrangements will the two E's occur together? (5 Marks)</h4>
+    <strong>Given Data:</strong>
+    <ul>
+      <li>Given word: <strong>LEVEL</strong></li>
+      <li>Total number of letters: \(n = 5\)</li>
+      <li>Frequency of repeated letters: \(\text{L}\) occurs \(2\) times, \(\text{E}\) occurs \(2\) times, and \(\text{V}\) occurs \(1\) time</li>
+    </ul>
+    <strong>Formula / Rule (Permutations of Indistinguishable Objects &amp; Block Method):</strong>
+    <br>
+    The number of distinct arrangements of \(n\) letters where \(p_1, p_2, \dots, p_k\) letters are alike is:
+    <div class="math-formula">
+      \[\text{Distinct Arrangements} = \frac{n!}{p_1!\, p_2!\, \dots\, p_k!}\]
+    </div>
+    When the two E's must occur together, treat \(\text{(EE)}\) as a single combined block/unit.
+    <br><br>
+    <strong>Step-by-Step Solution:</strong>
+    <ol>
+      <li><strong>Total number of distinct arrangements of all the letters of LEVEL:</strong>
+        <br>
+        Here \(n = 5\), with \(p_1 = 2\) (for \(\text{L}\)), \(p_2 = 2\) (for \(\text{E}\)), and \(p_3 = 1\) (for \(\text{V}\)):
+        <div class="math-formula">
+          \[\text{Total Arrangements} = \frac{5!}{2! \times 2! \times 1!} = \frac{120}{2 \times 2 \times 1} = \frac{120}{4} = 30\]
+        </div>
+      </li>
+      <li><strong>Number of arrangements in which the two E's occur together:</strong>
+        <ul>
+          <li>Bind the two E's together into one unit \(\text{(EE)}\).</li>
+          <li>Now we have \(4\) units to arrange: \(\{\text{L},\; \text{L},\; \text{V},\; \text{(EE)}\}\).</li>
+          <li>Among these \(4\) units, \(\text{L}\) is repeated \(2\) times, while \(\text{V}\) and \(\text{(EE)}\) appear once each.</li>
+          <li>Within the block \(\text{(EE)}\), both E's are identical, so internal arrangement \(= \frac{2!}{2!} = 1\).</li>
+        </ul>
+        <div class="math-formula">
+          \[\text{Arrangements with two E's together} = \frac{4!}{2!} \times 1 = \frac{24}{2} = 12\]
+        </div>
+      </li>
+    </ol>
+    <strong>Final Answer:</strong> Total distinct arrangements \(= 30\); Arrangements with the two E's together \(= 12\)
+  </div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q14. Answer both parts (a) and (b). (5 + 5 = 10 Marks)</h3>
+  <div class="q-content">
+    <h4>(a) The average marks of 30 students were calculated as 52. Later, it was found that the marks of one student had been recorded as 45 instead of 75. Find the correct average marks. (5 Marks)</h4>
+    <strong>Given Data:</strong>
+    <ul>
+      <li>Number of students \((n) = 30\)</li>
+      <li>Calculated (incorrect) average marks \(= 52\)</li>
+      <li>Wrongly recorded mark \(= 45\)</li>
+      <li>Actual (correct) mark \(= 75\)</li>
+    </ul>
+    <strong>Formula / Rule:</strong>
+    <div class="math-formula">
+      \[\text{Sum of Marks} = \text{Average} \times n\]
+    </div>
+    <div class="math-formula">
+      \[\text{Correct Sum} = \text{Incorrect Sum} - \text{Wrong Value} + \text{Correct Value}, \qquad \text{Correct Average} = \frac{\text{Correct Sum}}{n}\]
+    </div>
+    <strong>Step-by-Step Solution:</strong>
+    <ol>
+      <li><strong>Find the incorrect total marks of all \(30\) students:</strong>
+        <div class="math-formula">
+          \[\text{Incorrect Sum} = 30 \times 52 = 1,560\]
+        </div>
+      </li>
+      <li><strong>Replace the wrong mark (\(45\)) with the correct mark (\(75\)) to find the correct total:</strong>
+        <div class="math-formula">
+          \[\text{Correct Sum} = 1,560 - 45 + 75 = 1,560 + 30 = 1,590\]
+        </div>
+      </li>
+      <li><strong>Compute the correct average marks:</strong>
+        <div class="math-formula">
+          \[\text{Correct Average} = \frac{1,590}{30} = 53\]
+        </div>
+      </li>
+      <li><strong>Verification (Shortcut Check):</strong> Net increase in total marks \(= 75 - 45 = 30\); increase in average \(= \frac{30}{30} = 1\); hence, Correct Average \(= 52 + 1 = 53\).</li>
+    </ol>
+    <strong>Final Answer:</strong> \(53\text{ marks}\)
+
+    <h4>(b) The following table shows the annual expenditure of a college. Calculate the central angle for each category and construct a pie chart. (5 Marks)</h4>
+    <strong>Given Data:</strong>
+    <table>
+      <thead>
+        <tr>
+          <th>Expenditure</th>
+          <th>Percentage</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Staff Salaries</td>
+          <td>40%</td>
+        </tr>
+        <tr>
+          <td>Maintenance</td>
+          <td>30%</td>
+        </tr>
+        <tr>
+          <td>Library</td>
+          <td>20%</td>
+        </tr>
+        <tr>
+          <td>Sports</td>
+          <td>10%</td>
+        </tr>
+      </tbody>
+    </table>
+    <strong>Formula / Rule:</strong>
+    <br>
+    Since a full circle contains \(360^\circ\) representing \(100\%\) of the total expenditure, the central angle for each category is:
+    <div class="math-formula">
+      \[\text{Central Angle} = \left(\frac{\text{Category Percentage}}{100}\right) \times 360^\circ = \text{Percentage} \times 3.6^\circ\]
+    </div>
+    <strong>Step-by-Step Calculation of Central Angles:</strong>
+    <table>
+      <thead>
+        <tr>
+          <th>Expenditure Category</th>
+          <th>Percentage</th>
+          <th>Central Angle Calculation</th>
+          <th>Central Angle</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Staff Salaries</td>
+          <td>40%</td>
+          <td>\(\frac{40}{100} \times 360^\circ = 0.40 \times 360^\circ\)</td>
+          <td>\(144^\circ\)</td>
+        </tr>
+        <tr>
+          <td>Maintenance</td>
+          <td>30%</td>
+          <td>\(\frac{30}{100} \times 360^\circ = 0.30 \times 360^\circ\)</td>
+          <td>\(108^\circ\)</td>
+        </tr>
+        <tr>
+          <td>Library</td>
+          <td>20%</td>
+          <td>\(\frac{20}{100} \times 360^\circ = 0.20 \times 360^\circ\)</td>
+          <td>\(72^\circ\)</td>
+        </tr>
+        <tr>
+          <td>Sports</td>
+          <td>10%</td>
+          <td>\(\frac{10}{100} \times 360^\circ = 0.10 \times 360^\circ\)</td>
+          <td>\(36^\circ\)</td>
+        </tr>
+        <tr>
+          <td><strong>Total</strong></td>
+          <td><strong>100%</strong></td>
+          <td>\(144^\circ + 108^\circ + 72^\circ + 36^\circ\)</td>
+          <td><strong>\(360^\circ\)</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    <strong>Pie Chart Representation:</strong>
+    <div style="text-align:center; margin: 12px 0;">
+      <svg viewBox="0 0 560 280" width="560" height="280" style="max-width:100%; height:auto; display:block; margin:0 auto; background:#ffffff; border:1px solid #cbd5e1; border-radius:4px;" role="img" aria-label="Pie chart showing annual expenditure of a college: Staff Salaries 40% (144 degrees), Maintenance 30% (108 degrees), Library 20% (72 degrees), Sports 10% (36 degrees)">
+        <!-- Chart Title & Subtitle -->
+        <text x="280" y="23" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">Annual Expenditure of a College</text>
+        <text x="280" y="40" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Pie Chart Representation (Total = 100% = 360&deg;)</text>
+
+        <!-- Pie Sectors (Center: 160, 158; Radius: 96; Starting at -90 deg clockwise) -->
+        <!-- Staff Salaries: 40% = 144 deg (-90 deg to +54 deg) -->
+        <path d="M 160.00 158.00 L 160.00 62.00 A 96 96 0 0 1 216.43 235.67 Z" fill="#0f172a" stroke="#ffffff" stroke-width="2" />
+        <!-- Maintenance: 30% = 108 deg (+54 deg to +162 deg) -->
+        <path d="M 160.00 158.00 L 216.43 235.67 A 96 96 0 0 1 68.70 187.67 Z" fill="#475569" stroke="#ffffff" stroke-width="2" />
+        <!-- Library: 20% = 72 deg (+162 deg to +234 deg) -->
+        <path d="M 160.00 158.00 L 68.70 187.67 A 96 96 0 0 1 103.57 80.33 Z" fill="#94a3b8" stroke="#ffffff" stroke-width="2" />
+        <!-- Sports: 10% = 36 deg (+234 deg to +270 deg) -->
+        <path d="M 160.00 158.00 L 103.57 80.33 A 96 96 0 0 1 160.00 62.00 Z" fill="#cbd5e1" stroke="#ffffff" stroke-width="2" />
+
+        <!-- Crisp Outer Circle Outline -->
+        <circle cx="160" cy="158" r="96" fill="none" stroke="#334155" stroke-width="1.2" />
+
+        <!-- Inner Sector Percentage & Angle Labels -->
+        <!-- Staff Salaries (mid = -18 deg) -->
+        <text x="216.61" y="135.61" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">40%</text>
+        <text x="216.61" y="149.61" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#e2e8f0">144&deg;</text>
+
+        <!-- Maintenance (mid = +108 deg) -->
+        <text x="141.61" y="210.61" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">30%</text>
+        <text x="141.61" y="224.61" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#e2e8f0">108&deg;</text>
+
+        <!-- Library (mid = +198 deg) -->
+        <text x="103.39" y="135.61" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">20%</text>
+        <text x="103.39" y="149.61" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#1e293b">72&deg;</text>
+
+        <!-- Sports (mid = +252 deg) -->
+        <text x="138.94" y="89.18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">10%</text>
+        <text x="138.94" y="101.18" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#1e293b">36&deg;</text>
+
+        <!-- Legend Box -->
+        <rect x="292" y="74" width="248" height="168" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+        <text x="306" y="95" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a">Expenditure Legend</text>
+        <text x="526" y="95" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#475569">% (Angle)</text>
+        <line x1="306" y1="103" x2="526" y2="103" stroke="#cbd5e1" stroke-width="1" />
+
+        <!-- Legend Row 1: Staff Salaries -->
+        <rect x="306" y="116" width="14" height="14" rx="2" fill="#0f172a" />
+        <text x="328" y="127" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Staff Salaries</text>
+        <text x="526" y="127" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#334155">40% (144&deg;)</text>
+
+        <!-- Legend Row 2: Maintenance -->
+        <rect x="306" y="148" width="14" height="14" rx="2" fill="#475569" />
+        <text x="328" y="159" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Maintenance</text>
+        <text x="526" y="159" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#334155">30% (108&deg;)</text>
+
+        <!-- Legend Row 3: Library -->
+        <rect x="306" y="180" width="14" height="14" rx="2" fill="#94a3b8" />
+        <text x="328" y="191" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Library</text>
+        <text x="526" y="191" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#334155">20% (72&deg;)</text>
+
+        <!-- Legend Row 4: Sports -->
+        <rect x="306" y="212" width="14" height="14" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="0.8" />
+        <text x="328" y="223" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Sports</text>
+        <text x="526" y="223" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#334155">10% (36&deg;)</text>
+      </svg>
+    </div>
+    <strong>Final Answer:</strong> Staff Salaries \(= 144^\circ\), Maintenance \(= 108^\circ\), Library \(= 72^\circ\), Sports \(= 36^\circ\) (Total \(= 360^\circ\)), as tabulated and plotted in the pie chart above.
+  </div>
+</div>
+
+<div class="paper-header">Model Question Paper &ndash; 2</div>
+<div class="q-item">
+  <h3 class="q-header">Q13. Answer both parts (a) and (b). (5 + 5 = 10 Marks)</h3>
+  <div class="q-content">
+    <h4>(a) A, B and C invest &#8377;30,000, &#8377;45,000 and &#8377;75,000 respectively in a business for the same period. If the total annual profit is &#8377;60,000, find the share of each partner. (5 Marks)</h4>
+    <strong>Given Data:</strong>
+      <ul>
+        <li>Investment of Partner \(A\) (\(I_A\)) \(= \text{₹}30,000\)</li>
+        <li>Investment of Partner \(B\) (\(I_B\)) \(= \text{₹}45,000\)</li>
+        <li>Investment of Partner \(C\) (\(I_C\)) \(= \text{₹}75,000\)</li>
+        <li>Investment period: Same for all three partners (\(1\text{ year}\), i.e., \(t_A : t_B : t_C = 1 : 1 : 1\))</li>
+        <li>Total annual profit \(= \text{₹}60,000\)</li>
+      </ul>
+      <strong>Formula / Rule (Partnership Profit Sharing):</strong>
+      <br>
+      When partners invest capitals for the <strong>same time period</strong>, the profit is divided in the direct ratio of their investments:
+      <div class="math-formula">
+        \[\text{Profit Ratio } (A : B : C) = I_A : I_B : I_C\]
+      </div>
+      <div class="math-formula">
+        \[\text{Partner's Share} = \left(\frac{\text{Partner's Ratio Part}}{\text{Sum of Ratio Parts}}\right) \times \text{Total Profit}\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Find the Simplified Ratio of Investments:</strong>
+          <div class="math-formula">
+            \[\begin{aligned}
+            A : B : C &= 30,000 : 45,000 : 75,000 \\
+            &= 30 : 45 : 75 \qquad (\text{dividing each by } 1,000) \\
+            &= 2 : 3 : 5 \qquad\quad (\text{dividing each by } \text{HCF}(30, 45, 75) = 15)
+            \end{aligned}\]
+          </div>
+        </li>
+        <li><strong>Find the Sum of Ratio Parts:</strong>
+          <div class="math-formula">
+            \[\text{Total Parts} = 2 + 3 + 5 = 10\]
+          </div>
+        </li>
+        <li><strong>Calculate Each Partner's Share of the &#8377;60,000 Profit:</strong>
+          <ul>
+            <li><strong>Share of \(A\):</strong>
+              <div class="math-formula">
+                \[\text{Share of } A = \frac{2}{10} \times 60,000 = 2 \times 6,000 = \text{₹}12,000\]
+              </div>
+            </li>
+            <li><strong>Share of \(B\):</strong>
+              <div class="math-formula">
+                \[\text{Share of } B = \frac{3}{10} \times 60,000 = 3 \times 6,000 = \text{₹}18,000\]
+              </div>
+            </li>
+            <li><strong>Share of \(C\):</strong>
+              <div class="math-formula">
+                \[\text{Share of } C = \frac{5}{10} \times 60,000 = 5 \times 6,000 = \text{₹}30,000\]
+              </div>
+            </li>
+          </ul>
+        </li>
+        <li><strong>Verification:</strong> \(\text{₹}12,000 + \text{₹}18,000 + \text{₹}30,000 = \text{₹}60,000\) (equals the total annual profit), and \(12,000 : 18,000 : 30,000 = 2 : 3 : 5\).</li>
+      </ol>
+      <strong>Final Answer:</strong> Partner \(A\)'s share \(= \text{₹}12,000\); Partner \(B\)'s share \(= \text{₹}18,000\); Partner \(C\)'s share \(= \text{₹}30,000\).
+
+    <h4>(b) The following table shows the number of mobile phones sold by a company over five years. Construct a vertical bar graph using a suitable scale. Also find the average annual sales. (5 Marks)</h4>
+    <strong>Given Data:</strong>
+      <table>
+        <thead>
+          <tr>
+            <th>Year</th>
+            <th>Mobile Phones Sold</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2021</td>
+            <td>20,000</td>
+          </tr>
+          <tr>
+            <td>2022</td>
+            <td>35,000</td>
+          </tr>
+          <tr>
+            <td>2023</td>
+            <td>25,000</td>
+          </tr>
+          <tr>
+            <td>2024</td>
+            <td>40,000</td>
+          </tr>
+          <tr>
+            <td>2025</td>
+            <td>30,000</td>
+          </tr>
+        </tbody>
+      </table>
+      <strong>Formula / Rule:</strong>
+      <br>
+      In a vertical bar graph, categories (Years) are marked along the horizontal \(X\)-axis at equal intervals, and frequencies (Mobile Phones Sold) are plotted along the vertical \(Y\)-axis using a uniform scale. The arithmetic mean (average) is:
+      <div class="math-formula">
+        \[\text{Average Annual Sales} = \frac{\text{Sum of Mobile Phones Sold over All Years}}{\text{Number of Years}}\]
+      </div>
+      <strong>Part 1: Vertical Bar Graph (Suitable Scale: \(Y\)-axis = \(10,000\text{ phones per major division}\)):</strong>
+      <div style="text-align:center; margin: 12px 0;">
+        <svg viewBox="0 0 560 280" width="560" height="280" style="max-width:100%; height:auto; display:block; margin:0 auto; background:#ffffff; border:1px solid #cbd5e1; border-radius:4px;" role="img" aria-label="Vertical bar graph of mobile phones sold by the company from 2021 to 2025">
+          <!-- Title and Scale Legend -->
+          <text x="280" y="20" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Mobile Phones Sold by the Company (2021&ndash;2025)</text>
+          <rect x="85" y="29" width="12" height="10" fill="#334155" stroke="#0f172a" stroke-width="1" />
+          <text x="103" y="38" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="10.5" fill="#334155">Mobile Phones Sold</text>
+          <text x="535" y="38" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Scale: X-axis = 1 Year/bar | Y-axis = 10,000 units/div</text>
+
+          <!-- Minor Half-Division Dashed Gridlines (5,000 intervals: 45k=72, 35k=108, 25k=144, 15k=180, 5k=216) -->
+          <line x1="85" y1="72" x2="535" y2="72" stroke="#f1f5f9" stroke-width="1" stroke-dasharray="3,3" />
+          <line x1="85" y1="108" x2="535" y2="108" stroke="#f1f5f9" stroke-width="1" stroke-dasharray="3,3" />
+          <line x1="85" y1="144" x2="535" y2="144" stroke="#f1f5f9" stroke-width="1" stroke-dasharray="3,3" />
+          <line x1="85" y1="180" x2="535" y2="180" stroke="#f1f5f9" stroke-width="1" stroke-dasharray="3,3" />
+          <line x1="85" y1="216" x2="535" y2="216" stroke="#f1f5f9" stroke-width="1" stroke-dasharray="3,3" />
+
+          <!-- Major Horizontal Gridlines & Y-Axis Labels (Y=0 at 234, Y=50,000 at 54; 3.6px per 1,000 units) -->
+          <line x1="85" y1="54" x2="535" y2="54" stroke="#e2e8f0" stroke-width="1" />
+          <text x="76" y="58" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#334155">50,000</text>
+
+          <line x1="85" y1="90" x2="535" y2="90" stroke="#e2e8f0" stroke-width="1" />
+          <text x="76" y="94" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#334155">40,000</text>
+
+          <line x1="85" y1="126" x2="535" y2="126" stroke="#e2e8f0" stroke-width="1" />
+          <text x="76" y="130" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#334155">30,000</text>
+
+          <line x1="85" y1="162" x2="535" y2="162" stroke="#e2e8f0" stroke-width="1" />
+          <text x="76" y="166" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#334155">20,000</text>
+
+          <line x1="85" y1="198" x2="535" y2="198" stroke="#e2e8f0" stroke-width="1" />
+          <text x="76" y="202" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#334155">10,000</text>
+
+          <!-- Y-Axis Ticks -->
+          <line x1="80" y1="54" x2="85" y2="54" stroke="#334155" stroke-width="1.2" />
+          <line x1="80" y1="90" x2="85" y2="90" stroke="#334155" stroke-width="1.2" />
+          <line x1="80" y1="126" x2="85" y2="126" stroke="#334155" stroke-width="1.2" />
+          <line x1="80" y1="162" x2="85" y2="162" stroke="#334155" stroke-width="1.2" />
+          <line x1="80" y1="198" x2="85" y2="198" stroke="#334155" stroke-width="1.2" />
+          <line x1="80" y1="234" x2="85" y2="234" stroke="#334155" stroke-width="1.2" />
+          <text x="76" y="238" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#334155">0</text>
+
+          <!-- Bars (Base y=234, scale = 3.6px per 1,000 phones, bar width=44) -->
+          <!-- 2021: 20,000 -> height = 72, y = 162 -->
+          <rect x="108" y="162" width="44" height="72" fill="#334155" stroke="#0f172a" stroke-width="1" />
+          <text x="130" y="156" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#0f172a">20,000</text>
+
+          <!-- 2022: 35,000 -> height = 126, y = 108 -->
+          <rect x="198" y="108" width="44" height="126" fill="#334155" stroke="#0f172a" stroke-width="1" />
+          <text x="220" y="102" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#0f172a">35,000</text>
+
+          <!-- 2023: 25,000 -> height = 90, y = 144 -->
+          <rect x="288" y="144" width="44" height="90" fill="#334155" stroke="#0f172a" stroke-width="1" />
+          <text x="310" y="138" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#0f172a">25,000</text>
+
+          <!-- 2024: 40,000 -> height = 144, y = 90 -->
+          <rect x="378" y="90" width="44" height="144" fill="#334155" stroke="#0f172a" stroke-width="1" />
+          <text x="400" y="84" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#0f172a">40,000</text>
+
+          <!-- 2025: 30,000 -> height = 108, y = 126 -->
+          <rect x="468" y="126" width="44" height="108" fill="#334155" stroke="#0f172a" stroke-width="1" />
+          <text x="490" y="120" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#0f172a">30,000</text>
+
+          <!-- X and Y Axes -->
+          <line x1="85" y1="54" x2="85" y2="234" stroke="#0f172a" stroke-width="1.5" />
+          <line x1="85" y1="234" x2="535" y2="234" stroke="#0f172a" stroke-width="1.5" />
+
+          <!-- X-Axis Ticks & Year Labels -->
+          <line x1="130" y1="234" x2="130" y2="239" stroke="#334155" stroke-width="1.2" />
+          <text x="130" y="253" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="600" fill="#1e293b">2021</text>
+
+          <line x1="220" y1="234" x2="220" y2="239" stroke="#334155" stroke-width="1.2" />
+          <text x="220" y="253" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="600" fill="#1e293b">2022</text>
+
+          <line x1="310" y1="234" x2="310" y2="239" stroke="#334155" stroke-width="1.2" />
+          <text x="310" y="253" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="600" fill="#1e293b">2023</text>
+
+          <line x1="400" y1="234" x2="400" y2="239" stroke="#334155" stroke-width="1.2" />
+          <text x="400" y="253" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="600" fill="#1e293b">2024</text>
+
+          <line x1="490" y1="234" x2="490" y2="239" stroke="#334155" stroke-width="1.2" />
+          <text x="490" y="253" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="600" fill="#1e293b">2025</text>
+
+          <!-- Axis Titles -->
+          <text x="310" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Year</text>
+          <text x="17" y="144" text-anchor="middle" transform="rotate(-90 17 144)" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Number of Mobile Phones Sold</text>
+        </svg>
+      </div>
+      <strong>Part 2: Calculation of Average Annual Sales:</strong>
+      <ol>
+        <li><strong>Find Total Sales over the 5 Years:</strong>
+          <div class="math-formula">
+            \[\text{Total Sales} = 20,000 + 35,000 + 25,000 + 40,000 + 30,000 = 1,50,000\text{ mobile phones}\]
+          </div>
+        </li>
+        <li><strong>Divide by the Number of Years (\(n = 5\)):</strong>
+          <div class="math-formula">
+            \[\text{Average Annual Sales} = \frac{1,50,000}{5} = 30,000\text{ mobile phones}\]
+          </div>
+        </li>
+        <li><strong>Verification:</strong> \(30,000 \times 5 = 1,50,000\), which equals the sum of annual sales.</li>
+      </ol>
+      <strong>Final Answer:</strong> Vertical bar graph constructed above using the scale \(1\text{ unit division} = 10,000\text{ mobile phones}\); Average annual sales \(= 30,000\text{ mobile phones}\).
+  </div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q14. Answer both parts (a) and (b). (5 + 5 = 10 Marks)</h3>
+  <div class="q-content">
+    <h4>(a) A train 180 metres long travels at a speed of 63 km/hr. Find the time required for the train to completely cross a platform 240 metres long. (5 Marks)</h4>
+    <strong>Given Data:</strong>
+      <ul>
+        <li>Length of the train (\(L_t\)) \(= 180\text{ m}\)</li>
+        <li>Length of the platform (\(L_p\)) \(= 240\text{ m}\)</li>
+        <li>Speed of the train (\(v\)) \(= 63\text{ km/hr}\)</li>
+      </ul>
+      <strong>Formulas / Rules:</strong>
+      <ol>
+        <li><strong>Unit Conversion (\(\text{km/hr}\) to \(\text{m/s}\)):</strong>
+          <div class="math-formula">
+            \[1\text{ km/hr} = \frac{1000\text{ m}}{3600\text{ s}} = \frac{5}{18}\text{ m/s}\]
+          </div>
+        </li>
+        <li><strong>Total Distance Covered to Cross a Platform:</strong> To completely cross a platform, the train must travel a distance equal to the sum of its own length and the platform's length:
+          <div class="math-formula">
+            \[D = L_t + L_p, \qquad \text{Time } (t) = \frac{\text{Total Distance } (D)}{\text{Speed } (v)}\]
+          </div>
+        </li>
+      </ol>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Convert the Speed from \(\text{km/hr}\) to \(\text{m/s}\):</strong>
+          <div class="math-formula">
+            \[\begin{aligned}
+            v &= 63 \times \frac{5}{18}\text{ m/s} \\
+            &= \frac{7 \times 5}{2}\text{ m/s} \qquad (\text{dividing } 63 \text{ and } 18 \text{ by } 9) \\
+            &= \frac{35}{2}\text{ m/s} = 17.5\text{ m/s}
+            \end{aligned}\]
+          </div>
+        </li>
+        <li><strong>Calculate the Total Distance to be Covered:</strong>
+          <div class="math-formula">
+            \[D = L_t + L_p = 180\text{ m} + 240\text{ m} = 420\text{ m}\]
+          </div>
+        </li>
+        <li><strong>Find the Time Required (\(t\)):</strong>
+          <div class="math-formula">
+            \[\begin{aligned}
+            t &= \frac{D}{v} = \frac{420}{17.5} = \frac{420}{\frac{35}{2}} \\
+            &= \frac{420 \times 2}{35} = 12 \times 2 = 24\text{ seconds}
+            \end{aligned}\]
+          </div>
+        </li>
+        <li><strong>Verification:</strong> Distance covered in \(24\text{ seconds}\) at \(17.5\text{ m/s} = 17.5 \times 24 = 420\text{ m} = 180\text{ m} + 240\text{ m}\).</li>
+      </ol>
+      <strong>Final Answer:</strong> \(24\text{ seconds}\)
+
+    <h4>(b) The second term of a Geometric Progression is 15, and the fifth term is 405. Find the first term and common ratio of the progression. (5 Marks)</h4>
+    <strong>Given Data:</strong>
+      <ul>
+        <li>Second term of the Geometric Progression (\(T_2\)) \(= 15\)</li>
+        <li>Fifth term of the Geometric Progression (\(T_5\)) \(= 405\)</li>
+      </ul>
+      <strong>Formula (\(n\text{th}\) Term of a Geometric Progression):</strong>
+      <br>
+      Let \(a\) be the first term and \(r\) be the common ratio (\(a \neq 0,\; r \neq 0\)). Then the \(n\text{th}\) term is given by:
+      <div class="math-formula">
+        \[T_n = a r^{n - 1}\]
+      </div>
+      <strong>Step-by-Step Solution:</strong>
+      <ol>
+        <li><strong>Form Equations from the Given Terms:</strong>
+          <ul>
+            <li>For \(n = 2\):
+              \[T_2 = a r^{2 - 1} = a r = 15 \quad \text{--- (1)}\]
+            </li>
+            <li>For \(n = 5\):
+              \[T_5 = a r^{5 - 1} = a r^4 = 405 \quad \text{--- (2)}\]
+            </li>
+          </ul>
+        </li>
+        <li><strong>Find the Common Ratio (\(r\)):</strong>
+          Divide Equation (2) by Equation (1):
+          <div class="math-formula">
+            \[\begin{aligned}
+            \frac{a r^4}{a r} &= \frac{405}{15} \\
+            r^3 &= 27 \\
+            r^3 &= 3^3 \\
+            r &= 3 \qquad (\text{real common ratio})
+            \end{aligned}\]
+          </div>
+        </li>
+        <li><strong>Find the First Term (\(a\)):</strong>
+          Substitute \(r = 3\) into Equation (1):
+          <div class="math-formula">
+            \[\begin{aligned}
+            a \times 3 &= 15 \\
+            a &= \frac{15}{3} = 5
+            \end{aligned}\]
+          </div>
+        </li>
+        <li><strong>Verification:</strong> With \(a = 5\) and \(r = 3\), the GP is \(5,\; 15,\; 45,\; 135,\; 405,\; \dots\), giving \(T_2 = 5 \times 3^1 = 15\) and \(T_5 = 5 \times 3^4 = 5 \times 81 = 405\). Both match the given data.</li>
+      </ol>
+      <strong>Final Answer:</strong> First term (\(a\)) \(= 5\); Common ratio (\(r\)) \(= 3\).
+  </div>
+</div>
+
+<div class="paper-header">Model Question Paper &ndash; 3</div>
+<div class="q-item">
+  <h3 class="q-header">Q13. Election Votes &amp; Probability with Two Unbiased Dice (5 + 5 = 10 Marks)</h3>
+  <div class="q-content">
+    <h4>(a) In an election between two candidates, the winning candidate secured 54% of the valid votes and won by a majority of 6,400 votes. Find the total number of valid votes and the votes secured by each candidate. (5 Marks)</h4>
+    <strong>Given Data:</strong>
+    <ul>
+      <li>Total number of candidates \(= 2\) (all votes are valid, so total valid votes \(= 100\%\))</li>
+      <li>Percentage of valid votes secured by the winning candidate \(= 54\%\)</li>
+      <li>Winning majority (difference between winner's and loser's votes) \(= 6,400\text{ votes}\)</li>
+    </ul>
+    <strong>Formula / Rule:</strong>
+    <div class="math-formula">
+      \[\text{Losing Candidate's Vote } \% = 100\% - \text{Winning Candidate's Vote } \%\]
+    </div>
+    <div class="math-formula">
+      \[\text{Majority } \% = \text{Winner's } \% - \text{Loser's } \%, \qquad \text{Total Valid Votes } (V) = \frac{\text{Majority Votes}}{\text{Majority } \%} \times 100\]
+    </div>
+    <strong>Step-by-Step Solution:</strong>
+    <ol>
+      <li><strong>Find the percentage of valid votes secured by the losing candidate:</strong>
+        <div class="math-formula">
+          \[\text{Losing Candidate's Vote } \% = 100\% - 54\% = 46\%\]
+        </div>
+      </li>
+      <li><strong>Find the percentage margin (majority) of the winning candidate:</strong>
+        <div class="math-formula">
+          \[\text{Majority } \% = 54\% - 46\% = 8\%\]
+        </div>
+      </li>
+      <li><strong>Find the total number of valid votes (\(V\)):</strong>
+        <br>
+        Since \(8\%\) of the total valid votes equals the majority of \(6,400\text{ votes}\):
+        <div class="math-formula">
+          \[\frac{8}{100} \times V = 6,400\]
+        </div>
+        <div class="math-formula">
+          \[V = \frac{6,400 \times 100}{8} = 800 \times 100 = 80,000\]
+        </div>
+      </li>
+      <li><strong>Calculate the votes secured by each candidate:</strong>
+        <ul>
+          <li><strong>Winning Candidate's Votes (\(54\%\) of \(80,000\)):</strong>
+            <div class="math-formula">
+              \[\text{Winner's Votes} = \frac{54}{100} \times 80,000 = 54 \times 800 = 43,200\]
+            </div>
+          </li>
+          <li><strong>Losing Candidate's Votes (\(46\%\) of \(80,000\)):</strong>
+            <div class="math-formula">
+              \[\text{Loser's Votes} = \frac{46}{100} \times 80,000 = 46 \times 800 = 36,800\]
+            </div>
+          </li>
+        </ul>
+      </li>
+      <li><strong>Verification:</strong> Total valid votes \(= 43,200 + 36,800 = 80,000\); Majority \(= 43,200 - 36,800 = 6,400\text{ votes}\).</li>
+    </ol>
+    <strong>Final Answer:</strong>
+    <ul>
+      <li>Total number of valid votes \(= 80,000\text{ votes}\)</li>
+      <li>Votes secured by the winning candidate \(= 43,200\text{ votes}\)</li>
+      <li>Votes secured by the losing candidate \(= 36,800\text{ votes}\)</li>
+    </ul>
+
+    <h4>(b) Two unbiased dice are thrown simultaneously. Find the probability of getting: (i) A sum of 8 on the two dice. (ii) The same number on both dice. (5 Marks)</h4>
+    <strong>Given Data:</strong>
+    <ul>
+      <li>Two unbiased six-faced dice are thrown simultaneously, each having faces \(\{1, 2, 3, 4, 5, 6\}\).</li>
+      <li>Sample space \(S = \{(x, y) : x \in \{1, 2, 3, 4, 5, 6\},\; y \in \{1, 2, 3, 4, 5, 6\}\}\).</li>
+      <li>Total number of equally likely outcomes, \(n(S) = 6 \times 6 = 36\).</li>
+    </ul>
+    <strong>Formula / Rule:</strong>
+    <div class="math-formula">
+      \[P(E) = \frac{\text{Number of favourable outcomes}}{\text{Total number of possible outcomes}} = \frac{n(E)}{n(S)}\]
+    </div>
+    <strong>Step-by-Step Solution:</strong>
+    <ol>
+      <li><strong>(i) Probability of getting a sum of \(8\) on the two dice:</strong>
+        <br>
+        Let \(E_1\) be the event of getting a sum of \(8\) (i.e., \(x + y = 8\)). Listing all favourable outcomes in \(S\):
+        <div class="math-formula">
+          \[E_1 = \{(2, 6),\; (3, 5),\; (4, 4),\; (5, 3),\; (6, 2)\}\]
+        </div>
+        Number of favourable outcomes, \(n(E_1) = 5\).
+        <div class="math-formula">
+          \[P(E_1) = \frac{n(E_1)}{n(S)} = \frac{5}{36}\]
+        </div>
+      </li>
+      <li><strong>(ii) Probability of getting the same number on both dice:</strong>
+        <br>
+        Let \(E_2\) be the event of getting the same number on both dice (a doublet, i.e., \(x = y\)). Listing all favourable outcomes in \(S\):
+        <div class="math-formula">
+          \[E_2 = \{(1, 1),\; (2, 2),\; (3, 3),\; (4, 4),\; (5, 5),\; (6, 6)\}\]
+        </div>
+        Number of favourable outcomes, \(n(E_2) = 6\).
+        <div class="math-formula">
+          \[P(E_2) = \frac{n(E_2)}{n(S)} = \frac{6}{36} = \frac{1}{6}\]
+        </div>
+      </li>
+    </ol>
+    <strong>Final Answer:</strong>
+    <ul>
+      <li><strong>(i)</strong> Probability of getting a sum of \(8\) \(= \dfrac{5}{36}\)</li>
+      <li><strong>(ii)</strong> Probability of getting the same number on both dice \(= \dfrac{1}{6}\)</li>
+    </ul>
+  </div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q14. Partnership Profit Sharing &amp; Area of Perpendicular Roads (5 + 5 = 10 Marks)</h3>
+  <div class="q-content">
+    <h4>(a) Three partners A, B and C invest &#8377;30,000 for 12 months, &#8377;50,000 for 8 months and &#8377;40,000 for 6 months respectively. If the total profit is &#8377;75,000, find the share of each partner. (5 Marks)</h4>
+    <strong>Given Data:</strong>
+    <ul>
+      <li>Partner \(A\): Investment \(C_A = \text{₹}30,000\), Time \(T_A = 12\text{ months}\)</li>
+      <li>Partner \(B\): Investment \(C_B = \text{₹}50,000\), Time \(T_B = 8\text{ months}\)</li>
+      <li>Partner \(C\): Investment \(C_C = \text{₹}40,000\), Time \(T_C = 6\text{ months}\)</li>
+      <li>Total Profit \(= \text{₹}75,000\)</li>
+    </ul>
+    <strong>Formula / Rule (Compound Partnership):</strong>
+    <br>
+    When investments are made for different time durations, profit is divided in the ratio of the products of capital and time period:
+    <div class="math-formula">
+      \[\text{Profit Ratio } (A : B : C) = (C_A \times T_A) : (C_B \times T_B) : (C_C \times T_C)\]
+    </div>
+    <div class="math-formula">
+      \[\text{Partner's Share} = \left(\frac{\text{Partner's Ratio Part}}{\text{Sum of Ratio Parts}}\right) \times \text{Total Profit}\]
+    </div>
+    <strong>Step-by-Step Solution:</strong>
+    <ol>
+      <li><strong>Calculate the effective investment (Capital \(\times\) Time) for each partner:</strong>
+        <ul>
+          <li>\(A\)'s effective investment \(= 30,000 \times 12 = 360,000\)</li>
+          <li>\(B\)'s effective investment \(= 50,000 \times 8 = 400,000\)</li>
+          <li>\(C\)'s effective investment \(= 40,000 \times 6 = 240,000\)</li>
+        </ul>
+      </li>
+      <li><strong>Simplify the profit-sharing ratio \(A : B : C\):</strong>
+        <div class="math-formula">
+          \[A : B : C = 360,000 : 400,000 : 240,000\]
+        </div>
+        Dividing each term by \(10,000\):
+        <div class="math-formula">
+          \[= 36 : 40 : 24\]
+        </div>
+        Dividing each term by \(\text{HCF}(36, 40, 24) = 4\):
+        <div class="math-formula">
+          \[= 9 : 10 : 6\]
+        </div>
+      </li>
+      <li><strong>Find the sum of the ratio parts:</strong>
+        <div class="math-formula">
+          \[\text{Total Parts} = 9 + 10 + 6 = 25\]
+        </div>
+      </li>
+      <li><strong>Compute each partner's share of the total profit (\(\text{₹}75,000\)):</strong>
+        <ul>
+          <li><strong>\(A\)'s Share:</strong>
+            <div class="math-formula">
+              \[\text{Share of } A = \frac{9}{25} \times 75,000 = 9 \times 3,000 = \text{₹}27,000\]
+            </div>
+          </li>
+          <li><strong>\(B\)'s Share:</strong>
+            <div class="math-formula">
+              \[\text{Share of } B = \frac{10}{25} \times 75,000 = 10 \times 3,000 = \text{₹}30,000\]
+            </div>
+          </li>
+          <li><strong>\(C\)'s Share:</strong>
+            <div class="math-formula">
+              \[\text{Share of } C = \frac{6}{25} \times 75,000 = 6 \times 3,000 = \text{₹}18,000\]
+            </div>
+          </li>
+        </ul>
+      </li>
+      <li><strong>Verification:</strong> \(\text{₹}27,000 + \text{₹}30,000 + \text{₹}18,000 = \text{₹}75,000\) (matches the total profit).</li>
+    </ol>
+    <strong>Final Answer:</strong>
+    <ul>
+      <li>Share of Partner \(A = \text{₹}27,000\)</li>
+      <li>Share of Partner \(B = \text{₹}30,000\)</li>
+      <li>Share of Partner \(C = \text{₹}18,000\)</li>
+    </ul>
+
+    <h4>(b) Two perpendicular roads of equal width pass through the middle of a rectangular field measuring 90 m in length and 60 m in breadth. If the total area occupied by the roads is 725 m&sup2;, find the width of each road. (5 Marks)</h4>
+    <strong>Given Data:</strong>
+    <ul>
+      <li>Length of the rectangular field (\(l\)) \(= 90\text{ m}\)</li>
+      <li>Breadth of the rectangular field (\(b\)) \(= 60\text{ m}\)</li>
+      <li>Total area occupied by the two perpendicular roads (\(A\)) \(= 725\text{ m}^2\)</li>
+      <li>Let the uniform width of each road be \(w\text{ m}\) (with \(0 &lt; w &lt; 60\)).</li>
+    </ul>
+    <strong>Formula / Rule:</strong>
+    <br>
+    The central square intersection of area \(w^2\) is included in both roads, so it must be subtracted once:
+    <div class="math-formula">
+      \[\text{Total Area of Two Perpendicular Roads } (A) = l w + b w - w^2\]
+    </div>
+    <strong>Step-by-Step Solution:</strong>
+    <ol>
+      <li><strong>Substitute the given dimensions and road area into the formula:</strong>
+        <div class="math-formula">
+          \[90w + 60w - w^2 = 725\]
+        </div>
+        <div class="math-formula">
+          \[150w - w^2 = 725\]
+        </div>
+      </li>
+      <li><strong>Rearrange into standard quadratic form:</strong>
+        <div class="math-formula">
+          \[w^2 - 150w + 725 = 0\]
+        </div>
+      </li>
+      <li><strong>Solve the quadratic equation by factorization:</strong>
+        <br>
+        Splitting the middle term using \((-5) + (-145) = -150\) and \((-5) \times (-145) = 725\):
+        <div class="math-formula">
+          \[w^2 - 5w - 145w + 725 = 0\]
+        </div>
+        <div class="math-formula">
+          \[w(w - 5) - 145(w - 5) = 0\]
+        </div>
+        <div class="math-formula">
+          \[(w - 5)(w - 145) = 0\]
+        </div>
+        Thus, \(w = 5\) or \(w = 145\).
+      </li>
+      <li><strong>Select the physically valid width:</strong>
+        <br>
+        Since the width of a road passing through the field cannot exceed the breadth of the field (\(60\text{ m}\)), we discard \(w = 145\text{ m}\) (as \(145 &gt; 60\)). Therefore, \(w = 5\text{ m}\).
+      </li>
+      <li><strong>Verification:</strong> \(\text{Area} = (90 \times 5) + (60 \times 5) - 5^2 = 450 + 300 - 25 = 725\text{ m}^2\).</li>
+    </ol>
+    <strong>Final Answer:</strong> \(5\text{ m}\)
+  </div>
+</div>
+
+<div class="paper-header">Model Question Paper &ndash; 4</div>
+<div class="q-item">
+  <h3 class="q-header">Q13. (a) A container contains 90 litres of milk and water in the ratio 5 : 4. How much water must be added so that the ratio of milk to water becomes 5 : 7? (b) Insert four Arithmetic Means between 5 and 35. Also find the common difference of the resulting Arithmetic Progression.</h3>
+  <div class="q-content">
+    <h4>(a) A container contains 90 litres of milk and water in the ratio 5 : 4. How much water must be added so that the ratio of milk to water becomes 5 : 7? (5 Marks)</h4>
+    <strong>Given Data:</strong>
+    <ul>
+      <li>Total volume of the initial mixture \(= 90\text{ litres}\)</li>
+      <li>Initial ratio of Milk to Water \(= 5 : 4\)</li>
+      <li>Desired new ratio of Milk to Water \(= 5 : 7\) (only water is added; the quantity of milk remains unchanged)</li>
+    </ul>
+    <strong>Formula / Rule:</strong>
+    <br>
+    If a total quantity \(Q\) is divided in the ratio \(a : b\), the individual parts are:
+    <div class="math-formula">
+      \[\text{First Part} = \left(\frac{a}{a + b}\right) \times Q, \qquad \text{Second Part} = \left(\frac{b}{a + b}\right) \times Q\]
+    </div>
+    When \(x\) litres of water are added, the new ratio equation is:
+    <div class="math-formula">
+      \[\frac{\text{Quantity of Milk}}{\text{Initial Water} + x} = \frac{\text{New Milk Ratio}}{\text{New Water Ratio}}\]
+    </div>
+    <strong>Step-by-Step Working:</strong>
+    <ol>
+      <li><strong>Find the initial quantities of milk and water:</strong>
+        <br>
+        Sum of the initial ratio parts \(= 5 + 4 = 9\).
+        <div class="math-formula">
+          \[\text{Initial Quantity of Milk} = \left(\frac{5}{9}\right) \times 90 = 5 \times 10 = 50\text{ litres}\]
+        </div>
+        <div class="math-formula">
+          \[\text{Initial Quantity of Water} = \left(\frac{4}{9}\right) \times 90 = 4 \times 10 = 40\text{ litres}\]
+        </div>
+      </li>
+      <li><strong>Set up the equation after adding \(x\) litres of water:</strong>
+        <br>
+        Let \(x\text{ litres}\) of water be added to the container. The quantity of milk remains \(50\text{ litres}\), while the new quantity of water becomes \((40 + x)\text{ litres}\). Since the new ratio of milk to water is \(5 : 7\):
+        <div class="math-formula">
+          \[\frac{50}{40 + x} = \frac{5}{7}\]
+        </div>
+      </li>
+      <li><strong>Solve for \(x\) by cross-multiplication:</strong>
+        <div class="math-formula">
+          \[50 \times 7 = 5 \times (40 + x)\]
+        </div>
+        <div class="math-formula">
+          \[350 = 200 + 5x\]
+        </div>
+        <div class="math-formula">
+          \[5x = 350 - 200 = 150 \implies x = \frac{150}{5} = 30\text{ litres}\]
+        </div>
+      </li>
+      <li><strong>Verification:</strong> New volume of water \(= 40 + 30 = 70\text{ litres}\); new ratio \(= 50 : 70 = 5 : 7\). <em>(Ratio-parts check: Milk stays at \(5\text{ parts} = 50\text{ litres}\), so \(1\text{ part} = 10\text{ litres}\); water rises from \(4\) to \(7\text{ parts}\), an increase of \(3\text{ parts} = 3 \times 10 = 30\text{ litres}\).)</em></li>
+    </ol>
+    <strong>Final Answer:</strong> \(30\text{ litres}\) of water must be added.
+    <br><br>
+    <h4>(b) Insert four Arithmetic Means between 5 and 35. Also find the common difference of the resulting Arithmetic Progression. (5 Marks)</h4>
+    <strong>Given Data:</strong>
+    <ul>
+      <li>First term (\(a\)) \(= 5\)</li>
+      <li>Last term (\(b\)) \(= 35\)</li>
+      <li>Number of Arithmetic Means to insert (\(n\)) \(= 4\)</li>
+    </ul>
+    <strong>Formula / Rule:</strong>
+    <br>
+    Inserting \(n\) Arithmetic Means \(A_1, A_2, \dots, A_n\) between \(a\) and \(b\) forms an Arithmetic Progression (A.P.) of \(N = n + 2\) total terms: \(a, A_1, A_2, \dots, A_n, b\). Using the \(N^{\text{th}}\) term formula \(T_N = a + (N - 1)d = b\):
+    <div class="math-formula">
+      \[d = \frac{b - a}{n + 1}, \qquad A_k = a + kd \quad (k = 1, 2, \dots, n)\]
+    </div>
+    <strong>Step-by-Step Working:</strong>
+    <ol>
+      <li><strong>Find the total number of terms and the common difference (\(d\)):</strong>
+        <br>
+        With \(4\) Arithmetic Means inserted between \(5\) and \(35\), the resulting A.P. is \(5, A_1, A_2, A_3, A_4, 35\), which has \(N = 4 + 2 = 6\) terms, with \(T_1 = a = 5\) and \(T_6 = 35\).
+        <br>
+        Substituting into \(T_6 = a + (6 - 1)d\):
+        <div class="math-formula">
+          \[35 = 5 + 5d \implies 5d = 35 - 5 = 30 \implies d = \frac{30}{5} = 6\]
+        </div>
+        <em>(Check via direct formula: \(d = \frac{35 - 5}{4 + 1} = \frac{30}{5} = 6\).)</em>
+      </li>
+      <li><strong>Calculate the four Arithmetic Means (\(A_1, A_2, A_3, A_4\)):</strong>
+        <ul>
+          <li>\(A_1 = a + d = 5 + 6 = 11\)</li>
+          <li>\(A_2 = a + 2d = 5 + 2(6) = 5 + 12 = 17\)</li>
+          <li>\(A_3 = a + 3d = 5 + 3(6) = 5 + 18 = 23\)</li>
+          <li>\(A_4 = a + 4d = 5 + 4(6) = 5 + 24 = 29\)</li>
+        </ul>
+      </li>
+      <li><strong>Write and verify the resulting Arithmetic Progression:</strong>
+        <br>
+        The resulting A.P. is \(5, 11, 17, 23, 29, 35\), where each successive difference is constant: \(11 - 5 = 17 - 11 = 23 - 17 = 29 - 23 = 35 - 29 = 6\).
+      </li>
+    </ol>
+    <strong>Final Answer:</strong> The four Arithmetic Means are \(11, 17, 23, 29\); the common difference is \(d = 6\); and the resulting Arithmetic Progression is \(5, 11, 17, 23, 29, 35\).
+  </div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q14. (a) A can complete a job in 12 days, while B can complete the same job in 18 days. If they work on alternate days, starting with A, find the total time required to complete the job. (b) A team of 5 members is to be selected from 9 persons. Find the number of ways in which the team can be selected if two particular persons cannot be included together in the same team.</h3>
+  <div class="q-content">
+    <h4>(a) A can complete a job in 12 days, while B can complete the same job in 18 days. If they work on alternate days, starting with A, find the total time required to complete the job. (5 Marks)</h4>
+    <strong>Given Data:</strong>
+    <ul>
+      <li>Time taken by A alone \(= 12\text{ days} \implies\) A's \(1\)-day work \(= \frac{1}{12}\)</li>
+      <li>Time taken by B alone \(= 18\text{ days} \implies\) B's \(1\)-day work \(= \frac{1}{18}\)</li>
+      <li>Work schedule: A and B work on <strong>alternate days</strong>, starting with <strong>A</strong> on Day \(1\) (A works on odd days \(1, 3, 5, \dots\); B works on even days \(2, 4, 6, \dots\)).</li>
+    </ul>
+    <strong>Formula / Rule (Unitary Alternate-Day Cycle Method):</strong>
+    <div class="math-formula">
+      \[\text{Work done in 1 cycle (2 days)} = \text{A's 1-day work} + \text{B's 1-day work} = \frac{1}{T_A} + \frac{1}{T_B}\]
+    </div>
+    Complete the largest integer number of \(2\)-day cycles without exceeding \(1\) full job, then assign the remaining work to the worker whose turn comes next.
+    <br><br>
+    <strong>Step-by-Step Working:</strong>
+    <ol>
+      <li><strong>Work completed in one \(2\)-day cycle (Day 1: A, Day 2: B):</strong>
+        <div class="math-formula">
+          \[\text{Work in 2 days} = \frac{1}{12} + \frac{1}{18} = \frac{3 + 2}{36} = \frac{5}{36}\]
+        </div>
+      </li>
+      <li><strong>Determine the number of complete \(2\)-day cycles:</strong>
+        <br>
+        Since each \(2\)-day cycle completes \(\frac{5}{36}\) of the job, we take \(7\) complete cycles (because \(7 \times 5 = 35 \le 36\), while \(8 \times 5 = 40 &gt; 36\)):
+        <ul>
+          <li>Time elapsed in \(7\) cycles \(= 7 \times 2 = 14\text{ days}\).</li>
+          <li>Work completed in \(14\text{ days}\):
+            <div class="math-formula">
+              \[\text{Work done in 14 days} = 7 \times \frac{5}{36} = \frac{35}{36}\]
+            </div>
+          </li>
+        </ul>
+      </li>
+      <li><strong>Remaining work after \(14\text{ days}\):</strong>
+        <div class="math-formula">
+          \[\text{Remaining Work} = 1 - \frac{35}{36} = \frac{36 - 35}{36} = \frac{1}{36}\]
+        </div>
+      </li>
+      <li><strong>Time taken by A on Day \(15\) to finish the remaining work:</strong>
+        <br>
+        After \(7\) full cycles (\(14\) days), Day \(15\) is an odd day, so it is <strong>A's turn</strong>. Since A's \(1\)-day work is \(\frac{1}{12}\):
+        <div class="math-formula">
+          \[\text{Time for remaining work} = \frac{\text{Remaining Work}}{\text{A's 1-day work}} = \frac{1/36}{1/12} = \frac{1}{36} \times 12 = \frac{1}{3}\text{ day}\]
+        </div>
+        In hours, \(\frac{1}{3}\text{ day} = \frac{1}{3} \times 24 = 8\text{ hours}\).
+      </li>
+      <li><strong>Total time required to complete the job:</strong>
+        <div class="math-formula">
+          \[\text{Total Time} = 14 + \frac{1}{3} = 14\frac{1}{3}\text{ days} \quad \left(\text{or } \frac{43}{3}\text{ days} = 14\text{ days } 8\text{ hours}\right)\]
+        </div>
+      </li>
+      <li><strong>Verification (LCM Unit Method):</strong> Let total work \(= \text{LCM}(12, 18) = 36\text{ units}\). Then A does \(3\text{ units/day}\) and B does \(2\text{ units/day}\), giving \(3 + 2 = 5\text{ units}\) per \(2\)-day cycle. In \(7\) cycles (\(14\text{ days}\)), \(35\text{ units}\) are completed. The remaining \(1\text{ unit}\) is done by A in \(\frac{1}{3}\text{ day}\). Total time \(= 14\frac{1}{3}\text{ days}\).</li>
+    </ol>
+    <strong>Final Answer:</strong> The total time required to complete the job is \(14\frac{1}{3}\text{ days}\) (i.e., \(14\text{ days } 8\text{ hours}\) or \(\frac{43}{3}\text{ days}\)).
+    <br><br>
+    <h4>(b) A team of 5 members is to be selected from 9 persons. Find the number of ways in which the team can be selected if two particular persons cannot be included together in the same team. (5 Marks)</h4>
+    <strong>Given Data:</strong>
+    <ul>
+      <li>Total number of persons available (\(n\)) \(= 9\)</li>
+      <li>Number of members to be selected (\(r\)) \(= 5\)</li>
+      <li>Condition: Two particular persons (say \(P_1\) and \(P_2\)) <strong>cannot</strong> be included together in the same team (i.e., at most one of \(P_1, P_2\) may be chosen).</li>
+    </ul>
+    <strong>Formula / Rule (Combinations &amp; Complementary Counting):</strong>
+    <div class="math-formula">
+      \[{}^nC_r = \binom{n}{r} = \frac{n!}{r!\,(n - r)!}\]
+    </div>
+    <div class="math-formula">
+      \[\text{Valid Selections} = (\text{Total Unconstrained Selections}) - (\text{Selections Including Both } P_1 \text{ and } P_2)\]
+    </div>
+    <strong>Step-by-Step Working:</strong>
+    <ol>
+      <li><strong>Total number of unconstrained ways to select \(5\) members from \(9\) persons:</strong>
+        <div class="math-formula">
+          \[{}^9C_5 = \frac{9!}{5!\,4!} = \frac{9 \times 8 \times 7 \times 6}{4 \times 3 \times 2 \times 1} = \frac{3,024}{24} = 126\text{ ways}\]
+        </div>
+      </li>
+      <li><strong>Number of invalid selections where both \(P_1\) and \(P_2\) are included together:</strong>
+        <br>
+        If both \(P_1\) and \(P_2\) are compulsorily included, \(2\) team spots are already occupied, leaving \(5 - 2 = 3\) members to be selected from the remaining \(9 - 2 = 7\) persons:
+        <div class="math-formula">
+          \[{}^7C_3 = \frac{7!}{3!\,4!} = \frac{7 \times 6 \times 5}{3 \times 2 \times 1} = 35\text{ ways}\]
+        </div>
+      </li>
+      <li><strong>Number of valid ways (two particular persons not together):</strong>
+        <div class="math-formula">
+          \[\text{Valid Ways} = {}^9C_5 - {}^7C_3 = 126 - 35 = 91\text{ ways}\]
+        </div>
+      </li>
+      <li><strong>Verification (Direct Case-by-Case Method):</strong>
+        <ul>
+          <li><strong>Case 1 (Neither \(P_1\) nor \(P_2\) selected):</strong> Choose \(5\) from the remaining \(7\) persons \(\implies {}^7C_5 = \frac{7 \times 6}{2 \times 1} = 21\text{ ways}\).</li>
+          <li><strong>Case 2 (Only \(P_1\) selected, \(P_2\) excluded):</strong> Choose \(4\) from the remaining \(7\) persons \(\implies {}^7C_4 = {}^7C_3 = 35\text{ ways}\).</li>
+          <li><strong>Case 3 (Only \(P_2\) selected, \(P_1\) excluded):</strong> Choose \(4\) from the remaining \(7\) persons \(\implies {}^7C_4 = {}^7C_3 = 35\text{ ways}\).</li>
+          <li><strong>Total:</strong> \({}^7C_5 + 2 \times {}^7C_4 = 21 + 2(35) = 21 + 70 = 91\text{ ways}\).</li>
+        </ul>
+      </li>
+    </ol>
+    <strong>Final Answer:</strong> The team can be selected in \(91\text{ ways}\).
+  </div>
+</div>
+
+<div class="paper-header">Model Question Paper &ndash; 5</div>
+<div class="q-item">
+  <h3 class="q-header">Q13. Answer the following (10 Marks: 5 + 5):</h3>
+  <div class="q-content">
+    <h4>(a) An inlet pipe can fill an empty tank in 6 hours, while an outlet pipe can empty the full tank in 10 hours. Find the time required to fill the empty tank when both pipes are opened together. (5 Marks)</h4>
+    <p><strong>Given Data:</strong></p>
+    <ul>
+      <li>Time taken by the inlet pipe alone to fill the tank (\(T_{\text{in}}\)) \(= 6\text{ hours}\)</li>
+      <li>Time taken by the outlet pipe alone to empty the full tank (\(T_{\text{out}}\)) \(= 10\text{ hours}\)</li>
+    </ul>
+    <p><strong>Formula / Rule:</strong></p>
+    <div class="math-formula">
+      \[\text{Part filled in } 1\text{ hour (Inlet)} = \frac{1}{T_{\text{in}}}, \qquad \text{Part emptied in } 1\text{ hour (Outlet)} = \frac{1}{T_{\text{out}}}\]
+    </div>
+    <div class="math-formula">
+      \[\text{Net part filled in } 1\text{ hour} = \frac{1}{T_{\text{in}}} - \frac{1}{T_{\text{out}}}, \qquad \text{Total time required} = \frac{1}{\text{Net part filled in } 1\text{ hour}}\]
+    </div>
+    <p><strong>Step-by-Step Solution:</strong></p>
+    <ol>
+      <li><strong>Find the \(1\)-hour work of each pipe:</strong>
+        <ul>
+          <li>Part of the tank filled by the inlet pipe in \(1\text{ hour} = \frac{1}{6}\)</li>
+          <li>Part of the tank emptied by the outlet pipe in \(1\text{ hour} = \frac{1}{10}\)</li>
+        </ul>
+      </li>
+      <li><strong>Find the net part filled in \(1\text{ hour}\) when both pipes are opened together:</strong>
+        \[\text{Net part filled in } 1\text{ hour} = \frac{1}{6} - \frac{1}{10}\]
+        Taking the LCM of \(6\) and \(10\), which is \(30\):
+        \[\text{Net part filled in } 1\text{ hour} = \frac{5 - 3}{30} = \frac{2}{30} = \frac{1}{15}\]
+      </li>
+      <li><strong>Calculate the total time required to fill the empty tank:</strong>
+        <br>
+        Since \(\frac{1}{15}\) of the tank is filled in \(1\text{ hour}\), the time required to fill \(1\) complete tank is:
+        \[\text{Time required} = \frac{1}{\frac{1}{15}} = 15\text{ hours}\]
+      </li>
+      <li><strong>Verification:</strong> In \(15\text{ hours}\), the inlet pipe fills \(\frac{15}{6} = 2.5\) tanks while the outlet pipe empties \(\frac{15}{10} = 1.5\) tanks; net tank filled \(= 2.5 - 1.5 = 1\) full tank.</li>
+    </ol>
+    <p><strong>Final Answer:</strong> \(15\text{ hours}\)</p>
+
+    <h4>(b) Find the total surface area and volume of a sphere whose radius is 7 cm. Take \(\pi = \frac{22}{7}\). (5 Marks)</h4>
+    <p><strong>Given Data:</strong></p>
+    <ul>
+      <li>Radius of the sphere (\(r\)) \(= 7\text{ cm}\)</li>
+      <li>\(\pi = \frac{22}{7}\)</li>
+    </ul>
+    <p><strong>Formulas:</strong></p>
+    <div class="math-formula">
+      \[\text{Total Surface Area (TSA) of a sphere} = 4\pi r^2\]
+    </div>
+    <div class="math-formula">
+      \[\text{Volume (}V\text{) of a sphere} = \frac{4}{3}\pi r^3\]
+    </div>
+    <p><strong>Step-by-Step Solution:</strong></p>
+    <ol>
+      <li><strong>Calculate the Total Surface Area (TSA) of the sphere:</strong>
+        <br>
+        Substitute \(r = 7\text{ cm}\) and \(\pi = \frac{22}{7}\) into \(\text{TSA} = 4\pi r^2\):
+        \[\text{TSA} = 4 \times \frac{22}{7} \times 7^2 = 4 \times \frac{22}{7} \times 7 \times 7\]
+        Cancelling \(7\) in the denominator with one \(7\) in the numerator:
+        \[\text{TSA} = 4 \times 22 \times 7 = 88 \times 7 = 616\text{ cm}^2\]
+      </li>
+      <li><strong>Calculate the Volume (\(V\)) of the sphere:</strong>
+        <br>
+        Substitute \(r = 7\text{ cm}\) and \(\pi = \frac{22}{7}\) into \(V = \frac{4}{3}\pi r^3\):
+        \[V = \frac{4}{3} \times \frac{22}{7} \times 7^3 = \frac{4}{3} \times \frac{22}{7} \times 7 \times 7 \times 7\]
+        Cancelling \(7\) in the denominator with one \(7\) in the numerator:
+        \[V = \frac{4 \times 22 \times 49}{3} = \frac{88 \times 49}{3} = \frac{4,312}{3}\text{ cm}^3\]
+        Converting into mixed fraction and decimal form:
+        \[V = 1,437\frac{1}{3}\text{ cm}^3 \approx 1,437.33\text{ cm}^3\]
+      </li>
+    </ol>
+    <p><strong>Final Answer:</strong> Total Surface Area \(= 616\text{ cm}^2\); Volume \(= \frac{4,312}{3}\text{ cm}^3 = 1,437\frac{1}{3}\text{ cm}^3 \approx 1,437.33\text{ cm}^3\).</p>
+  </div>
+</div>
+<hr class="q-divider" />
+<div class="q-item">
+  <h3 class="q-header">Q14. Answer the following (10 Marks: 5 + 5):</h3>
+  <div class="q-content">
+    <h4>(a) The length of a rectangular garden is 5 metres more than its breadth. If the area of the garden is 84 square metres, find its length and breadth by forming and solving a quadratic equation. (5 Marks)</h4>
+    <p><strong>Given Data:</strong></p>
+    <ul>
+      <li>Length of the rectangular garden (\(l\)) \(= \text{Breadth } (b) + 5\text{ m}\)</li>
+      <li>Area of the rectangular garden (\(A\)) \(= 84\text{ m}^2\)</li>
+    </ul>
+    <p><strong>Formula / Rule:</strong></p>
+    <div class="math-formula">
+      \[\text{Area of a rectangle} = \text{Length} \times \text{Breadth} = l \times b\]
+    </div>
+    <p><strong>Step-by-Step Solution:</strong></p>
+    <ol>
+      <li><strong>Define the unknown dimensions:</strong>
+        <br>
+        Let the breadth of the rectangular garden be \(x\text{ m}\).
+        <br>
+        Then, the length of the rectangular garden is \((x + 5)\text{ m}\).
+      </li>
+      <li><strong>Form the quadratic equation from the given area:</strong>
+        \[\text{Length} \times \text{Breadth} = 84\]
+        \[(x + 5) \cdot x = 84\]
+        \[x^2 + 5x = 84\]
+        \[x^2 + 5x - 84 = 0\]
+      </li>
+      <li><strong>Solve the quadratic equation by factorization:</strong>
+        <br>
+        Find two integers whose product is \(-84\) and whose sum is \(+5\): these are \(+12\) and \(-7\) (since \(12 \times (-7) = -84\) and \(12 - 7 = 5\)).
+        \[x^2 + 12x - 7x - 84 = 0\]
+        \[x(x + 12) - 7(x + 12) = 0\]
+        \[(x + 12)(x - 7) = 0\]
+        Equating each factor to zero:
+        \[x + 12 = 0 \implies x = -12 \qquad \text{or} \qquad x - 7 = 0 \implies x = 7\]
+      </li>
+      <li><strong>Determine valid dimensions:</strong>
+        <br>
+        Since the breadth of a garden cannot be negative, reject \(x = -12\).
+        \[\text{Breadth } (x) = 7\text{ m}\]
+        \[\text{Length } (x + 5) = 7 + 5 = 12\text{ m}\]
+      </li>
+      <li><strong>Verification:</strong> \(\text{Area} = 12\text{ m} \times 7\text{ m} = 84\text{ m}^2\), and \(12 - 7 = 5\text{ m}\).</li>
+    </ol>
+    <p><strong>Final Answer:</strong> Breadth \(= 7\text{ m}\) and Length \(= 12\text{ m}\).</p>
+
+    <h4>(b) Find the value of \(43 \times 27\) using the Elimination Method. Identify the correct answer from the following options by applying the last-digit rule and the divisibility rule for 9. (5 Marks)</h4>
+    <p><strong>Options:</strong> (i) \(1,158\) &nbsp;|&nbsp; (ii) \(1,161\) &nbsp;|&nbsp; (iii) \(1,163\) &nbsp;|&nbsp; (iv) \(1,181\)</p>
+    <p><strong>Given Data:</strong></p>
+    <ul>
+      <li>Product to evaluate: \(43 \times 27\)</li>
+      <li>Given options: (i) \(1,158\), (ii) \(1,161\), (iii) \(1,163\), (iv) \(1,181\)</li>
+    </ul>
+    <p><strong>Rules / Principles:</strong></p>
+    <ul>
+      <li><strong>Last-Digit (Unit-Digit) Rule:</strong> The unit digit of a product equals the unit digit of the product of the unit digits of its factors.</li>
+      <li><strong>Divisibility Rule for \(9\):</strong> A number is divisible by \(9\) if and only if the sum of its digits is divisible by \(9\). If any factor of a product is a multiple of \(9\), the product itself must be divisible by \(9\).</li>
+    </ul>
+    <p><strong>Step-by-Step Solution:</strong></p>
+    <ol>
+      <li><strong>Step 1 &mdash; Apply the Last-Digit Rule:</strong>
+        <br>
+        Multiply the unit digits of \(43\) and \(27\):
+        \[3 \times 7 = 21\]
+        Since the unit digit of \(21\) is \(1\), the correct product \(43 \times 27\) must end with the unit digit \(1\).
+        <ul>
+          <li>(i) \(1,158 \rightarrow\) unit digit is \(8 \neq 1\) &rarr; <strong>Eliminated</strong></li>
+          <li>(ii) \(1,161 \rightarrow\) unit digit is \(1\) &rarr; Retained</li>
+          <li>(iii) \(1,163 \rightarrow\) unit digit is \(3 \neq 1\) &rarr; <strong>Eliminated</strong></li>
+          <li>(iv) \(1,181 \rightarrow\) unit digit is \(1\) &rarr; Retained</li>
+        </ul>
+        Only options <strong>(ii) \(1,161\)</strong> and <strong>(iv) \(1,181\)</strong> remain.
+      </li>
+      <li><strong>Step 2 &mdash; Apply the Divisibility Rule for \(9\):</strong>
+        <br>
+        Since \(27 = 9 \times 3\) is a multiple of \(9\), the product \(43 \times 27\) must be divisible by \(9\). Check the sum of digits of the remaining options:
+        <ul>
+          <li>(ii) \(1,161\): Sum of digits \(= 1 + 1 + 6 + 1 = 9\). Since \(9\) is divisible by \(9\) (\(9 \div 9 = 1\)), \(1,161\) is <strong>divisible by \(9\)</strong> &rarr; <strong>Retained</strong></li>
+          <li>(iv) \(1,181\): Sum of digits \(= 1 + 1 + 8 + 1 = 11\). Since \(11\) is not divisible by \(9\), \(1,181\) is <strong>not divisible by \(9\)</strong> &rarr; <strong>Eliminated</strong></li>
+        </ul>
+      </li>
+      <li><strong>Verification:</strong> Direct multiplication gives \(43 \times 27 = 43 \times (30 - 3) = 1,290 - 129 = 1,161\), confirming option (ii).</li>
+    </ol>
+    <p><strong>Final Answer:</strong> <strong>(ii) \(1,161\)</strong></p>
+  </div>
+</div>
+
+</body>
+</html>

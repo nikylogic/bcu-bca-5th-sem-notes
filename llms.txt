@@ -12,7 +12,7 @@
 
 - [Data Analytics (DCCA512)](https://nikylogic.github.io/bcu-bca-5th-sem-notes/web-viewers/DCCA512_Data_Analytics.html): Exam 07-12-2026 (Mon). Complete solutions for statistics, regression models, clustering, machine learning classification, and data visualization.
 - [Cryptography & Network Security (DCCA514)](https://nikylogic.github.io/bcu-bca-5th-sem-notes/markdown/DCCA514_Cryptography_Network_Security.md): Exam 09-12-2026 (Wed). Complete solutions for 5 model papers covering classical ciphers, DES/AES algorithms, RSA & Diffie-Hellman mathematical numericals, SHA-512, Kerberos, SSL/TLS, and IPsec architecture.
-- [Quantitative Technique (DSCA517)](https://nikylogic.github.io/bcu-bca-5th-sem-notes/): Exam 11-12-2026 (Fri). Material currently in preparation.
+- [Quantitative Technique (DSCA517)](https://nikylogic.github.io/bcu-bca-5th-sem-notes/markdown/DSCA517_Quantitative_Technique.md): Exam 11-12-2026 (Fri). Complete solutions for 5 model papers (Sections A 2M, B 5M, C 10M) covering HCF/LCM, percentages, ratios, time & work, pipes, AP/GP, permutations & combinations, probability, logarithms, mensuration, data interpretation, and graphs.
 - [Software Engineering (DCCA513)](https://nikylogic.github.io/bcu-bca-5th-sem-notes/markdown/DCCA513_Software_Engineering.md): Exam 14-12-2026 (Mon). Complete solutions for 5 model papers covering SDLC models (Waterfall, Spiral, Agile Scrum), SRS requirements (IEEE 830), Cohesion & Coupling, DFD Levels, V-Model, White/Black-Box testing, Cyclomatic Complexity, and COCOMO model.
 - [Web Programming (DCCA511)](https://nikylogic.github.io/bcu-bca-5th-sem-notes/markdown/DCCA511_Web_Programming.md): Exam 16-12-2026 (Wed). Complete solutions for 5 model papers covering HTML5 semantic structure, CSS3 Flexbox/Grid, JavaScript DOM scripting, PHP superglobals, MySQL connectivity, and XML/JSON parsers.
 
@@ -20,6 +20,7 @@
 
 - [Data Analytics HTML Viewer](https://nikylogic.github.io/bcu-bca-5th-sem-notes/web-viewers/DCCA512_Data_Analytics.html)
 - [Cryptography & Network Security HTML Viewer](https://nikylogic.github.io/bcu-bca-5th-sem-notes/web-viewers/DCCA514_Cryptography_Network_Security.html)
+- [Quantitative Technique HTML Viewer](https://nikylogic.github.io/bcu-bca-5th-sem-notes/web-viewers/DSCA517_Quantitative_Technique.html)
 - [Software Engineering HTML Viewer](https://nikylogic.github.io/bcu-bca-5th-sem-notes/web-viewers/DCCA513_Software_Engineering.html)
 - [Web Programming HTML Viewer](https://nikylogic.github.io/bcu-bca-5th-sem-notes/web-viewers/DCCA511_Web_Programming.html)
 
@@ -27,6 +28,7 @@
 
 - [Data Analytics PDF](https://nikylogic.github.io/bcu-bca-5th-sem-notes/pdfs/DCCA512_Data_Analytics_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf)
 - [Cryptography & Network Security PDF](https://nikylogic.github.io/bcu-bca-5th-sem-notes/pdfs/DCCA514_Cryptography_Network_Security_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf)
+- [Quantitative Technique PDF](https://nikylogic.github.io/bcu-bca-5th-sem-notes/pdfs/DSCA517_Quantitative_Technique_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf)
 - [Software Engineering PDF](https://nikylogic.github.io/bcu-bca-5th-sem-notes/pdfs/DCCA513_Software_Engineering_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf)
 - [Web Programming PDF](https://nikylogic.github.io/bcu-bca-5th-sem-notes/pdfs/DCCA511_Web_Programming_Solved_Question_Bank_BCU_BCA_5th_Sem.pdf)
 
