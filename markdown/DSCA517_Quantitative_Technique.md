@@ -1621,7 +1621,7 @@ Plotted Coordinates: (2022, 28), (2023, 32), (2024, 24), (2025, 40)
      \[P(\text{Different colours}) = \frac{n(E_2)}{n(S)} = \frac{15}{28}\]
    - *(Alternative sequential check: \(P(\text{RB}) + P(\text{BR}) = \left(\frac{5}{8} \times \frac{3}{7}\right) + \left(\frac{3}{8} \times \frac{5}{7}\right) = \frac{15}{56} + \frac{15}{56} = \frac{30}{56} = \frac{15}{28}\).)*
 
-*(Total probability check: \(P(\text{Both blue}) = \frac{{}^3C_2}{28} = \frac{3}{28}\); sum \(= \frac{10}{28} + \frac{15}{28} + \frac{3}{28} = \frac{28}{28} = 1\).)*
+*(Total probability check: \(P(\text{Both blue}) = \frac{ {}^3C_2}{28} = \frac{3}{28}\); sum \(= \frac{10}{28} + \frac{15}{28} + \frac{3}{28} = \frac{28}{28} = 1\).)*
 
 **Final Answer:**
 - **(i)** Probability that both balls are red \(= \mathbf{\frac{5}{14}}\) (approx. \(0.3571\)).
