@@ -13,7 +13,7 @@
       --bg: #fafafa;
       --card-bg: #ffffff;
       --text-main: #0f172a;
-      --text-muted: #64748b;
+      --text-muted: #475569;
       --text-sub: #334155;
       --border: #e2e8f0;
       --border-dark: #0f172a;
@@ -27,6 +27,16 @@
       margin: 0;
       padding: 0;
       -webkit-tap-highlight-color: transparent;
+    }
+
+    ::selection {
+      background: #0f172a;
+      color: #ffffff;
+    }
+
+    :focus-visible {
+      outline: 2px solid #0f172a;
+      outline-offset: 2px;
     }
 
     html {
@@ -51,19 +61,9 @@
     /* Minimalist Publication Header */
     header {
       text-align: center;
-      padding: 28px 8px 24px 8px;
+      padding: 24px 8px 24px 8px;
       border-bottom: 2px solid var(--text-main);
       margin-bottom: 28px;
-    }
-
-    .univ-tag {
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
-      color: var(--text-muted);
-      margin-bottom: 8px;
-      display: inline-block;
     }
 
     .main-title {
@@ -193,12 +193,91 @@
     .sched-date {
       font-size: 12px;
       font-weight: 600;
+      font-variant-numeric: tabular-nums;
       color: #92400e;
       background: #fef3c7;
       border: 1px solid #fde68a;
       padding: 2px 8px;
       border-radius: 9999px;
       white-space: nowrap;
+    }
+
+    .section-meta {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    a.section-meta:hover {
+      color: var(--text-main);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Supporters Strip (Minimal Publication Style) */
+    .supporters-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .supporter-tile {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 4px;
+      min-height: 68px;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .supporter-tile:hover {
+      border-color: #94a3b8;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .supporter-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .supporter-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+      letter-spacing: -0.1px;
+    }
+
+    .supporter-domain {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .supporter-tile:hover .supporter-domain {
+      color: var(--text-main);
+    }
+
+    .supporter-tagline {
+      font-size: 12.5px;
+      color: var(--text-sub);
+      line-height: 1.45;
+    }
+
+    @media (max-width: 600px) {
+      .supporters-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     /* Subject Cards (Mobile Optimized) */
@@ -341,8 +420,8 @@
 
     .btn-disabled {
       background: #f1f5f9;
-      color: #94a3b8;
-      border: 1px solid #e2e8f0;
+      color: #475569;
+      border: 1px solid #cbd5e1;
       cursor: not-allowed;
     }
 
@@ -357,6 +436,12 @@
       padding-top: 24px;
       border-top: 1px solid var(--border);
       font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .footer-note {
+      margin-top: 4px;
+      font-size: 12px;
       color: var(--text-muted);
     }
 
@@ -442,9 +527,8 @@
     
     <!-- Minimal Header -->
     <header>
-      <span class="univ-tag">Bengaluru City University (BCU)</span>
-      <h1 class="main-title">BCA 5th Sem Solved Papers</h1>
-      <p class="sub-title">Complete 5 Model Question Papers Solved with Section A, B & C Answers</p>
+      <h1 class="main-title">BCU BCA 5th Sem Solved Papers</h1>
+      <p class="sub-title">Dr. Manmohan Singh Bengaluru City University · Complete 5 Model Question Papers (Section A, B &amp; C)</p>
       
       <div class="meta-badges">
         <span class="pill pill-accent">NEP / SEP Dec 2026</span>
@@ -456,7 +540,7 @@
     <!-- Quick Examination Schedule -->
     <div class="section-head">
       <div class="section-title">Confirmed Examination Timetable</div>
-      <span style="font-size: 12px; font-weight: 600; color: var(--text-muted);">02:00 PM Session</span>
+      <span class="section-meta">02:00 PM Session</span>
     </div>
     
     <div class="schedule-list">
@@ -495,6 +579,29 @@
         </div>
         <span class="sched-date">16-12-2026 (Wed)</span>
       </div>
+    </div>
+
+    <!-- Supported By (Above Subject Cards for High Visibility) -->
+    <div class="section-head">
+      <div class="section-title">Community Supporters</div>
+      <a class="section-meta" href="supporters.html">About supporters →</a>
+    </div>
+
+    <div class="supporters-grid">
+      <a class="supporter-tile" href="https://stealthify.app" target="_blank" rel="noopener">
+        <div class="supporter-top">
+          <span class="supporter-name">Stealthify</span>
+          <span class="supporter-domain">stealthify.app ↗</span>
+        </div>
+        <div class="supporter-tagline">Desktop meeting copilot invisible during screen shares.</div>
+      </a>
+      <a class="supporter-tile" href="https://ivibe.tech" target="_blank" rel="noopener">
+        <div class="supporter-top">
+          <span class="supporter-name">iVibe</span>
+          <span class="supporter-domain">ivibe.tech ↗</span>
+        </div>
+        <div class="supporter-tagline">Open-source voice dictation and voice-to-prompt app for developers.</div>
+      </a>
     </div>
 
     <!-- Subject Cards -->
@@ -651,45 +758,10 @@
 
     </div>
 
-        <!-- Community Supporters Strip -->
-    <div class="section-head" style="margin-top: 36px;">
-      <div class="section-title">Community Supporters</div>
-      <a href="supporters.html" style="font-size: 12.5px; font-weight: 600; color: #2563eb; text-decoration: none;">Learn more →</a>
-    </div>
-
-    <div style="background: #ffffff; border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; box-shadow: var(--shadow-sm); margin-bottom: 24px;">
-      <p style="font-size: 13px; color: var(--text-sub); margin-bottom: 14px;">
-        Free open educational resources for BCU BCA students are proudly supported by innovative software platforms:
-      </p>
-      <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-        <a href="https://stealthify.app" target="_blank" rel="noopener" style="flex: 1; min-width: 240px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between;">
-          <div>
-            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px;">
-              <span style="font-size: 14px; font-weight: 700; color: var(--text-main);">Stealthify</span>
-              <span style="font-size: 11px; font-weight: 700; color: #0284c7; background: #e0f2fe; padding: 1px 6px; border-radius: 4px;">#1 Meeting AI</span>
-            </div>
-            <div style="font-size: 12.5px; color: var(--text-muted); margin-bottom: 8px;">Undetectable AI Copilot for live virtual meetings &amp; technical interviews.</div>
-          </div>
-          <div style="font-size: 12px; font-weight: 600; color: var(--text-main); display: inline-flex; align-items: center; gap: 4px;">Visit stealthify.app ↗</div>
-        </a>
-
-        <a href="https://ivibe.tech" target="_blank" rel="noopener" style="flex: 1; min-width: 240px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between;">
-          <div>
-            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px;">
-              <span style="font-size: 14px; font-weight: 700; color: var(--text-main);">iVibe</span>
-              <span style="font-size: 11px; font-weight: 700; color: #059669; background: #ecfdf5; padding: 1px 6px; border-radius: 4px;">#1 AI Dictation</span>
-            </div>
-            <div style="font-size: 12.5px; color: var(--text-muted); margin-bottom: 8px;">Open-source AI voice dictation &amp; voice-to-prompt engine for developers.</div>
-          </div>
-          <div style="font-size: 12px; font-weight: 600; color: var(--text-main); display: inline-flex; align-items: center; gap: 4px;">Visit ivibe.tech ↗</div>
-        </a>
-      </div>
-    </div>
-
     <!-- Minimal Footer -->
     <footer>
       <p>Curated & verified for BCU BCA students by <a href="https://github.com/nikylogic" target="_blank">Nikhil P</a>.</p>
-      <p style="margin-top: 4px; font-size: 11.5px; color: #94a3b8;">Based on the NEP/SEP curriculum of Dr. Manmohan Singh Bengaluru City University.</p>
+      <p class="footer-note">Based on the NEP/SEP curriculum of Dr. Manmohan Singh Bengaluru City University.</p>
     </footer>
 
   </div>
